@@ -1,0 +1,11 @@
+{
+  "name": "eduvidh",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Eduvidh - Software & IT Services",
+  "scripts": {
+    "build": "npm --prefix softonexa/softonexa run build",
+    "dev": "npm --prefix softonexa/softonexa run dev",
+    "preview": "npm --prefix softonexa/softonexa run preview"
+  }
+}
