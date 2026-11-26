@@ -1,0 +1,628 @@
+/* ==========================================================================
+   SOFTONEXA — Dedicated About Page Styles
+   Matches brand identity: White (#FFF), Deep Midnight (#17152B),
+   Primary Purple (#059669), Electric Purple (#059669 / #059669),
+   Light Lavender (#F7FAF7 / #ECFDF5), Border (#E5E7EB).
+   ========================================================================== */
+
+/* Main About Page Wrapper */
+.about-page-root {
+  width: 100%;
+  max-width: 100%;
+  background: #ffffff;
+  overflow-x: hidden;
+  overflow-x: clip;
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   ABOUT HERO SECTION (Matches Reference Mockup 100%)
+   ========================================================================== */
+.about-hero-section {
+  position: relative;
+  min-height: calc(100vh - 90px);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 10px 0 60px 0;
+  z-index: 1;
+}
+
+.about-hero-container {
+  max-width: 1672px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 88px;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Left Column */
+.about-hero-content {
+  padding-right: 15px;
+  max-width: 620px;
+}
+
+.about-hero-heading {
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  color: #17152b;
+  margin: 0 0 22px 0;
+}
+
+.about-hero-heading .highlight-text {
+  color: #059669;
+  background: linear-gradient(135deg, #059669 0%, #059669 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+}
+
+.about-hero-description {
+  font-size: 16.5px;
+  line-height: 1.68;
+  color: #52527a;
+  margin-bottom: 44px;
+  max-width: 500px;
+  font-weight: 400;
+}
+
+/* Three Pillars Row */
+.about-pillars-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-top: 10px;
+}
+
+.about-pillar {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.pillar-icon-box {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #059669;
+}
+
+.pillar-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.pillar-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.pillar-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #17152b;
+  line-height: 1.25;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+
+.pillar-desc {
+  font-size: 13px;
+  color: #6b6680;
+  line-height: 1.35;
+  font-weight: 450;
+  white-space: nowrap;
+}
+
+.pillar-divider {
+  width: 1px;
+  height: 38px;
+  background-color: #e5def0;
+  flex-shrink: 0;
+}
+
+/* Right Column (Visual 3D Podium & Frosted Card) */
+.about-hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.about-visual-stage {
+  position: relative;
+  width: 100%;
+  max-width: 660px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-showcase-img {
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+  filter: drop-shadow(0 15px 35px rgba(5, 150, 105, 0.08));
+  /* Static image, no zoom on hover per guidelines */
+}
+
+/* Continuous 360-degree Orbital Line & Satellite Orb Motion */
+.about-orbital-motion-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  overflow: visible;
+}
+
+.about-orbit-base-line {
+  filter: drop-shadow(0 0 8px rgba(5, 150, 105, 0.35));
+}
+
+.about-orbit-stream-line {
+  animation: aboutOrbitStreamMove 16s linear infinite;
+}
+
+@keyframes aboutOrbitStreamMove {
+  to {
+    stroke-dashoffset: -620;
+  }
+}
+
+.about-satellite-orb {
+  filter: drop-shadow(0 4px 14px rgba(5, 150, 105, 0.45));
+}
+
+/* ==========================================================================
+   SECTION: OUR STORY & JOURNEY
+   ========================================================================== */
+.about-story-section {
+  padding: 100px 0;
+  background: #ffffff;
+  position: relative;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.story-content {
+  max-width: 600px;
+}
+
+.story-lead {
+  font-size: 18px;
+  line-height: 1.65;
+  color: #17152b;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.story-body {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #6b6680;
+  margin-bottom: 36px;
+}
+
+.story-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.story-stat-card {
+  padding: 8px 0;
+}
+
+.story-stat-number {
+  font-size: 32px;
+  font-weight: 800;
+  color: #059669;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 4px;
+}
+
+.story-stat-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b6680;
+  line-height: 1.35;
+}
+
+/* Story Timeline Card on the Right */
+.story-timeline-card {
+  background: #f7faf7;
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  padding: 38px 34px;
+  box-shadow: 0 10px 30px rgba(5, 150, 105, 0.04);
+  position: relative;
+}
+
+.timeline-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.timeline-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #17152b;
+}
+
+.timeline-card-badge {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.milestones-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: relative;
+}
+
+.milestone-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  position: relative;
+}
+
+.milestone-year-pill {
+  min-width: 60px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #059669;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(5, 150, 105, 0.05);
+}
+
+.milestone-content h4 {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #17152b;
+  margin: 0 0 3px 0;
+}
+
+.milestone-content p {
+  font-size: 13px;
+  color: #6b6680;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ==========================================================================
+   SECTION: MISSION, VISION & VALUES DEEP-DIVE
+   ========================================================================== */
+.about-pillars-section {
+  padding: 100px 0;
+  background: #f7faf7;
+  position: relative;
+}
+
+.pillars-deep-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 50px;
+}
+
+.pillar-deep-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 22px;
+  padding: 38px 30px;
+  box-shadow: 0 4px 20px rgba(5, 150, 105, 0.03);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.pillar-deep-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 36px rgba(5, 150, 105, 0.08);
+  border-color: #d8c5f5;
+}
+
+.pillar-deep-icon-wrap {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #ecfdf5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #059669;
+  margin-bottom: 24px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.pillar-deep-card:hover .pillar-deep-icon-wrap {
+  transform: scale(1.06);
+  background: #059669;
+  color: #ffffff;
+}
+
+.pillar-deep-subtitle {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #059669;
+  margin-bottom: 6px;
+}
+
+.pillar-deep-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #17152b;
+  margin: 0 0 14px 0;
+  letter-spacing: -0.015em;
+}
+
+.pillar-deep-desc {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #6b6680;
+  margin-bottom: 22px;
+  flex-grow: 1;
+}
+
+.pillar-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 18px;
+}
+
+.pillar-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #17152b;
+  font-weight: 500;
+}
+
+.pillar-feature-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #059669;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   SECTION: ENGINEERING CULTURE & PRINCIPLES
+   ========================================================================== */
+.about-culture-section {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 50px;
+}
+
+.culture-card {
+  background: #f7faf7;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 30px 24px;
+  transition: all 0.3s ease;
+}
+
+.culture-card:hover {
+  background: #ffffff;
+  transform: translateY(-4px);
+  border-color: #059669;
+  box-shadow: 0 12px 28px rgba(5, 150, 105, 0.07);
+}
+
+.culture-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #059669;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(5, 150, 105, 0.05);
+}
+
+.culture-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #17152b;
+  margin: 0 0 10px 0;
+}
+
+.culture-desc {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #6b6680;
+  margin: 0;
+}
+
+/* ==========================================================================
+   RESPONSIVE STYLES
+   ========================================================================== */
+@media (max-width: 1280px) {
+  .about-hero-container {
+    padding: 0 40px;
+    gap: 20px;
+  }
+  .about-hero-heading {
+    font-size: 48px;
+  }
+  .pillars-deep-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .culture-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .about-hero-section {
+    padding: 20px 0 60px 0;
+  }
+  .about-hero-container {
+    grid-template-columns: 1fr;
+    text-align: left;
+    gap: 40px;
+  }
+  .about-hero-content {
+    max-width: 100%;
+    padding-right: 0;
+  }
+  .about-hero-visual {
+    margin-top: 10px;
+  }
+  .about-showcase-img {
+    max-width: 520px;
+  }
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .story-content {
+    max-width: 100%;
+  }
+  .pillars-deep-grid {
+    grid-template-columns: 1fr;
+  }
+  .culture-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero-container {
+    padding: 0 24px;
+  }
+  .about-hero-heading {
+    font-size: 38px;
+    line-height: 1.15;
+  }
+  .about-hero-description {
+    font-size: 15px;
+    margin-bottom: 30px;
+  }
+  .about-pillars-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .pillar-divider {
+    display: none;
+  }
+  .about-showcase-img {
+    max-width: 100%;
+  }
+  .story-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .culture-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-story-section,
+  .about-pillars-section,
+  .about-culture-section {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero-container {
+    padding: 0 16px;
+  }
+  .about-hero-heading {
+    font-size: 30px;
+  }
+  .about-hero-description {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .about-story-section,
+  .about-pillars-section,
+  .about-culture-section {
+    padding: 48px 0;
+  }
+  .story-title {
+    font-size: 26px;
+  }
+  .pillar-card {
+    padding: 24px 18px;
+  }
+}
+
+@media (max-width: 375px) {
+  .about-hero-container {
+    padding: 0 12px;
+  }
+  .about-hero-heading {
+    font-size: 26px;
+  }
+  .about-hero-description {
+    font-size: 13.5px;
+  }
+  .story-title {
+    font-size: 23px;
+  }
+  .pillar-card {
+    padding: 20px 14px;
+  }
+}
+

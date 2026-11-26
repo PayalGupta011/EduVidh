@@ -1,0 +1,10 @@
+/* ==========================================================================
+   SOFTONEXA — Hero Section Styles
+   100% Static original layout with zero animations.
+   ========================================================================== */
+
+/* Main hero container defaults to active view */
+.hero-section {
+  position: relative;
+  width: 100%;
+}

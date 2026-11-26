@@ -1,0 +1,564 @@
+/* ==========================================================================
+   SOFTONEXA — Premium Intelligent Lead Capture Popup System
+   Design specs:
+   - Primary Purple: #059669 / #064E3B / #10B981
+   - Dark Navy: #17152B / #1E1B4B
+   - Borders: #E5E7EB / #D1FAE5
+   - Background: Pure White (#FFFFFF) & Soft Lavender (#F7FAF7)
+   - Glassmorphism backdrop with smooth blur & elevation
+   ========================================================================== */
+
+/* 1. Backdrop Overlay */
+.lead-popup-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(15, 12, 34, 0.65);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+/* 2. Modal Window Container */
+.lead-popup-modal {
+  position: relative;
+  width: 100%;
+  max-width: 530px;
+  max-height: min(92vh, 760px);
+  background: #FFFFFF;
+  border-radius: 24px;
+  border: 1px solid rgba(5, 150, 105, 0.16);
+  box-shadow:
+    0 24px 70px -12px rgba(5, 150, 105, 0.28),
+    0 0 0 1px rgba(5, 150, 105, 0.08),
+    0 12px 30px -4px rgba(23, 21, 43, 0.08);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Top ambient glowing accent */
+.lead-popup-modal::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 240px;
+  background: radial-gradient(circle at 100% 0%, rgba(5, 150, 105, 0.12) 0%, rgba(110, 231, 183, 0.04) 50%, transparent 75%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* 3. Close Button (Top-Right) */
+.lead-popup-close-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #F7FAF7;
+  border: 1px solid #E5E7EB;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+  padding: 0;
+}
+
+.lead-popup-close-btn:hover {
+  background: #ECFDF5;
+  border-color: #A7F3D0;
+  color: #059669;
+  transform: rotate(90deg) scale(1.05);
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.15);
+}
+
+.lead-popup-close-btn:active {
+  transform: rotate(90deg) scale(0.95);
+}
+
+/* 4. Internal Scrollable Body */
+.lead-popup-body {
+  position: relative;
+  z-index: 1;
+  padding: 32px 36px 36px 36px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Sleek custom scrollbar for popup */
+.lead-popup-body::-webkit-scrollbar {
+  width: 6px;
+}
+.lead-popup-body::-webkit-scrollbar-track {
+  background: #F7FAF7;
+  border-radius: 8px;
+}
+.lead-popup-body::-webkit-scrollbar-thumb {
+  background: #A7F3D0;
+  border-radius: 8px;
+}
+.lead-popup-body::-webkit-scrollbar-thumb:hover {
+  background: #064E3B;
+}
+
+/* 5. Header Area */
+.lead-popup-header {
+  margin-bottom: 22px;
+  padding-right: 36px; /* space for close button */
+}
+
+.lead-popup-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #ECFDF5;
+  border: 1px solid #D1FAE5;
+  color: #059669;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+
+.lead-popup-pill svg {
+  color: #059669;
+}
+
+.lead-popup-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #17152B;
+  line-height: 1.22;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.lead-popup-subtitle {
+  font-size: 13.5px;
+  color: #64748B;
+  margin: 6px 0 0 0;
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+/* 6. Form Grid & Input Fields */
+.lead-popup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.lead-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lead-form-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #1E1B4B;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lead-form-label .required-dot {
+  color: #059669;
+  margin-left: 2px;
+}
+
+.lead-form-label .optional-tag {
+  font-size: 11px;
+  font-weight: 500;
+  color: #94A3B8;
+}
+
+.lead-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.lead-input-icon {
+  position: absolute;
+  left: 14px;
+  color: #94A3B8;
+  pointer-events: none;
+  transition: color 0.2s ease;
+}
+
+.lead-input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px 0 40px;
+  border-radius: 12px;
+  border: 1.5px solid #E5E7EB;
+  background: #F7FAF7;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #17152B;
+  font-family: inherit;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+  box-sizing: border-box;
+}
+
+.lead-input::placeholder {
+  color: #94A3B8;
+  font-weight: 400;
+}
+
+.lead-input:hover:not(:focus):not(.has-error) {
+  border-color: #A7F3D0;
+  background: #FFFFFF;
+}
+
+.lead-input:focus {
+  border-color: #059669;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3.5px rgba(5, 150, 105, 0.12);
+}
+
+.lead-input:focus ~ .lead-input-icon,
+.lead-input:focus + .lead-input-icon {
+  color: #059669;
+}
+
+/* Select Dropdown */
+.lead-select-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.lead-select {
+  width: 100%;
+  height: 46px;
+  padding: 0 38px 0 40px;
+  border-radius: 12px;
+  border: 1.5px solid #E5E7EB;
+  background: #F7FAF7;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #17152B;
+  font-family: inherit;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.lead-select:hover:not(:focus):not(.has-error) {
+  border-color: #A7F3D0;
+  background: #FFFFFF;
+}
+
+.lead-select:focus {
+  border-color: #059669;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3.5px rgba(5, 150, 105, 0.12);
+}
+
+.lead-select-chevron {
+  position: absolute;
+  right: 14px;
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+/* Textarea */
+.lead-textarea-wrapper {
+  position: relative;
+}
+
+.lead-textarea {
+  width: 100%;
+  min-height: 80px;
+  max-height: 150px;
+  padding: 12px 14px 12px 40px;
+  border-radius: 12px;
+  border: 1.5px solid #E5E7EB;
+  background: #F7FAF7;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #17152B;
+  font-family: inherit;
+  resize: vertical;
+  line-height: 1.45;
+  transition: all 0.2s ease;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.lead-textarea-icon {
+  position: absolute;
+  top: 13px;
+  left: 14px;
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+.lead-textarea:hover:not(:focus) {
+  border-color: #A7F3D0;
+  background: #FFFFFF;
+}
+
+.lead-textarea:focus {
+  border-color: #059669;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3.5px rgba(5, 150, 105, 0.12);
+}
+
+/* Validation Errors */
+.has-error {
+  border-color: #EF4444 !important;
+  background: #FEF2F2 !important;
+}
+
+.has-error:focus {
+  box-shadow: 0 0 0 3.5px rgba(239, 68, 68, 0.14) !important;
+}
+
+.lead-form-error {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #DC2626;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+/* Server Error Banner */
+.lead-server-error {
+  padding: 10px 14px;
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  border-radius: 10px;
+  color: #991B1B;
+  font-size: 12.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 7. Submit Button */
+.lead-submit-btn {
+  height: 48px;
+  width: 100%;
+  margin-top: 4px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #059669 0%, #064E3B 50%, #10B981 100%);
+  color: #FFFFFF;
+  border: none;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px -2px rgba(5, 150, 105, 0.22);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+}
+
+.lead-submit-btn:hover:not(:disabled) {
+  transform: translateY(-1.5px);
+  box-shadow: 0 8px 22px -2px rgba(5, 150, 105, 0.26);
+  filter: brightness(1.03);
+}
+
+.lead-submit-btn:active:not(:disabled) {
+  transform: translateY(0) scale(0.985);
+}
+
+.lead-submit-btn:disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+  filter: grayscale(0.2);
+}
+
+.lead-submit-spinner {
+  animation: leadSpin 0.9s linear infinite;
+}
+
+@keyframes leadSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Privacy micro-copy */
+.lead-form-privacy {
+  text-align: center;
+  font-size: 11.5px;
+  color: #94A3B8;
+  margin-top: 2px;
+}
+
+/* 8. Success State Screen */
+.lead-success-screen {
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.lead-success-icon-wrap {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ECFDF5 0%, #ECFDF5 100%);
+  border: 2px solid #A7F3D0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #059669;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(5, 150, 105, 0.22);
+}
+
+.lead-success-icon-wrap::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1.5px dashed #10B981;
+  animation: leadPulse 4s linear infinite;
+  opacity: 0.6;
+}
+
+@keyframes leadPulse {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.lead-success-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #17152B;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.lead-success-message {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.55;
+  max-width: 400px;
+  margin: 10px auto 26px auto;
+  font-weight: 500;
+}
+
+.lead-success-btn {
+  padding: 11px 28px;
+  border-radius: 10px;
+  background: #ECFDF5;
+  border: 1.5px solid #A7F3D0;
+  color: #059669;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.lead-success-btn:hover {
+  background: #059669;
+  border-color: #059669;
+  color: #FFFFFF;
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.3);
+}
+
+/* ==========================================================================
+   9. Responsive Breakpoints
+   ========================================================================== */
+
+/* Tablet (576px – 768px) */
+@media (max-width: 768px) {
+  .lead-popup-modal {
+    max-width: 500px;
+  }
+  .lead-popup-body {
+    padding: 28px 26px 30px 26px;
+  }
+}
+
+/* Mobile Screens (320px – 575px) */
+@media (max-width: 575px) {
+  .lead-popup-overlay {
+    padding: 14px 10px;
+    align-items: flex-end; /* Mobile bottom sheet feel or centered */
+  }
+
+  .lead-popup-modal {
+    max-width: 100%;
+    max-height: 88vh;
+    border-radius: 20px 20px 16px 16px;
+  }
+
+  .lead-popup-body {
+    padding: 22px 18px 24px 18px;
+  }
+
+  .lead-popup-close-btn {
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .lead-popup-title {
+    font-size: 20px;
+  }
+
+  .lead-popup-subtitle {
+    font-size: 12.5px;
+  }
+
+  .lead-input,
+  .lead-select {
+    height: 44px;
+    font-size: 14px; /* prevents iOS auto-zoom */
+  }
+
+  .lead-textarea {
+    min-height: 70px;
+    font-size: 14px;
+  }
+
+  .lead-submit-btn {
+    height: 46px;
+    font-size: 14px;
+  }
+}
+

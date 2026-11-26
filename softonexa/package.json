@@ -1,0 +1,24 @@
+{
+  "name": "softonexa-monorepo",
+  "version": "1.0.0",
+  "description": "Softonexa Web Solutions - Full-Stack MERN Architecture",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "server": "npm --prefix backend run dev",
+    "client": "npm --prefix softonexa run dev",
+    "build": "npm --prefix softonexa run build",
+    "seed": "npm --prefix backend run seed",
+    "dev": "node -e \"const { spawn } = require('child_process'); spawn('npm', ['--prefix', 'backend', 'run', 'dev'], { stdio: 'inherit', shell: true }); spawn('npm', ['--prefix', 'softonexa', 'run', 'dev'], { stdio: 'inherit', shell: true });\""
+  },
+  "keywords": [
+    "softonexa",
+    "mern",
+    "fullstack",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "Softonexa Web Solution Pvt. Ltd."
+}
+

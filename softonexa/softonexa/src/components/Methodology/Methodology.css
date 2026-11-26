@@ -1,0 +1,563 @@
+/* ==========================================================================
+   SOFTONEXA — Premium Image-First Interactive 3D Methodology Timeline
+   Color Palette:
+   - Primary Purple:   #059669
+   - Light Purple:     #ECFDF5
+   - Background:       #FFFFFF / #F0FDF4
+   - Dark Text:        #17152B
+   - Secondary Text:   #77738F / #52527A
+   ========================================================================== */
+
+/* Timeline Wrapper */
+.methodology-timeline-wrapper {
+  position: relative;
+  width: 100%;
+  margin: 40px 0 20px;
+}
+
+/* ==========================================================================
+   DESKTOP VIEW: Image-First 3D Ascending Curve (Prompt Req #1 & #7)
+   ========================================================================== */
+.methodology-desktop-view {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+  display: block;
+}
+
+/* Ambient Purple Glow Behind Timeline */
+.method-ambient-aura {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 85%;
+  height: 75%;
+  background: radial-gradient(ellipse at center, rgba(5, 150, 105, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Background Technical Dot Grids */
+.method-dot-grid {
+  position: absolute;
+  width: 140px;
+  height: 100px;
+  background-image: radial-gradient(#A7F3D0 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.method-dot-grid.grid-top-right {
+  top: 10px;
+  right: 25px;
+}
+
+.method-dot-grid.grid-bottom-left {
+  bottom: 20px;
+  left: 20px;
+}
+
+/* SVG Connecting Curve */
+.methodology-svg-curve {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+  overflow: visible;
+}
+
+.methodology-svg-path {
+  filter: drop-shadow(0 6px 14px rgba(5, 150, 105, 0.28));
+  transition: stroke 0.3s ease;
+}
+
+/* SVG Nodes along the Curve */
+.method-svg-node {
+  transition: transform 0.3s ease;
+}
+
+.method-node-connector {
+  transition: stroke 0.3s ease, stroke-width 0.3s ease;
+}
+
+.method-node-pulse-ring {
+  animation: nodePulseGlow 2s ease-in-out infinite;
+}
+
+@keyframes nodePulseGlow {
+  0%, 100% {
+    r: 14;
+    opacity: 0.45;
+  }
+  50% {
+    r: 22;
+    opacity: 0.85;
+  }
+}
+
+.method-node-core {
+  transition: r 0.3s cubic-bezier(0.16, 1, 0.3, 1), fill 0.3s ease, filter 0.3s ease;
+  filter: drop-shadow(0 3px 6px rgba(5, 150, 105, 0.35));
+}
+
+.method-svg-node:hover .method-node-core,
+.method-svg-node.is-active .method-node-core {
+  r: 9;
+  fill: #059669;
+  filter: drop-shadow(0 0 14px #059669);
+}
+
+/* Stages Track Container */
+.methodology-stages-track {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Individual Stage Anchor */
+.method-stage-anchor {
+  position: absolute;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 10;
+  user-select: none;
+}
+
+.method-stage-anchor.is-subdued {
+  opacity: 0.65;
+  filter: saturate(0.85);
+}
+
+.method-stage-anchor.is-active {
+  z-index: 90;
+  opacity: 1;
+  filter: none;
+}
+
+/* ==========================================================================
+   DEFAULT STATE: 3D Illustration & Stage Pill Only (Prompt Req #1)
+   ========================================================================== */
+.method-illustration-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+/* Stage Number Pill (Visible in default state) */
+.method-number-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1.5px solid rgba(5, 150, 105, 0.22);
+  color: #059669;
+  font-family: 'Poppins', -apple-system, sans-serif;
+  font-weight: 750;
+  font-size: 13px;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.1);
+  margin-bottom: 8px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 2;
+}
+
+.method-stage-anchor:hover .method-number-pill,
+.method-stage-anchor.is-active .method-number-pill {
+  background: #059669;
+  color: #FFFFFF;
+  border-color: #059669;
+  transform: scale(1.12);
+  box-shadow: 0 6px 20px rgba(5, 150, 105, 0.4);
+}
+
+/* 3D Visual Stage */
+.method-visual-stage {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: methodStageSlowFloat 5.5s ease-in-out infinite;
+}
+
+.stage-discovery .method-visual-stage { animation-delay: 0s; }
+.stage-strategy .method-visual-stage { animation-delay: 0.9s; }
+.stage-uiux .method-visual-stage { animation-delay: 1.8s; }
+.stage-development .method-visual-stage { animation-delay: 2.7s; }
+.stage-testing .method-visual-stage { animation-delay: 3.6s; }
+.stage-deployment .method-visual-stage { animation-delay: 4.5s; }
+
+@keyframes methodStageSlowFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Transparent PNG 3D Illustration */
+.method-3d-img {
+  max-width: 115px;
+  max-height: 115px;
+  object-fit: contain;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              filter 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  filter: drop-shadow(0 10px 18px rgba(5, 150, 105, 0.14));
+  user-select: none;
+}
+
+/* Hover Scale 1.12x + Subtle Floating (Prompt Req #2 & #4) */
+.method-stage-anchor:hover .method-3d-img,
+.method-stage-anchor.is-active .method-3d-img {
+  transform: translateY(-8px) scale(1.12);
+  filter: drop-shadow(0 14px 24px rgba(5, 150, 105, 0.2));
+}
+
+/* Subtle Purple Ambient Contact Shadow */
+.method-contact-shadow {
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 85px;
+  height: 16px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(5, 150, 105, 0.16) 0%, rgba(5, 150, 105, 0) 70%);
+  pointer-events: none;
+  transition: width 0.35s ease, height 0.35s ease, background 0.35s ease;
+  z-index: 0;
+}
+
+.method-stage-anchor:hover .method-contact-shadow,
+.method-stage-anchor.is-active .method-contact-shadow {
+  width: 105px;
+  height: 20px;
+  background: radial-gradient(ellipse at center, rgba(5, 150, 105, 0.22) 0%, rgba(5, 150, 105, 0) 70%);
+}
+
+/* ==========================================================================
+   HOVER INTERACTION: Floating Information Card (Prompt Req #2)
+   ========================================================================== */
+.method-stage-info-card {
+  position: absolute;
+  bottom: calc(100% + 14px);
+  width: 310px;
+  background: #FFFFFF;
+  border: 1px solid rgba(5, 150, 105, 0.16);
+  border-radius: 18px;
+  padding: 22px 24px 20px;
+  box-shadow: 
+    0 24px 50px -10px rgba(23, 21, 45, 0.12),
+    0 10px 24px -6px rgba(5, 150, 105, 0.14);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px) scale(0.95);
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 100;
+  text-align: left;
+}
+
+/* Smart Edge Alignment Positions */
+.method-stage-info-card.pos-center {
+  left: 50%;
+  transform: translateX(-50%) translateY(12px) scale(0.95);
+}
+
+.method-stage-info-card.pos-left {
+  left: -20px;
+  transform: translateY(12px) scale(0.95);
+}
+
+.method-stage-info-card.pos-right {
+  right: -20px;
+  transform: translateY(12px) scale(0.95);
+}
+
+/* Visible State */
+.method-stage-info-card.is-visible.pos-center {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0) scale(1);
+  animation: methodCardFloatCenter 6s ease-in-out infinite 0.3s;
+}
+
+.method-stage-info-card.is-visible.pos-left {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+  animation: methodCardFloatSide 6s ease-in-out infinite 0.3s;
+}
+
+.method-stage-info-card.is-visible.pos-right {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+  animation: methodCardFloatSide 6s ease-in-out infinite 0.3s;
+}
+
+@keyframes methodCardFloatCenter {
+  0%, 100% {
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-6px) scale(1);
+  }
+}
+
+@keyframes methodCardFloatSide {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-6px) scale(1);
+  }
+}
+
+/* Card Header */
+.info-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.info-card-badge {
+  font-family: 'Poppins', -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  color: #059669;
+  background: #ECFDF5;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  text-transform: uppercase;
+}
+
+.info-card-tag {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #64748B;
+}
+
+/* Card Title */
+.info-card-title {
+  font-family: 'Poppins', -apple-system, sans-serif;
+  font-size: 18px;
+  font-weight: 750;
+  color: #17152B;
+  letter-spacing: -0.015em;
+  margin: 0 0 6px 0;
+}
+
+/* Subtle Accent Line */
+.info-card-accent-line {
+  width: 32px;
+  height: 2px;
+  background: #059669;
+  border-radius: 2px;
+  margin-bottom: 10px;
+}
+
+/* Card Description (Clear typography & readability) */
+.info-card-description {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.62;
+  color: #52527A;
+  margin: 0;
+  font-weight: 450;
+}
+
+/* Pointer Caret pointing down towards illustration */
+.info-card-caret {
+  position: absolute;
+  bottom: -7px;
+  width: 14px;
+  height: 14px;
+  background: #FFFFFF;
+  border-right: 1px solid rgba(5, 150, 105, 0.16);
+  border-bottom: 1px solid rgba(5, 150, 105, 0.16);
+  transform: rotate(45deg);
+}
+
+.pos-center .info-card-caret {
+  left: 50%;
+  margin-left: -7px;
+}
+
+.pos-left .info-card-caret {
+  left: 45px;
+}
+
+.pos-right .info-card-caret {
+  right: 45px;
+}
+
+/* ==========================================================================
+   TABLET & MOBILE RESPONSIVE LAYOUTS (Prompt Req #7)
+   ========================================================================== */
+.methodology-responsive-view {
+  display: none;
+  width: 100%;
+}
+
+@media (max-width: 991px) {
+  .methodology-desktop-view {
+    display: none;
+  }
+
+  .methodology-responsive-view {
+    display: block;
+    margin-top: 20px;
+  }
+
+  /* 3-Column Tablet Layout */
+  .method-responsive-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    width: 100%;
+  }
+
+  .method-responsive-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(5, 150, 105, 0.14);
+    border-radius: 18px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 18px rgba(5, 150, 105, 0.05);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .method-responsive-card:hover,
+  .method-responsive-card.is-expanded {
+    border-color: #059669;
+    box-shadow: 0 16px 36px rgba(5, 150, 105, 0.14);
+    transform: translateY(-4px);
+  }
+
+  .responsive-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .responsive-node {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #059669;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 750;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .responsive-stage-label {
+    font-size: 11px;
+    font-weight: 750;
+    color: #059669;
+    letter-spacing: 0.05em;
+  }
+
+  .responsive-visual-wrap {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+
+  .responsive-illus-img {
+    max-width: 85px;
+    max-height: 85px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+  }
+
+  .method-responsive-card:hover .responsive-illus-img,
+  .method-responsive-card.is-expanded .responsive-illus-img {
+    transform: scale(1.1);
+  }
+
+  .responsive-contact-shadow {
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 12px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(5, 150, 105, 0.28) 0%, transparent 70%);
+  }
+
+  .responsive-title {
+    font-family: 'Poppins', -apple-system, sans-serif;
+    font-size: 17px;
+    font-weight: 750;
+    color: #17152B;
+    margin: 0 0 8px 0;
+  }
+
+  .responsive-description {
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 13px;
+    line-height: 1.55;
+    color: #52527A;
+    margin: 0 0 14px 0;
+  }
+
+  .responsive-tap-hint {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #059669;
+    background: #ECFDF5;
+    padding: 3px 12px;
+    border-radius: 9999px;
+  }
+}
+
+/* Mobile Vertical Interactive Timeline (< 768px) */
+@media (max-width: 767px) {
+  .method-responsive-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .method-responsive-card {
+    padding: 20px 18px;
+  }
+}
+

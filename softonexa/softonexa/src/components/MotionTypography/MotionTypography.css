@@ -1,0 +1,65 @@
+/* ===================================================================
+   SOFTONEXA — Premium Typography Animation System Styles
+   Pure text motion enhancement. Zero layout or visual changes.
+   =================================================================== */
+
+/* Root heading container: maintain exact display and margins */
+.motion-heading-root {
+  will-change: opacity;
+}
+
+/* Individual animated word: hardware-accelerated 60 FPS transitions */
+.motion-word-item {
+  display: inline-block;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+/* Highlighted gradient words: gentle luminance entrance enhancement */
+.motion-gradient-word {
+  will-change: transform, opacity;
+}
+
+/* Stroke underline: smooth left-to-right drawing animation */
+.motion-underline-img {
+  will-change: transform, opacity;
+}
+
+/* Paragraph words: silky-smooth stagger without layout shift */
+.motion-paragraph-root {
+  will-change: opacity;
+}
+
+.motion-paragraph-root span {
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+/* Badge text & dot: crisp, smooth fade-in */
+.motion-badge-root {
+  will-change: transform, opacity;
+}
+
+/* Button text: refined subtle lift */
+.motion-btn-text {
+  will-change: transform, opacity;
+}
+
+/* Respect accessibility prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .motion-heading-root,
+  .motion-word-item,
+  .motion-gradient-word,
+  .motion-underline-img,
+  .motion-paragraph-root,
+  .motion-paragraph-root span,
+  .motion-badge-root,
+  .motion-btn-text {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+  }
+}
+

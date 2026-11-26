@@ -1,0 +1,929 @@
+/* ==========================================================================
+   SOFTONEXA — Dedicated Portfolio Page Styles
+   2D Modern Website UI Design System (100% matching specifications):
+   - Color Palette:
+     - Background: #F8F5FF
+     - Primary Purple: #059669
+     - Secondary Purple: #34D399
+     - Dark Text: #17152F
+     - Secondary Text: #77718F
+     - Card Background: #FFFFFF
+     - Border: #E9DDF8
+   - Two-Column Hero with 2D Modern Workspace & Floating Stat Cards
+   - Horizontal Pill Filter Tabs
+   - 3 Premium Project Cards (PlotBecho.in, NexoraaTech highlighted, Foodify)
+   ========================================================================== */
+
+/* Main Portfolio Page Wrapper */
+.portfolio-page-root {
+  width: 100%;
+  max-width: 100%;
+  background: #F8F5FF;
+  overflow-x: hidden;
+  overflow-x: clip;
+  box-sizing: border-box;
+}
+
+/* ==========================================================================
+   PORTFOLIO HERO & SHOWCASE SECTION
+   ========================================================================== */
+.portfolio-hero-section {
+  position: relative;
+  width: 100%;
+  padding: 100px 0 80px 0;
+  background: radial-gradient(circle at 65% 20%, rgba(243, 234, 255, 0.7) 0%, #FAF8FF 38%, #F8F5FF 85%);
+  overflow: hidden;
+  border-bottom: 1px solid rgba(233, 221, 248, 0.6);
+}
+
+/* Background Decorative Curves & Accents */
+.portfolio-curve-tl {
+  position: absolute;
+  top: -120px;
+  left: -120px;
+  width: 440px;
+  height: 440px;
+  background: radial-gradient(circle, rgba(5, 150, 105, 0.08) 0%, rgba(182, 92, 255, 0.02) 60%, transparent 75%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.portfolio-curve-br {
+  position: absolute;
+  bottom: 40px;
+  right: -100px;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(5, 150, 105, 0.07) 0%, rgba(182, 92, 255, 0.02) 60%, transparent 75%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.portfolio-dots-accent {
+  position: absolute;
+  top: 36px;
+  right: 5%;
+  width: 130px;
+  height: 90px;
+  background-image: radial-gradient(#CBB4F5 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+  opacity: 0.65;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.portfolio-hero-container {
+  max-width: 1320px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 32px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ==========================================================================
+   TWO-COLUMN HERO ROW
+   ========================================================================== */
+.portfolio-hero-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 48px;
+  margin-bottom: 56px;
+}
+
+/* Left Column */
+.portfolio-hero-left {
+  max-width: 580px;
+}
+
+.portfolio-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(5, 150, 105, 0.07);
+  border: 1px solid rgba(5, 150, 105, 0.18);
+  padding: 6px 14px;
+  border-radius: 9999px;
+  margin-bottom: 20px;
+}
+
+.portfolio-badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #059669;
+  box-shadow: 0 0 8px rgba(5, 150, 105, 0.6);
+}
+
+.portfolio-badge-text {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #059669;
+  text-transform: uppercase;
+}
+
+.portfolio-main-heading {
+  font-family: 'Poppins', -apple-system, sans-serif;
+  font-size: clamp(36px, 4.2vw, 54px);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.03em;
+  color: #17152F;
+  margin: 0 0 20px 0;
+}
+
+.portfolio-built-wrap {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.portfolio-gradient-text {
+  color: #059669;
+  background: linear-gradient(135deg, #059669 0%, #34D399 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: inline-block;
+}
+
+.portfolio-stroke-underline {
+  position: absolute;
+  left: 0;
+  bottom: -9px;
+  width: 100%;
+  height: 12px;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.portfolio-hero-description {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: clamp(15.5px, 1.25vw, 17.5px);
+  line-height: 1.62;
+  color: #77718F;
+  max-width: 510px;
+  margin: 0;
+}
+
+/* ==========================================================================
+   RIGHT COLUMN: 2D MODERN WORKSPACE & LAPTOP MOCKUP
+   ========================================================================== */
+.portfolio-hero-visual-col {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 380px;
+  padding: 20px 0;
+}
+
+.portfolio-hero-glow-shape {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  height: 90%;
+  background: radial-gradient(circle, rgba(5, 150, 105, 0.14) 0%, rgba(182, 92, 255, 0.04) 60%, transparent 75%);
+  filter: blur(36px);
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+/* 2D Laptop */
+.portfolio-laptop-container {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  animation: laptopGentleBob 6s ease-in-out infinite;
+  z-index: 2;
+}
+
+@keyframes laptopGentleBob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.portfolio-laptop-screen {
+  background: #18122B;
+  border: 2px solid #2B2147;
+  border-radius: 14px 14px 0 0;
+  box-shadow: 0 16px 38px rgba(23, 21, 47, 0.18);
+  overflow: hidden;
+}
+
+.laptop-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 14px;
+  background: #201738;
+  border-bottom: 1px solid #2B2147;
+}
+
+.laptop-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.dot-red {
+  background: #FF5F56;
+}
+
+.dot-yellow {
+  background: #FFBD2E;
+}
+
+.dot-green {
+  background: #27C93F;
+}
+
+.laptop-tab-title {
+  font-family: monospace;
+  font-size: 11px;
+  color: #A89EC4;
+  letter-spacing: 0.3px;
+}
+
+.laptop-tech-badge {
+  font-size: 10px;
+  font-weight: 700;
+  color: #6EE7B7;
+  background: rgba(5, 150, 105, 0.18);
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.laptop-editor-body {
+  display: flex;
+  gap: 14px;
+  padding: 14px 14px 16px;
+  font-family: 'JetBrains Mono', 'Fira Code', Menlo, Monaco, monospace;
+  font-size: 11px;
+  line-height: 1.62;
+  background: #18122B;
+}
+
+.editor-line-numbers {
+  display: flex;
+  flex-direction: column;
+  color: #584D75;
+  user-select: none;
+  text-align: right;
+  font-size: 11px;
+}
+
+.editor-code-lines {
+  display: flex;
+  flex-direction: column;
+  color: #E0D6F5;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.editor-code-lines p {
+  margin: 0;
+  line-height: 1.62;
+}
+
+.code-indent {
+  padding-left: 14px;
+}
+
+.c-purple {
+  color: #6EE7B7;
+}
+
+.c-cyan {
+  color: #67E8F9;
+}
+
+.c-yellow {
+  color: #FDE047;
+}
+
+.c-green {
+  color: #86EFAC;
+}
+
+.portfolio-laptop-base {
+  position: relative;
+  width: 108%;
+  height: 12px;
+  margin-left: -4%;
+  background: linear-gradient(180deg, #372D57 0%, #201738 100%);
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.laptop-notch {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 4px;
+  background: #18122B;
+  border-radius: 0 0 4px 4px;
+}
+
+.portfolio-desk-plant {
+  position: absolute;
+  right: -24px;
+  bottom: 6px;
+  z-index: 3;
+  filter: drop-shadow(0 6px 12px rgba(5, 150, 105, 0.12));
+}
+
+/* ==========================================================================
+   THREE FLOATING INFORMATION CARDS
+   ========================================================================== */
+.portfolio-stat-pill {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  background: #FFFFFF;
+  border: 1px solid #E9DDF8;
+  border-radius: 16px;
+  padding: 9px 15px;
+  box-shadow: 0 10px 26px rgba(5, 150, 105, 0.08), 0 2px 6px rgba(0, 0, 0, 0.02);
+  z-index: 4;
+  white-space: nowrap;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-stat-pill:hover {
+  transform: scale(1.04);
+  box-shadow: 0 14px 32px rgba(5, 150, 105, 0.14);
+}
+
+.pill-top-right {
+  top: 8px;
+  right: -12px;
+  animation: floatPill1 5s ease-in-out infinite;
+}
+
+.pill-bottom-left {
+  bottom: 18px;
+  left: -22px;
+  animation: floatPill2 6s ease-in-out infinite 0.5s;
+}
+
+.pill-bottom-right {
+  bottom: -16px;
+  right: 18px;
+  animation: floatPill3 5.5s ease-in-out infinite 1s;
+}
+
+@keyframes floatPill1 {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes floatPill2 {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(7px);
+  }
+}
+
+@keyframes floatPill3 {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.stat-pill-icon-box {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: rgba(5, 150, 105, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-pill-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-pill-value {
+  font-family: 'Poppins', -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  color: #17152F;
+  line-height: 1.1;
+}
+
+.stat-pill-label {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #77718F;
+  line-height: 1.2;
+}
+
+/* ==========================================================================
+   CATEGORY FILTER NAVIGATION
+   ========================================================================== */
+.portfolio-filters-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 44px;
+}
+
+.portfolio-filters-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.portfolio-filter-btn {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #17152F;
+  background: #FFFFFF;
+  border: 1px solid #E9DDF8;
+  padding: 9px 22px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 6px rgba(5, 150, 105, 0.03);
+}
+
+.portfolio-filter-btn:hover {
+  border-color: #059669;
+  color: #059669;
+  background: #F0FDF4;
+  transform: translateY(-1px);
+}
+
+.portfolio-filter-btn.active {
+  background: linear-gradient(135deg, #059669 0%, #34D399 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  border-color: transparent;
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.32);
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   3 PROJECT CARDS GRID
+   ========================================================================== */
+.portfolio-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  width: 100%;
+  margin-bottom: 50px;
+}
+
+.portfolio-card {
+  background: #FFFFFF;
+  border: 1px solid #E9DDF8;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(5, 150, 105, 0.06), 0 2px 6px rgba(0, 0, 0, 0.02);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+/* Middle Card Special Visual Emphasis */
+.portfolio-card.is-featured {
+  border: 1.5px solid #059669;
+  box-shadow: 0 16px 38px rgba(5, 150, 105, 0.12), 0 0 0 1px rgba(5, 150, 105, 0.15);
+}
+
+.portfolio-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(5, 150, 105, 0.4);
+  box-shadow: 0 16px 36px rgba(5, 150, 105, 0.08);
+}
+
+.portfolio-card.is-featured:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(5, 150, 105, 0.12), 0 0 0 1px rgba(5, 150, 105, 0.3);
+}
+
+/* Preview Image Area */
+.portfolio-card-preview {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 494 / 310;
+  overflow: hidden;
+  background: #EDE5FA;
+}
+
+.portfolio-preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.portfolio-card:hover .portfolio-preview-img {
+  transform: scale(1.04);
+}
+
+.portfolio-category-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 2;
+  padding: 5px 13px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(233, 221, 248, 0.9);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #059669;
+  letter-spacing: 0.3px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Body Info */
+.portfolio-card-info {
+  padding: 24px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.portfolio-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.portfolio-card-title {
+  font-family: 'Poppins', -apple-system, sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  color: #17152F;
+  margin: 0;
+  letter-spacing: -0.015em;
+}
+
+.portfolio-ext-link {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #F0FDF4;
+  border: 1px solid #EBE2F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #059669;
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.portfolio-ext-link:hover {
+  background: #059669;
+  color: #FFFFFF;
+  border-color: #059669;
+  transform: translate(2px, -2px);
+}
+
+.portfolio-card-desc {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.58;
+  color: #77718F;
+  margin: 0;
+  min-height: 44px;
+}
+
+/* Thin Horizontal Divider */
+.portfolio-card-divider {
+  width: 100%;
+  height: 1px;
+  background: #F1E8FB;
+  margin: 18px 0 18px;
+}
+
+/* Technology Badges */
+.portfolio-tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: auto;
+}
+
+.portfolio-tag-pill {
+  background: #F8F5FF;
+  border: 1px solid #EBE2F5;
+  border-radius: 8px;
+  padding: 5px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #352E54;
+  transition: all 0.2s ease;
+}
+
+.portfolio-tag-pill:hover {
+  background: #F3ECFF;
+  border-color: #059669;
+  color: #059669;
+}
+
+/* ==========================================================================
+   BOTTOM CTA BUTTON
+   ========================================================================== */
+.portfolio-bottom-action {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.portfolio-view-all-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #059669 0%, #34D399 100%);
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 13px 28px;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(5, 150, 105, 0.32);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.portfolio-view-all-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(5, 150, 105, 0.22);
+}
+
+/* ==========================================================================
+   EXTENDED PORTFOLIO SECTIONS (Impact Stats)
+   ========================================================================== */
+.portfolio-stats-section {
+  padding: 90px 0;
+  background: #F0FDF4;
+  border-top: 1px solid #E9DDF8;
+}
+
+.portfolio-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.portfolio-stat-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE7F5;
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 4px 18px rgba(5, 150, 105, 0.03);
+  transition: all 0.3s ease;
+}
+
+.portfolio-stat-card:hover {
+  transform: translateY(-4px);
+  border-color: #059669;
+  box-shadow: 0 12px 28px rgba(5, 150, 105, 0.08);
+}
+
+.portfolio-stat-number {
+  font-family: 'Poppins', sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  color: #059669;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+  line-height: 1.1;
+}
+
+.portfolio-stat-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #17152F;
+  margin-bottom: 4px;
+}
+
+.portfolio-stat-desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #77718F;
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 1100px) {
+  .portfolio-hero-row {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .portfolio-hero-left {
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .portfolio-hero-description {
+    margin: 0 auto;
+  }
+
+  .portfolio-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 840px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .portfolio-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-hero-section {
+    padding: 70px 0 60px 0;
+  }
+
+  .portfolio-hero-container {
+    padding: 0 20px;
+  }
+
+  .portfolio-main-heading {
+    font-size: 32px;
+  }
+
+  .portfolio-hero-visual-col {
+    min-height: 320px;
+  }
+
+  .portfolio-laptop-container {
+    max-width: 320px;
+  }
+
+  .portfolio-stat-pill {
+    padding: 7px 11px;
+    gap: 8px;
+  }
+
+  .stat-pill-icon-box {
+    width: 26px;
+    height: 26px;
+  }
+
+  .stat-pill-value {
+    font-size: 13px;
+  }
+
+  .stat-pill-label {
+    font-size: 10px;
+  }
+
+  .pill-top-right {
+    top: -5px;
+    right: -10px;
+  }
+
+  .pill-bottom-left {
+    bottom: -10px;
+    left: -10px;
+  }
+
+  .pill-bottom-right {
+    bottom: -25px;
+    right: 5px;
+  }
+
+  .portfolio-filters-row {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding-bottom: 8px;
+    width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .portfolio-filter-btn {
+    white-space: nowrap;
+    padding: 8px 16px;
+    font-size: 12.5px;
+  }
+
+  .portfolio-cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    gap: 22px;
+  }
+
+  .portfolio-card-info {
+    padding: 20px;
+  }
+
+  .portfolio-card-title {
+    font-size: 19px;
+  }
+
+  .portfolio-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .portfolio-stats-section {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-hero-container {
+    padding: 0 16px;
+  }
+  .portfolio-main-heading {
+    font-size: 27px;
+  }
+  .portfolio-hero-description {
+    font-size: 14px;
+  }
+  .portfolio-cards-grid {
+    gap: 16px;
+  }
+  .portfolio-card-info {
+    padding: 16px;
+  }
+  .portfolio-card-title {
+    font-size: 17px;
+  }
+  .portfolio-mockup-wrapper {
+    height: 180px;
+  }
+}
+
+@media (max-width: 375px) {
+  .portfolio-hero-container {
+    padding: 0 12px;
+  }
+  .portfolio-main-heading {
+    font-size: 24px;
+  }
+  .portfolio-hero-description {
+    font-size: 13.5px;
+  }
+  .portfolio-card-info {
+    padding: 14px;
+  }
+  .portfolio-card-title {
+    font-size: 16px;
+  }
+  .portfolio-mockup-wrapper {
+    height: 160px;
+  }
+}
