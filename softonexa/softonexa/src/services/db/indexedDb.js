@@ -4,7 +4,7 @@
  * without hitting the strict 5MB localStorage quota limit.
  */
 
-const DB_NAME = 'softonexa_admin_assets_db'
+const DB_NAME = 'eduvidh_admin_assets_db'
 const DB_VERSION = 1
 const STORE_NAME = 'uploaded_images'
 

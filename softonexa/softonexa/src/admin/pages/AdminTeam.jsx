@@ -467,7 +467,7 @@ export default function AdminTeam() {
               <input
                 type="email"
                 className="admin-form-input"
-                placeholder="user@softonexa.com"
+                placeholder="user@eduvidh.com"
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
               />

@@ -91,7 +91,7 @@ export default function AdminSidebar({ activeTab, onNavigate }) {
             <div className="admin-brand-icon">S</div>
             {(!isCollapsed || mobileSidebarOpen) && (
               <div className="admin-brand-text">
-                <span className="admin-brand-title">SOFTONEXA</span>
+                <span className="admin-brand-title">EDUVIDH</span>
                 <span className="admin-brand-subtitle">Control Center</span>
               </div>
             )}

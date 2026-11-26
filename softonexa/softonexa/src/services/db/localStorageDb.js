@@ -45,7 +45,7 @@ function getKey(collection) {
 
 function notifyChange(collection, action, payload) {
   if (typeof window !== 'undefined') {
-    const event = new CustomEvent('softonexa_db_changed', {
+    const event = new CustomEvent('eduvidh_db_changed', {
       detail: { collection, action, payload, timestamp: Date.now() }
     })
     window.dispatchEvent(event)
@@ -72,7 +72,7 @@ export function initializeDb() {
         try {
           const parsed = JSON.parse(existing)
           if (Array.isArray(parsed)) {
-            // Strictly retain only the 4 authentic Softonexa team members
+            // Strictly retain only the 4 authentic Eduvidh team members
             const cleanedTeam = parsed.filter(m => validTeamNames.includes(m.name))
             if (cleanedTeam.length === 0) {
               localStorage.setItem(key, JSON.stringify(INITIAL_TEAM))

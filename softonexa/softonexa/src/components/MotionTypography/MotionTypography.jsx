@@ -3,7 +3,7 @@ import { motion, useReducedMotion } from 'framer-motion'
 import './MotionTypography.css'
 
 /**
- * SOFTONEXA Premium Motion Typography System
+ * EDUVIDH Premium Motion Typography System
  * 
  * Strict Guidelines:
  * - TEXT ANIMATION ONLY.

@@ -1,29 +1,29 @@
 /* ===================================================================
-   SOFTONEXA PREMIUM ANIMATED CUSTOM CURSOR SYSTEM
+   EDUVIDH PREMIUM ANIMATED CUSTOM CURSOR SYSTEM
    High-performance GPU-accelerated cursor with fluid spring follower,
    interactive hover scaling, particle stardust trail & click ripples.
    =================================================================== */
 
 /* Hide native desktop cursor when custom cursor is active on fine-pointer desktop */
 @media (hover: hover) and (pointer: fine) {
-  html.softonexa-custom-cursor-enabled,
-  html.softonexa-custom-cursor-enabled body,
-  html.softonexa-custom-cursor-enabled a,
-  html.softonexa-custom-cursor-enabled button,
-  html.softonexa-custom-cursor-enabled [role="button"],
-  html.softonexa-custom-cursor-enabled input,
-  html.softonexa-custom-cursor-enabled textarea,
-  html.softonexa-custom-cursor-enabled select,
-  html.softonexa-custom-cursor-enabled .btn,
-  html.softonexa-custom-cursor-enabled .nav-link,
-  html.softonexa-custom-cursor-enabled .card,
-  html.softonexa-custom-cursor-enabled .interactive {
+  html.eduvidh-custom-cursor-enabled,
+  html.eduvidh-custom-cursor-enabled body,
+  html.eduvidh-custom-cursor-enabled a,
+  html.eduvidh-custom-cursor-enabled button,
+  html.eduvidh-custom-cursor-enabled [role="button"],
+  html.eduvidh-custom-cursor-enabled input,
+  html.eduvidh-custom-cursor-enabled textarea,
+  html.eduvidh-custom-cursor-enabled select,
+  html.eduvidh-custom-cursor-enabled .btn,
+  html.eduvidh-custom-cursor-enabled .nav-link,
+  html.eduvidh-custom-cursor-enabled .card,
+  html.eduvidh-custom-cursor-enabled .interactive {
     cursor: none !important;
   }
 }
 
 /* Master Root Container: Float on top of everything, pass all click/touch through */
-.softonexa-cursor-root {
+.eduvidh-cursor-root {
   position: fixed;
   inset: 0;
   width: 100vw;
@@ -35,12 +35,12 @@
   transition: opacity 0.28s ease;
 }
 
-.softonexa-cursor-root.is-visible {
+.eduvidh-cursor-root.is-visible {
   opacity: 1;
 }
 
 /* 1. Stardust Particle Trail Canvas */
-.softonexa-cursor-canvas {
+.eduvidh-cursor-canvas {
   position: fixed;
   inset: 0;
   width: 100vw;
@@ -172,7 +172,7 @@
   height: 7px;
   border-radius: 50%;
   background: #ffffff;
-  border: 1.5px solid #8b5cf6;
+  border: 1.5px solid #059669;
   box-shadow:
     0 0 6px rgba(5, 150, 105, 0.4),
     0 0 12px rgba(5, 150, 105, 0.18);
@@ -230,7 +230,7 @@
 
 /* Touch & Mobile Reset: Native Cursor Fully Restored */
 @media (hover: none) and (pointer: coarse) {
-  .softonexa-cursor-root {
+  .eduvidh-cursor-root {
     display: none !important;
   }
 }

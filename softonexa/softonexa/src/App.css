@@ -202,7 +202,7 @@
 }
 
 .mobile-toggle:hover {
-  background: rgba(118, 0, 232, 0.06);
+  background: rgba(5, 150, 105, 0.08);
 }
 
 .hamburger-bar {
@@ -256,7 +256,7 @@
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  box-shadow: -10px 0 40px rgba(118, 0, 232, 0.15);
+  box-shadow: -10px 0 40px rgba(6, 78, 59, 0.15);
   z-index: 9999;
   display: flex;
   flex-direction: column;
@@ -275,7 +275,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #ECE7F5;
+  border-bottom: 1px solid #E5E7EB;
 }
 
 .mobile-drawer-logo {
@@ -289,7 +289,7 @@
   height: 36px;
   border-radius: 9px;
   background: #F0FDF4;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   color: #17152B;
   display: flex;
   align-items: center;
@@ -335,10 +335,10 @@
 }
 
 .mobile-drawer-item.active {
-  background: linear-gradient(135deg, #F5EEFF 0%, #F0FDF4 100%);
-  color: #059669;
-  border-color: #D1FAE5;
-  box-shadow: 0 2px 8px rgba(118, 0, 232, 0.08);
+  background: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+  color: #064E3B;
+  border-color: #6EE7B7;
+  box-shadow: 0 2px 8px rgba(5, 150, 105, 0.12);
 }
 
 .mobile-item-arrow {
@@ -353,15 +353,15 @@
 
 .mobile-drawer-footer {
   padding: 20px;
-  border-top: 1px solid #ECE7F5;
+  border-top: 1px solid #E5E7EB;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  background: #FAF8FF;
+  background: #F7FAF7;
 }
 
 .mobile-drawer-cta-btn {
-  background: linear-gradient(135deg, #059669 0%, #9333EA 100%);
+  background: linear-gradient(135deg, #064E3B 0%, #059669 100%);
   color: #FFFFFF;
   border: none;
   border-radius: 12px;
@@ -373,7 +373,7 @@
   justify-content: center;
   gap: 8px;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(118, 0, 232, 0.25);
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.3);
   transition: all 0.2s ease;
   width: 100%;
 }

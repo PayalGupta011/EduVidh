@@ -421,7 +421,7 @@ export default function AdminTestimonials() {
               required
               rows={4}
               className="admin-form-textarea"
-              placeholder="What did the client say about Softonexa's services and deliverables?..."
+              placeholder="What did the client say about Eduvidh's services and deliverables?..."
               value={formData.content}
               onChange={(e) => setFormData({ ...formData, content: e.target.value })}
             />

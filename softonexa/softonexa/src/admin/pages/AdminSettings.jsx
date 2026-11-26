@@ -385,7 +385,7 @@ export default function AdminSettings() {
                   Reset All Data to Factory Defaults
                 </div>
                 <div style={{ fontSize: '12px', color: '#B91C1C', marginTop: '4px' }}>
-                  This will purge custom edits and restore the initial verified Softonexa demo dataset.
+                  This will purge custom edits and restore the initial verified Eduvidh demo dataset.
                 </div>
               </div>
 

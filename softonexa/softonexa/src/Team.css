@@ -1,8 +1,8 @@
 /* ==========================================================================
-   SOFTONEXA — Dedicated Our Team Page Styles
+   EDUVIDH — Dedicated Our Team Page Styles
    Brand Palette:
      - Primary Purple: #7900FF / #059669
-     - Accent Purple: #10B981 / #9333EA / #6EE7B7
+     - Accent Purple: #10B981 / #059669 / #6EE7B7
      - Deep Navy / Text: #0F0D2E / #17152B
      - Secondary Text: #5B5575 / #6E688A
      - Soft Background: #F0FDF4 / #F9F6FE
@@ -98,7 +98,7 @@
 
 .team-hero-heading .highlight-text {
   color: #7900FF;
-  background: linear-gradient(135deg, #7900FF 0%, #10B981 50%, #9333EA 100%);
+  background: linear-gradient(135deg, #7900FF 0%, #10B981 50%, #059669 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
@@ -318,7 +318,7 @@
   margin: 0 auto 20px auto;
   border-radius: 50%;
   padding: 4px;
-  background: linear-gradient(135deg, #7900FF 0%, #6EE7B7 50%, #9333EA 100%);
+  background: linear-gradient(135deg, #7900FF 0%, #6EE7B7 50%, #059669 100%);
   box-shadow: 0 8px 24px rgba(121, 0, 255, 0.22);
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
 }

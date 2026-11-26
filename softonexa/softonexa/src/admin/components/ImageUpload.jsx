@@ -42,7 +42,7 @@ export default function ImageUpload({
       {value ? (
         <div
           style={{
-            border: '1px solid #ECE7F5',
+            border: '1px solid #E5E7EB',
             borderRadius: '14px',
             overflow: 'hidden',
             background: '#F0FDF4',

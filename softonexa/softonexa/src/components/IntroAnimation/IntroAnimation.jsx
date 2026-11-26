@@ -106,7 +106,7 @@ export default function IntroAnimation({ onComplete }) {
     }
 
     try {
-      sessionStorage.setItem('softonexa_intro_seen', 'true')
+      sessionStorage.setItem('eduvidh_intro_seen', 'true')
     } catch (e) {}
 
     setTimeout(() => {

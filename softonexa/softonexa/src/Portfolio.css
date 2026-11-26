@@ -1,8 +1,8 @@
 /* ==========================================================================
-   SOFTONEXA — Dedicated Portfolio Page Styles
+   EDUVIDH — Dedicated Portfolio Page Styles
    2D Modern Website UI Design System (100% matching specifications):
    - Color Palette:
-     - Background: #F8F5FF
+     - Background: #F7FAF7
      - Primary Purple: #059669
      - Secondary Purple: #34D399
      - Dark Text: #17152F
@@ -18,7 +18,7 @@
 .portfolio-page-root {
   width: 100%;
   max-width: 100%;
-  background: #F8F5FF;
+  background: #F7FAF7;
   overflow-x: hidden;
   overflow-x: clip;
   box-sizing: border-box;
@@ -31,7 +31,7 @@
   position: relative;
   width: 100%;
   padding: 100px 0 80px 0;
-  background: radial-gradient(circle at 65% 20%, rgba(243, 234, 255, 0.7) 0%, #FAF8FF 38%, #F8F5FF 85%);
+  background: radial-gradient(circle at 65% 20%, rgba(243, 234, 255, 0.7) 0%, #F7FAF7 38%, #F7FAF7 85%);
   overflow: hidden;
   border-bottom: 1px solid rgba(233, 221, 248, 0.6);
 }
@@ -650,7 +650,7 @@
 }
 
 .portfolio-tag-pill {
-  background: #F8F5FF;
+  background: #F7FAF7;
   border: 1px solid #EBE2F5;
   border-radius: 8px;
   padding: 5px 11px;

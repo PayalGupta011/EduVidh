@@ -1,7 +1,7 @@
 /* ==========================================================================
-   SOFTONEXA Admin Dashboard — Enterprise SaaS Styling
+   EDUVIDH Admin Dashboard — Enterprise SaaS Styling
    100% Self-Contained, Pixel-Perfect CSS
-   Primary Brand: #059669 | Secondary: #9333EA | Background: #F8F7FC
+   Primary Brand: #059669 | Secondary: #059669 | Background: #F8F7FC
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
@@ -45,7 +45,7 @@
 .admin-sidebar {
   width: 260px;
   background: #FFFFFF;
-  border-right: 1px solid #ECE7F5;
+  border-right: 1px solid #E5E7EB;
   display: flex;
   flex-direction: column;
   position: fixed;
@@ -83,7 +83,7 @@
   width: 40px;
   height: 40px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #059669 0%, #9333EA 100%);
+  background: linear-gradient(135deg, #059669 0%, #059669 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -91,7 +91,7 @@
   font-weight: 800;
   font-size: 18px;
   flex-shrink: 0;
-  box-shadow: 0 4px 12px rgba(118, 0, 232, 0.28);
+  box-shadow: 0 4px 12px rgba(5, 150, 105,  0.28);
 }
 
 .admin-brand-text {
@@ -226,7 +226,7 @@
 .admin-header {
   height: 72px;
   background: #FFFFFF;
-  border-bottom: 1px solid #ECE7F5;
+  border-bottom: 1px solid #E5E7EB;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -246,7 +246,7 @@
   width: 36px;
   height: 36px;
   border-radius: 9px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   background: #FFFFFF;
   color: #5B5573;
   display: flex;
@@ -310,7 +310,7 @@
 .admin-view-site-btn:hover {
   background: #ECFDF5;
   transform: translateY(-1px);
-  box-shadow: 0 2px 8px rgba(118, 0, 232, 0.1);
+  box-shadow: 0 2px 8px rgba(5, 150, 105,  0.1);
 }
 
 .admin-notification-btn {
@@ -318,7 +318,7 @@
   width: 38px;
   height: 38px;
   border-radius: 9px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   background: #FFFFFF;
   color: #5B5573;
   display: flex;
@@ -361,7 +361,7 @@
   gap: 10px;
   padding: 5px 10px 5px 5px;
   border-radius: 12px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   background: #FFFFFF;
   cursor: pointer;
   transition: all 0.18s ease;
@@ -369,7 +369,7 @@
 
 .admin-user-profile-btn:hover {
   border-color: #A7F3D0;
-  box-shadow: 0 2px 10px rgba(118, 0, 232, 0.08);
+  box-shadow: 0 2px 10px rgba(5, 150, 105,  0.08);
 }
 
 .admin-user-avatar {
@@ -406,7 +406,7 @@
   top: calc(100% + 8px);
   width: 220px;
   background: #FFFFFF;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   border-radius: 14px;
   box-shadow: 0 12px 30px rgba(23, 21, 45, 0.12);
   padding: 6px;
@@ -499,10 +499,10 @@
    -------------------------------------------------------------------------- */
 .admin-card {
   background: #FFFFFF;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   border-radius: 18px;
   padding: 24px;
-  box-shadow: 0 2px 10px rgba(118, 0, 232, 0.03);
+  box-shadow: 0 2px 10px rgba(5, 150, 105,  0.03);
   margin-bottom: 24px;
 }
 
@@ -601,7 +601,7 @@
 .admin-root select:focus {
   border-color: #059669;
   background: #FFFFFF;
-  box-shadow: 0 0 0 3.5px rgba(118, 0, 232, 0.12);
+  box-shadow: 0 0 0 3.5px rgba(5, 150, 105,  0.12);
 }
 
 .admin-input::placeholder,
@@ -663,7 +663,7 @@
 .admin-stat-edit-card {
   padding: 16px;
   border-radius: 14px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   background: #F0FDF4;
   display: flex;
   flex-direction: column;
@@ -673,7 +673,7 @@
 
 .admin-stat-edit-card:hover {
   border-color: #A7F3D0;
-  box-shadow: 0 4px 14px rgba(118, 0, 232, 0.06);
+  box-shadow: 0 4px 14px rgba(5, 150, 105,  0.06);
 }
 
 .admin-stat-tag {
@@ -692,7 +692,7 @@
   border: 1.5px solid #E2D9F3;
   border-radius: 20px;
   padding: 24px;
-  box-shadow: 0 4px 20px rgba(118, 0, 232, 0.06);
+  box-shadow: 0 4px 20px rgba(5, 150, 105,  0.06);
   position: sticky;
   top: 96px;
 }
@@ -716,7 +716,7 @@
   border-radius: 16px;
   background: linear-gradient(135deg, #F0FDF4 0%, #ECFDF5 100%);
   border: 1px solid #E2D9F3;
-  box-shadow: inset 0 2px 6px rgba(118, 0, 232, 0.04);
+  box-shadow: inset 0 2px 6px rgba(5, 150, 105,  0.04);
 }
 
 .admin-preview-title {
@@ -752,11 +752,11 @@
 .admin-preview-cta-primary {
   padding: 8px 16px;
   border-radius: 8px;
-  background: linear-gradient(135deg, #059669 0%, #9333EA 100%);
+  background: linear-gradient(135deg, #059669 0%, #059669 100%);
   color: #FFFFFF;
   font-size: 12px;
   font-weight: 700;
-  box-shadow: 0 2px 8px rgba(118, 0, 232, 0.2);
+  box-shadow: 0 2px 8px rgba(5, 150, 105,  0.2);
 }
 
 .admin-preview-cta-secondary {
@@ -798,13 +798,13 @@
    DASHBOARD SPECIFIC: Top Banner
    -------------------------------------------------------------------------- */
 .admin-banner {
-  background: linear-gradient(135deg, #6B00D7 0%, #059669 50%, #9333EA 100%);
+  background: linear-gradient(135deg, #064E3B 0%, #059669 50%, #059669 100%);
   border-radius: 20px;
   padding: 30px 34px;
   color: #FFFFFF;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 10px 30px -4px rgba(118, 0, 232, 0.28);
+  box-shadow: 0 10px 30px -4px rgba(5, 150, 105,  0.28);
   margin-bottom: 24px;
 }
 
@@ -924,10 +924,10 @@
 
 .admin-stat-card {
   background: #FFFFFF;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   border-radius: 18px;
   padding: 22px 24px;
-  box-shadow: 0 2px 10px rgba(118, 0, 232, 0.03);
+  box-shadow: 0 2px 10px rgba(5, 150, 105,  0.03);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -938,7 +938,7 @@
 
 .admin-stat-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(118, 0, 232, 0.08);
+  box-shadow: 0 10px 24px rgba(5, 150, 105,  0.08);
   border-color: #A7F3D0;
 }
 
@@ -1123,15 +1123,15 @@
 }
 
 .admin-btn-primary {
-  background: linear-gradient(135deg, #059669 0%, #9333EA 100%) !important;
+  background: linear-gradient(135deg, #059669 0%, #059669 100%) !important;
   color: #FFFFFF !important;
-  box-shadow: 0 4px 14px rgba(118, 0, 232, 0.28) !important;
+  box-shadow: 0 4px 14px rgba(5, 150, 105,  0.28) !important;
 }
 
 .admin-btn-primary:hover:not(:disabled) {
   background: linear-gradient(135deg, #6500C7 0%, #059669 100%) !important;
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(118, 0, 232, 0.35) !important;
+  box-shadow: 0 6px 18px rgba(5, 150, 105,  0.35) !important;
 }
 
 .admin-btn-primary:disabled {
@@ -1161,7 +1161,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   background: #FFFFFF;
   color: #5B5573;
   cursor: pointer;
@@ -1185,10 +1185,10 @@
    -------------------------------------------------------------------------- */
 .admin-datatable-container {
   background: #FFFFFF;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 2px 10px rgba(118, 0, 232, 0.03);
+  box-shadow: 0 2px 10px rgba(5, 150, 105,  0.03);
 }
 
 .admin-datatable-toolbar {
@@ -1208,7 +1208,7 @@
   gap: 10px;
   padding: 8px 14px;
   border-radius: 10px;
-  border: 1.5px solid #ECE7F5;
+  border: 1.5px solid #E5E7EB;
   background: #F0FDF4;
   flex: 1;
   max-width: 380px;
@@ -1237,14 +1237,14 @@
 }
 
 .admin-table th {
-  background: #FAF8FF;
+  background: #F7FAF7;
   color: #6B7280;
   font-weight: 700;
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   padding: 14px 20px;
-  border-bottom: 1px solid #ECE7F5;
+  border-bottom: 1px solid #E5E7EB;
   white-space: nowrap;
 }
 
@@ -1256,7 +1256,7 @@
 }
 
 .admin-table tr:hover td {
-  background: #FAF8FF;
+  background: #F7FAF7;
 }
 
 .admin-table td img {
@@ -1271,13 +1271,13 @@
 
 .admin-datatable-pagination {
   padding: 14px 20px;
-  border-top: 1px solid #ECE7F5;
+  border-top: 1px solid #E5E7EB;
   display: flex;
   align-items: center;
   justify-content: space-between;
   font-size: 12.5px;
   color: #6B7280;
-  background: #FAF8FF;
+  background: #F7FAF7;
 }
 
 .admin-pagination-btns {
@@ -1289,7 +1289,7 @@
 .admin-pagination-btn {
   padding: 6px 12px;
   border-radius: 8px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   background: #FFFFFF;
   color: #5B5573;
   font-weight: 600;
@@ -1363,7 +1363,7 @@
 .admin-modal-content {
   background: #FFFFFF;
   border-radius: 20px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   width: 100%;
   max-width: 640px;
   max-height: 90vh;
@@ -1430,7 +1430,7 @@
   border-radius: 12px;
   overflow: hidden;
   background: #F0FDF4;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1461,7 +1461,7 @@
   background: #FFFFFF;
   border-radius: 12px;
   padding: 14px 18px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   box-shadow: 0 10px 30px rgba(23, 21, 45, 0.12);
   display: flex;
   align-items: center;
@@ -1496,10 +1496,10 @@
 
 .admin-project-card {
   background: #FFFFFF;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 2px 10px rgba(118, 0, 232, 0.03);
+  box-shadow: 0 2px 10px rgba(5, 150, 105,  0.03);
   display: flex;
   flex-direction: column;
   transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
@@ -1508,7 +1508,7 @@
 .admin-project-card:hover {
   transform: translateY(-2px);
   border-color: #A7F3D0;
-  box-shadow: 0 8px 24px rgba(118, 0, 232, 0.09);
+  box-shadow: 0 8px 24px rgba(5, 150, 105,  0.09);
 }
 
 .admin-project-card-thumb-wrap {
@@ -1618,7 +1618,7 @@
 
 .admin-project-card-footer {
   padding: 12px 18px;
-  background: #FAF8FF;
+  background: #F7FAF7;
   border-top: 1px solid #F3EDF9;
   display: flex;
   align-items: center;
@@ -1636,10 +1636,10 @@
 
 .admin-service-card {
   background: #FFFFFF;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 2px 10px rgba(118, 0, 232, 0.03);
+  box-shadow: 0 2px 10px rgba(5, 150, 105,  0.03);
   display: flex;
   flex-direction: column;
   transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
@@ -1649,12 +1649,12 @@
 .admin-service-card:hover {
   transform: translateY(-2px);
   border-color: #A7F3D0;
-  box-shadow: 0 8px 24px rgba(118, 0, 232, 0.09);
+  box-shadow: 0 8px 24px rgba(5, 150, 105,  0.09);
 }
 
 .admin-service-card.featured {
   border-color: #6EE7B7;
-  box-shadow: 0 4px 18px rgba(118, 0, 232, 0.08);
+  box-shadow: 0 4px 18px rgba(5, 150, 105,  0.08);
 }
 
 .admin-service-card-thumb-wrap {
@@ -1676,7 +1676,7 @@
   width: auto;
   height: auto;
   object-fit: contain;
-  filter: drop-shadow(0 6px 14px rgba(118, 0, 232, 0.16));
+  filter: drop-shadow(0 6px 14px rgba(5, 150, 105,  0.16));
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -1747,7 +1747,7 @@
 
 .admin-service-card-footer {
   padding: 12px 18px;
-  background: #FAF8FF;
+  background: #F7FAF7;
   border-top: 1px solid #F3EDF9;
   display: flex;
   align-items: center;
@@ -1874,7 +1874,7 @@
   width: 38px;
   height: 38px;
   border-radius: 9px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   background: #F0FDF4;
   color: #17152B;
   align-items: center;
@@ -1895,7 +1895,7 @@
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  border: 1px solid #ECE7F5;
+  border: 1px solid #E5E7EB;
   background: #F0FDF4;
   color: #8C86A2;
   align-items: center;
@@ -2073,7 +2073,7 @@
   background: 
     radial-gradient(circle at 12% 18%, rgba(220, 185, 255, 0.45) 0%, transparent 40%),
     radial-gradient(circle at 88% 82%, rgba(110, 231, 183, 0.25) 0%, transparent 45%),
-    linear-gradient(135deg, #F0FDF4 0%, #F5EEFF 50%, #ECE4FA 100%);
+    linear-gradient(135deg, #F0FDF4 0%, #ECFDF5 50%, #ECE4FA 100%);
   position: relative;
   overflow: hidden;
   box-sizing: border-box;
@@ -2108,7 +2108,7 @@
   right: -120px;
   width: 400px;
   height: 400px;
-  background: rgba(118, 0, 232, 0.18);
+  background: rgba(5, 150, 105,  0.18);
 }
 
 /* Main Login Box */
@@ -2145,14 +2145,14 @@
   width: 60px;
   height: 60px;
   border-radius: 18px;
-  background: linear-gradient(135deg, #059669 0%, #9333EA 50%, #10B981 100%);
+  background: linear-gradient(135deg, #059669 0%, #059669 50%, #10B981 100%);
   display: flex;
   align-items: center;
   justify-content: center;
   color: #FFFFFF;
   font-size: 26px;
   font-weight: 900;
-  box-shadow: 0 10px 25px rgba(118, 0, 232, 0.35);
+  box-shadow: 0 10px 25px rgba(5, 150, 105,  0.35);
   margin-bottom: 16px;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -2292,7 +2292,7 @@
 .admin-login-input:focus {
   border-color: #059669;
   background: #FFFFFF;
-  box-shadow: 0 0 0 4px rgba(118, 0, 232, 0.12);
+  box-shadow: 0 0 0 4px rgba(5, 150, 105,  0.12);
 }
 
 .admin-login-input:focus ~ .admin-login-input-icon,
@@ -2373,8 +2373,8 @@
   letter-spacing: 0.01em !important;
   color: #FFFFFF !important;
   background-color: #059669 !important;
-  background: linear-gradient(135deg, #059669 0%, #9333EA 50%, #10B981 100%) !important;
-  box-shadow: 0 10px 28px -4px rgba(118, 0, 232, 0.45) !important;
+  background: linear-gradient(135deg, #059669 0%, #059669 50%, #10B981 100%) !important;
+  box-shadow: 0 10px 28px -4px rgba(5, 150, 105,  0.45) !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -2393,7 +2393,7 @@
 
 .admin-login-submit-btn:hover:not(:disabled) {
   transform: translateY(-2px) !important;
-  box-shadow: 0 14px 34px -4px rgba(118, 0, 232, 0.58) !important;
+  box-shadow: 0 14px 34px -4px rgba(5, 150, 105,  0.58) !important;
   filter: brightness(1.05) !important;
   background: linear-gradient(135deg, #6b00d1 0%, #8324d6 50%, #9945e8 100%) !important;
 }

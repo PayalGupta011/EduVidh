@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SOFTONEXA DESIGN SYSTEM & SECTIONS STYLING
+   EDUVIDH DESIGN SYSTEM & SECTIONS STYLING
    Brand:
    - Primary Purple: #059669
    - Secondary Purple: #059669
@@ -1048,7 +1048,7 @@
 }
 
 /* ==========================================================================
-   SECTION 03 — WHY CHOOSE SOFTONEXA? (Redesigned SaaS 3D Cards)
+   SECTION 03 — WHY CHOOSE EDUVIDH? (Redesigned SaaS 3D Cards)
    ========================================================================== */
 .section-why {
   position: relative;
@@ -3606,7 +3606,7 @@
     width: 58px;
     height: 58px;
     border-radius: 12px;
-    background: #F8F5FF;
+    background: #F7FAF7;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -4038,7 +4038,7 @@
   width: 52px;
   height: 52px;
   border-radius: 16px;
-  background: #F8F5FF;
+  background: #F7FAF7;
   border: 1px solid rgba(5, 150, 105, 0.12);
   display: flex;
   align-items: center;
@@ -4077,7 +4077,7 @@
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: #F8F5FF;
+  background: #F7FAF7;
   border: 1px solid rgba(5, 150, 105, 0.12);
   color: #77738F;
   display: flex;
@@ -5431,7 +5431,7 @@
    SECTION — COMPANY JOURNEY & EVOLUTION TIMELINE
    ========================================================================== */
 .section-journey {
-  background: radial-gradient(circle at 30% 20%, rgba(236, 253, 245, 0.5) 0%, #FAF8FF 70%);
+  background: radial-gradient(circle at 30% 20%, rgba(236, 253, 245, 0.5) 0%, #F7FAF7 70%);
   padding: 120px 0;
   position: relative;
   overflow: hidden;
@@ -5444,7 +5444,7 @@
   right: 10%;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(118, 0, 232, 0.08) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(5, 150, 105,  0.08) 0%, transparent 70%);
   filter: blur(50px);
   pointer-events: none;
   z-index: 1;
@@ -5532,7 +5532,7 @@
   border: 1px solid #EAE1F5;
   border-radius: 20px;
   padding: 22px 18px;
-  box-shadow: 0 10px 24px -6px rgba(118, 0, 232, 0.06);
+  box-shadow: 0 10px 24px -6px rgba(5, 150, 105,  0.06);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -5542,8 +5542,8 @@
 
 .journey-stat-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(118, 0, 232, 0.3);
-  box-shadow: 0 14px 28px -6px rgba(118, 0, 232, 0.16);
+  border-color: rgba(5, 150, 105,  0.3);
+  box-shadow: 0 14px 28px -6px rgba(5, 150, 105,  0.16);
 }
 
 .journey-stat-icon-box {
@@ -5555,7 +5555,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 10px rgba(118, 0, 232, 0.08);
+  box-shadow: 0 4px 10px rgba(5, 150, 105,  0.08);
 }
 
 .journey-stat-body {
@@ -5590,7 +5590,7 @@
   border: 1.5px solid #EAE1F5;
   border-radius: 28px;
   padding: 34px 34px 30px;
-  box-shadow: 0 24px 50px -12px rgba(23, 20, 45, 0.08), 0 12px 30px -6px rgba(118, 0, 232, 0.12);
+  box-shadow: 0 24px 50px -12px rgba(23, 20, 45, 0.08), 0 12px 30px -6px rgba(5, 150, 105,  0.12);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
@@ -5639,7 +5639,7 @@
   width: 3px;
   background: linear-gradient(180deg, #A7F3D0 0%, #059669 60%, #059669 100%);
   border-radius: 2px;
-  box-shadow: 0 0 8px rgba(118, 0, 232, 0.35);
+  box-shadow: 0 0 8px rgba(5, 150, 105,  0.35);
   z-index: 1;
 }
 
@@ -5665,7 +5665,7 @@
   font-weight: 800;
   color: #059669;
   background: #ECFDF5;
-  border: 1px solid rgba(118, 0, 232, 0.16);
+  border: 1px solid rgba(5, 150, 105,  0.16);
   padding: 4px 10px;
   border-radius: 999px;
   letter-spacing: 0.02em;
@@ -5676,7 +5676,7 @@
   background: #059669;
   color: #FFFFFF;
   border-color: #059669;
-  box-shadow: 0 4px 12px rgba(118, 0, 232, 0.35);
+  box-shadow: 0 4px 12px rgba(5, 150, 105,  0.35);
 }
 
 .timeline-node-col {
@@ -5692,7 +5692,7 @@
   border-radius: 50%;
   background: #FFFFFF;
   border: 3px solid #059669;
-  box-shadow: 0 0 8px rgba(118, 0, 232, 0.4);
+  box-shadow: 0 0 8px rgba(5, 150, 105,  0.4);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -5705,14 +5705,14 @@
   height: 18px;
   background: #059669;
   border: 3.5px solid #FFFFFF;
-  box-shadow: 0 0 16px rgba(118, 0, 232, 0.85);
+  box-shadow: 0 0 16px rgba(5, 150, 105,  0.85);
 }
 
 .node-pulse-halo {
   position: absolute;
   inset: -6px;
   border-radius: 50%;
-  border: 1.5px solid rgba(118, 0, 232, 0.55);
+  border: 1.5px solid rgba(5, 150, 105,  0.55);
   animation: nodeHaloPulse 2s ease-in-out infinite;
 }
 
@@ -5739,21 +5739,21 @@
 
 .card-standard-white:hover {
   transform: translateX(4px);
-  border-color: rgba(118, 0, 232, 0.3);
-  box-shadow: 0 10px 24px -4px rgba(118, 0, 232, 0.12);
+  border-color: rgba(5, 150, 105,  0.3);
+  box-shadow: 0 10px 24px -4px rgba(5, 150, 105,  0.12);
 }
 
 /* Featured Purple Gradient Card (TODAY) */
 .card-featured-purple {
   background: linear-gradient(135deg, #059669 0%, #059669 100%);
   border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 12px 28px -6px rgba(118, 0, 232, 0.22);
+  box-shadow: 0 12px 28px -6px rgba(5, 150, 105,  0.22);
   transform: scale(1.02);
 }
 
 .card-featured-purple:hover {
   transform: scale(1.03) translateX(3px);
-  box-shadow: 0 16px 32px -6px rgba(118, 0, 232, 0.28);
+  box-shadow: 0 16px 32px -6px rgba(5, 150, 105,  0.28);
 }
 
 .milestone-text-wrap {
@@ -5804,7 +5804,7 @@
   max-width: 62px;
   max-height: 62px;
   object-fit: contain;
-  filter: drop-shadow(0 6px 12px rgba(118, 0, 232, 0.16));
+  filter: drop-shadow(0 6px 12px rgba(5, 150, 105,  0.16));
   transition: transform 0.3s ease;
 }
 
@@ -5866,7 +5866,7 @@
    SECTION — CORE FOUNDATIONS (MISSION, VISION, VALUES & 3D PLATFORMS)
    ========================================================================== */
 .section-foundations {
-  background: radial-gradient(circle at 50% 25%, rgba(236, 253, 245, 0.45) 0%, #FAF8FF 70%);
+  background: radial-gradient(circle at 50% 25%, rgba(236, 253, 245, 0.45) 0%, #F7FAF7 70%);
   padding: 120px 0 130px 0;
   position: relative;
   overflow: hidden;
@@ -5886,13 +5886,13 @@
 .foundations-corner-shape.top-left {
   top: -140px;
   left: -140px;
-  background: radial-gradient(circle, rgba(118, 0, 232, 0.12) 0%, rgba(236, 253, 245, 0.35) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(5, 150, 105,  0.12) 0%, rgba(236, 253, 245, 0.35) 50%, transparent 70%);
 }
 
 .foundations-corner-shape.bottom-right {
   bottom: -140px;
   right: -140px;
-  background: radial-gradient(circle, rgba(118, 0, 232, 0.12) 0%, rgba(236, 253, 245, 0.35) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(5, 150, 105,  0.12) 0%, rgba(236, 253, 245, 0.35) 50%, transparent 70%);
 }
 
 .foundations-dots-matrix {
@@ -5962,7 +5962,7 @@
   border-radius: 28px;
   border: 1.5px solid #EAE1F5;
   padding: 38px 32px 34px;
-  box-shadow: 0 16px 40px -10px rgba(23, 20, 45, 0.07), 0 8px 20px -6px rgba(118, 0, 232, 0.06);
+  box-shadow: 0 16px 40px -10px rgba(23, 20, 45, 0.07), 0 8px 20px -6px rgba(5, 150, 105,  0.06);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -5990,15 +5990,15 @@
 .foundation-glass-card:hover {
   animation-play-state: paused;
   transform: translateY(-8px);
-  border-color: rgba(118, 0, 232, 0.35);
-  box-shadow: 0 24px 50px -10px rgba(23, 20, 45, 0.1), 0 16px 36px -6px rgba(118, 0, 232, 0.18);
+  border-color: rgba(5, 150, 105,  0.35);
+  box-shadow: 0 24px 50px -10px rgba(23, 20, 45, 0.1), 0 16px 36px -6px rgba(5, 150, 105,  0.18);
 }
 
 /* Prominent Center Card (Our Vision) */
 .foundation-glass-card.is-prominent-center {
   background: linear-gradient(180deg, #FFFFFF 0%, #FAF6FF 100%);
-  border: 1.5px solid rgba(118, 0, 232, 0.45);
-  box-shadow: 0 24px 50px -10px rgba(23, 20, 45, 0.1), 0 14px 34px -8px rgba(118, 0, 232, 0.22);
+  border: 1.5px solid rgba(5, 150, 105,  0.45);
+  box-shadow: 0 24px 50px -10px rgba(23, 20, 45, 0.1), 0 14px 34px -8px rgba(5, 150, 105,  0.22);
   transform: translateY(-4px);
   animation: foundationCenterCardFloat 6s ease-in-out infinite 1.5s;
 }
@@ -6015,8 +6015,8 @@
 .foundation-glass-card.is-prominent-center:hover {
   animation-play-state: paused;
   transform: translateY(-12px);
-  box-shadow: 0 20px 42px -12px rgba(23, 20, 45, 0.08), 0 10px 24px -8px rgba(118, 0, 232, 0.12);
-  border-color: rgba(118, 0, 232, 0.4);
+  box-shadow: 0 20px 42px -12px rgba(23, 20, 45, 0.08), 0 10px 24px -8px rgba(5, 150, 105,  0.12);
+  border-color: rgba(5, 150, 105,  0.4);
 }
 
 /* Card Header with Icon Box & Pill Badge */
@@ -6033,12 +6033,12 @@
   height: 52px;
   border-radius: 16px;
   background: linear-gradient(135deg, #ECFDF5 0%, #EDE2FE 100%);
-  border: 1px solid rgba(118, 0, 232, 0.18);
+  border: 1px solid rgba(5, 150, 105,  0.18);
   color: #059669;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 18px -4px rgba(118, 0, 232, 0.14);
+  box-shadow: 0 8px 18px -4px rgba(5, 150, 105,  0.14);
   transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
 }
 
@@ -6168,7 +6168,7 @@
    Matches exact reference design: media_1793908469478_d7034d6d.jpg
    ========================================================================== */
 .section-discipline {
-  background: radial-gradient(circle at 50% 25%, rgba(236, 253, 245, 0.5) 0%, #FAF8FF 75%);
+  background: radial-gradient(circle at 50% 25%, rgba(236, 253, 245, 0.5) 0%, #F7FAF7 75%);
   padding: 110px 0 120px 0;
   position: relative;
   overflow: hidden;
@@ -6188,13 +6188,13 @@
 .discipline-corner-shape.top-left {
   top: -150px;
   left: -150px;
-  background: radial-gradient(circle, rgba(118, 0, 232, 0.14) 0%, rgba(236, 253, 245, 0.4) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(5, 150, 105,  0.14) 0%, rgba(236, 253, 245, 0.4) 50%, transparent 70%);
 }
 
 .discipline-corner-shape.bottom-right {
   bottom: -150px;
   right: -150px;
-  background: radial-gradient(circle, rgba(118, 0, 232, 0.12) 0%, rgba(236, 253, 245, 0.35) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(5, 150, 105,  0.12) 0%, rgba(236, 253, 245, 0.35) 50%, transparent 70%);
 }
 
 .discipline-dots-matrix {
@@ -6286,7 +6286,7 @@
   border-radius: 28px;
   border: 1.5px solid #EAE1F5;
   padding: 36px 26px 30px;
-  box-shadow: 0 16px 38px -10px rgba(23, 20, 45, 0.06), 0 6px 18px -4px rgba(118, 0, 232, 0.05);
+  box-shadow: 0 16px 38px -10px rgba(23, 20, 45, 0.06), 0 6px 18px -4px rgba(5, 150, 105,  0.05);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -6314,8 +6314,8 @@
 .discipline-card:hover {
   animation-play-state: paused;
   transform: translateY(-8px);
-  border-color: rgba(118, 0, 232, 0.35);
-  box-shadow: 0 24px 50px -10px rgba(23, 20, 45, 0.1), 0 16px 36px -6px rgba(118, 0, 232, 0.18);
+  border-color: rgba(5, 150, 105,  0.35);
+  box-shadow: 0 24px 50px -10px rgba(23, 20, 45, 0.1), 0 16px 36px -6px rgba(5, 150, 105,  0.18);
 }
 
 /* Card Header: Icon Box & Number Badge */
@@ -6332,11 +6332,11 @@
   height: 48px;
   border-radius: 15px;
   background: linear-gradient(135deg, #ECFDF5 0%, #EDE2FE 100%);
-  border: 1px solid rgba(118, 0, 232, 0.18);
+  border: 1px solid rgba(5, 150, 105,  0.18);
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 18px -4px rgba(118, 0, 232, 0.12);
+  box-shadow: 0 8px 18px -4px rgba(5, 150, 105,  0.12);
   transition: transform 0.3s ease, background 0.3s ease;
 }
 
@@ -6513,7 +6513,7 @@
    100% matched to reference image: media_1793908906891_b2f8b9fe.jpg
    ========================================================================== */
 .section-process-pipe {
-  background: radial-gradient(circle at 50% 25%, rgba(236, 253, 245, 0.5) 0%, #FAF8FF 75%);
+  background: radial-gradient(circle at 50% 25%, rgba(236, 253, 245, 0.5) 0%, #F7FAF7 75%);
   padding: 115px 0 130px 0;
   position: relative;
   overflow: hidden;
@@ -6533,13 +6533,13 @@
 .proc-corner-shape.top-left {
   top: -160px;
   left: -160px;
-  background: radial-gradient(circle, rgba(118, 0, 232, 0.14) 0%, rgba(236, 253, 245, 0.4) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(5, 150, 105,  0.14) 0%, rgba(236, 253, 245, 0.4) 50%, transparent 70%);
 }
 
 .proc-corner-shape.bottom-right {
   bottom: -160px;
   right: -160px;
-  background: radial-gradient(circle, rgba(118, 0, 232, 0.12) 0%, rgba(236, 253, 245, 0.35) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(5, 150, 105,  0.12) 0%, rgba(236, 253, 245, 0.35) 50%, transparent 70%);
 }
 
 .proc-dots-matrix {
@@ -6660,7 +6660,7 @@
   transform: translate(-50%, -50%);
   width: 150px;
   height: 150px;
-  background: radial-gradient(circle, rgba(118, 0, 232, 0.22) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(5, 150, 105,  0.22) 0%, transparent 70%);
   filter: blur(14px);
 }
 
@@ -6668,7 +6668,7 @@
   max-width: 175px;
   max-height: 165px;
   object-fit: contain;
-  filter: drop-shadow(0 14px 24px rgba(118, 0, 232, 0.24));
+  filter: drop-shadow(0 14px 24px rgba(5, 150, 105,  0.24));
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -6684,7 +6684,7 @@
   width: 130px;
   height: 16px;
   border-radius: 50%;
-  background: radial-gradient(ellipse at center, rgba(118, 0, 232, 0.36) 0%, rgba(118, 0, 232, 0) 70%);
+  background: radial-gradient(ellipse at center, rgba(5, 150, 105,  0.36) 0%, rgba(5, 150, 105,  0) 70%);
   filter: blur(3px);
 }
 
@@ -6706,7 +6706,7 @@
   border-radius: 50%;
   background: #FFFFFF;
   border: 2.5px solid #059669;
-  box-shadow: 0 0 12px rgba(118, 0, 232, 0.65);
+  box-shadow: 0 0 12px rgba(5, 150, 105,  0.65);
   transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
 }
 
@@ -6723,7 +6723,7 @@
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  border: 1.5px solid rgba(118, 0, 232, 0.35);
+  border: 1.5px solid rgba(5, 150, 105,  0.35);
   animation: procNodePulse 3s ease-in-out infinite;
 }
 
@@ -6747,7 +6747,7 @@
   border-radius: 28px;
   border: 1.5px solid #EAE1F5;
   padding: 32px 26px 30px;
-  box-shadow: 0 16px 38px -10px rgba(23, 20, 45, 0.06), 0 6px 18px -4px rgba(118, 0, 232, 0.05);
+  box-shadow: 0 16px 38px -10px rgba(23, 20, 45, 0.06), 0 6px 18px -4px rgba(5, 150, 105,  0.05);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -6760,8 +6760,8 @@
 
 .proc-column-unit:hover .proc-card {
   transform: translateY(-8px);
-  border-color: rgba(118, 0, 232, 0.35);
-  box-shadow: 0 24px 50px -10px rgba(23, 20, 45, 0.1), 0 16px 36px -6px rgba(118, 0, 232, 0.18);
+  border-color: rgba(5, 150, 105,  0.35);
+  box-shadow: 0 24px 50px -10px rgba(23, 20, 45, 0.1), 0 16px 36px -6px rgba(5, 150, 105,  0.18);
 }
 
 /* Stage Badge */
@@ -6888,7 +6888,7 @@
    SERVICES TECH STACK SECTION (100% MATCHING REFERENCE DESIGN)
    ========================================================================== */
 .section-tech-showcase {
-  background: radial-gradient(circle at 65% 18%, rgba(243, 234, 255, 0.75) 0%, #FAF8FF 38%, #FFFFFF 85%);
+  background: radial-gradient(circle at 65% 18%, rgba(243, 234, 255, 0.75) 0%, #F7FAF7 38%, #FFFFFF 85%);
   position: relative;
   overflow: hidden;
   padding: 110px 0 130px;

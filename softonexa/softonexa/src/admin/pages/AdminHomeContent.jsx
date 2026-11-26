@@ -153,7 +153,7 @@ export default function AdminHomeContent() {
                 onChange={(e) => handleChange('subheading', e.target.value)}
                 className="admin-textarea"
                 rows={4}
-                placeholder="Description of Softonexa's core value proposition..."
+                placeholder="Description of Eduvidh's core value proposition..."
               />
             </div>
           </div>
@@ -240,7 +240,7 @@ export default function AdminHomeContent() {
                 fontSize: '11px',
                 fontWeight: 700,
                 border: '1px solid #D1FAE5',
-                boxShadow: '0 1px 4px rgba(118, 0, 232, 0.08)',
+                boxShadow: '0 1px 4px rgba(5, 150, 105,  0.08)',
                 marginBottom: '12px'
               }}
             >

@@ -60,7 +60,7 @@ export default function AdminHeader({ activeTab, onNavigate }) {
             {titles[activeTab] || 'Administration'}
           </h1>
           <div className="admin-header-breadcrumb">
-            SOFTONEXA / <strong>{activeTab}</strong>
+            EDUVIDH / <strong>{activeTab}</strong>
           </div>
         </div>
       </div>
@@ -122,7 +122,7 @@ export default function AdminHeader({ activeTab, onNavigate }) {
             <div className="admin-header-dropdown">
               <div className="admin-dropdown-header">
                 <div className="admin-dropdown-name">{user?.name || 'Administrator'}</div>
-                <div className="admin-dropdown-email">{user?.email || 'admin@softonexa.com'}</div>
+                <div className="admin-dropdown-email">{user?.email || 'contact@eduvidh.com'}</div>
               </div>
 
               <button

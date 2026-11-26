@@ -482,7 +482,7 @@ export default function AdminInquiries() {
               }}
             >
               <a
-                href={`mailto:${selectedInquiry.email}?subject=Regarding Your Softonexa Project Inquiry`}
+                href={`mailto:${selectedInquiry.email}?subject=Regarding Your Eduvidh Project Inquiry`}
                 className="admin-btn admin-btn-outline"
                 style={{ textDecoration: 'none' }}
               >

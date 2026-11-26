@@ -104,7 +104,7 @@ export default function LeadCapturePopup({ isOpen, onClose }) {
   const handleDismiss = () => {
     // Record in sessionStorage so it doesn't show again this session
     try {
-      sessionStorage.setItem('softonexa_lead_popup_seen', 'true')
+      sessionStorage.setItem('eduvidh_lead_popup_seen', 'true')
     } catch (e) {}
 
     onClose()
@@ -204,7 +204,7 @@ export default function LeadCapturePopup({ isOpen, onClose }) {
         setIsSuccess(true)
         // Mark session so popup never reopens automatically
         try {
-          sessionStorage.setItem('softonexa_lead_popup_seen', 'true')
+          sessionStorage.setItem('eduvidh_lead_popup_seen', 'true')
         } catch (e) {}
 
         // Reset fields

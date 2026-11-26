@@ -173,7 +173,7 @@ export default function AdminAboutContent() {
           <div className="admin-card" style={{ marginBottom: 0 }}>
             <h3 className="admin-card-title" style={{ marginBottom: '20px' }}>
               <BookOpen size={17} style={{ color: '#059669' }} />
-              <span>Softonexa Evolution Story</span>
+              <span>Eduvidh Evolution Story</span>
             </h3>
 
             <div className="admin-form-group">
@@ -234,17 +234,17 @@ export default function AdminAboutContent() {
             </p>
 
             <div style={{ marginTop: '16px', display: 'flex', flexDirection: 'column', gap: '8px', borderTop: '1px solid #E2D9F3', paddingTop: '14px' }}>
-              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #ECE7F5' }}>
+              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #E5E7EB' }}>
                 <span style={{ fontSize: '11px', fontWeight: 800, color: '#059669', textTransform: 'uppercase' }}>Mission:</span>
                 <p style={{ fontSize: '11.5px', color: '#5B5573', marginTop: '2px' }}>{form.mission}</p>
               </div>
 
-              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #ECE7F5' }}>
+              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #E5E7EB' }}>
                 <span style={{ fontSize: '11px', fontWeight: 800, color: '#059669', textTransform: 'uppercase' }}>Vision:</span>
                 <p style={{ fontSize: '11.5px', color: '#5B5573', marginTop: '2px' }}>{form.vision}</p>
               </div>
 
-              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #ECE7F5' }}>
+              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #E5E7EB' }}>
                 <span style={{ fontSize: '11px', fontWeight: 800, color: '#059669', textTransform: 'uppercase' }}>Values:</span>
                 <p style={{ fontSize: '11.5px', color: '#5B5573', marginTop: '2px' }}>{form.values}</p>
               </div>

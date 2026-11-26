@@ -1,7 +1,7 @@
 {
-  "name": "softonexa-monorepo",
+  "name": "eduvidh-monorepo",
   "version": "1.0.0",
-  "description": "Softonexa Web Solutions - Full-Stack MERN Architecture",
+  "description": "Eduvidh Software & IT Services - Full-Stack MERN Architecture",
   "private": true,
   "scripts": {
     "start": "npm --prefix backend start",
@@ -19,6 +19,6 @@
     "express",
     "mongodb"
   ],
-  "author": "Softonexa Web Solution Pvt. Ltd."
+  "author": "Eduvidh Software & IT Services"
 }
 

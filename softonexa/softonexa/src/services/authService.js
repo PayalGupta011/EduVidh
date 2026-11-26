@@ -6,12 +6,12 @@
 
 import apiClient from './apiClient'
 
-const AUTH_TOKEN_KEY = 'softonexa_admin_jwt_token'
-const AUTH_USER_KEY = 'softonexa_admin_session_user'
+const AUTH_TOKEN_KEY = 'eduvidh_admin_jwt_token'
+const AUTH_USER_KEY = 'eduvidh_admin_session_user'
 
 // Configurable Demo Admin Credentials
 export const DEMO_CREDENTIALS = {
-  email: 'admin@softonexa.com',
+  email: 'contact@eduvidh.com',
   password: 'admin123',
   name: 'Aman Patel',
   role: 'Super Administrator',
@@ -41,9 +41,9 @@ export const authService = {
           localStorage.setItem(AUTH_TOKEN_KEY, res.token)
           localStorage.setItem(AUTH_USER_KEY, JSON.stringify(res.user))
           if (rememberMe) {
-            localStorage.setItem('softonexa_admin_remember', 'true')
+            localStorage.setItem('eduvidh_admin_remember', 'true')
           } else {
-            localStorage.removeItem('softonexa_admin_remember')
+            localStorage.removeItem('eduvidh_admin_remember')
           }
         } catch (e) {}
 
@@ -79,9 +79,9 @@ export const authService = {
         localStorage.setItem(AUTH_TOKEN_KEY, mockToken)
         localStorage.setItem(AUTH_USER_KEY, JSON.stringify(user))
         if (rememberMe) {
-          localStorage.setItem('softonexa_admin_remember', 'true')
+          localStorage.setItem('eduvidh_admin_remember', 'true')
         } else {
-          localStorage.removeItem('softonexa_admin_remember')
+          localStorage.removeItem('eduvidh_admin_remember')
         }
       } catch (e) {
         console.error('Failed to save session:', e)
@@ -92,7 +92,7 @@ export const authService = {
 
     return {
       success: false,
-      error: 'Invalid email or password. Please use demo credentials: admin@softonexa.com / admin123'
+      error: 'Invalid email or password. Please use demo credentials: contact@eduvidh.com / admin123'
     }
   },
 

@@ -174,7 +174,7 @@ export default function AdminServices() {
               height: '46px',
               borderRadius: '12px',
               background: '#F0FDF4',
-              border: '1px solid #ECE7F5',
+              border: '1px solid #E5E7EB',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -270,7 +270,7 @@ export default function AdminServices() {
           className="admin-btn-icon"
           style={{
             background: row.featured ? '#F0FDF4' : '#FFFFFF',
-            borderColor: row.featured ? '#A7F3D0' : '#ECE7F5',
+            borderColor: row.featured ? '#A7F3D0' : '#E5E7EB',
             color: row.featured ? '#059669' : '#8C86A2'
           }}
           title="Toggle featured showcase"
@@ -390,7 +390,7 @@ export default function AdminServices() {
               background: '#F0FDF4',
               padding: '3px',
               borderRadius: '9px',
-              border: '1px solid #ECE7F5'
+              border: '1px solid #E5E7EB'
             }}
           >
             <button
@@ -406,7 +406,7 @@ export default function AdminServices() {
                 fontWeight: 700,
                 background: viewMode === 'grid' ? '#FFFFFF' : 'transparent',
                 color: viewMode === 'grid' ? '#059669' : '#8C86A2',
-                boxShadow: viewMode === 'grid' ? '0 1px 4px rgba(118, 0, 232, 0.12)' : 'none',
+                boxShadow: viewMode === 'grid' ? '0 1px 4px rgba(5, 150, 105,  0.12)' : 'none',
                 cursor: 'pointer'
               }}
               title="Small Cards Grid (Inline)"
@@ -427,7 +427,7 @@ export default function AdminServices() {
                 fontWeight: 700,
                 background: viewMode === 'table' ? '#FFFFFF' : 'transparent',
                 color: viewMode === 'table' ? '#059669' : '#8C86A2',
-                boxShadow: viewMode === 'table' ? '0 1px 4px rgba(118, 0, 232, 0.12)' : 'none',
+                boxShadow: viewMode === 'table' ? '0 1px 4px rgba(5, 150, 105,  0.12)' : 'none',
                 cursor: 'pointer'
               }}
               title="Compact Table Rows"
@@ -651,7 +651,7 @@ export default function AdminServices() {
               gap: '12px',
               marginTop: '12px',
               paddingTop: '16px',
-              borderTop: '1px solid #ECE7F5'
+              borderTop: '1px solid #E5E7EB'
             }}
           >
             <button

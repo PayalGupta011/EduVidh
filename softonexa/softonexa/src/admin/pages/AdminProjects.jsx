@@ -206,7 +206,7 @@ export default function AdminProjects() {
               borderRadius: '8px',
               overflow: 'hidden',
               background: '#F0FDF4',
-              border: '1px solid #ECE7F5',
+              border: '1px solid #E5E7EB',
               flexShrink: 0
             }}
           >
@@ -290,7 +290,7 @@ export default function AdminProjects() {
           className="admin-btn-icon"
           style={{
             background: row.isFeatured ? '#F0FDF4' : '#FFFFFF',
-            borderColor: row.isFeatured ? '#A7F3D0' : '#ECE7F5',
+            borderColor: row.isFeatured ? '#A7F3D0' : '#E5E7EB',
             color: row.isFeatured ? '#059669' : '#8C86A2'
           }}
           title="Toggle featured showcase"
@@ -421,7 +421,7 @@ export default function AdminProjects() {
               background: '#F0FDF4',
               padding: '3px',
               borderRadius: '9px',
-              border: '1px solid #ECE7F5'
+              border: '1px solid #E5E7EB'
             }}
           >
             <button
@@ -437,7 +437,7 @@ export default function AdminProjects() {
                 fontWeight: 700,
                 background: viewMode === 'grid' ? '#FFFFFF' : 'transparent',
                 color: viewMode === 'grid' ? '#059669' : '#8C86A2',
-                boxShadow: viewMode === 'grid' ? '0 1px 4px rgba(118, 0, 232, 0.12)' : 'none',
+                boxShadow: viewMode === 'grid' ? '0 1px 4px rgba(5, 150, 105,  0.12)' : 'none',
                 cursor: 'pointer'
               }}
               title="Small Cards Grid (Inline)"
@@ -458,7 +458,7 @@ export default function AdminProjects() {
                 fontWeight: 700,
                 background: viewMode === 'table' ? '#FFFFFF' : 'transparent',
                 color: viewMode === 'table' ? '#059669' : '#8C86A2',
-                boxShadow: viewMode === 'table' ? '0 1px 4px rgba(118, 0, 232, 0.12)' : 'none',
+                boxShadow: viewMode === 'table' ? '0 1px 4px rgba(5, 150, 105,  0.12)' : 'none',
                 cursor: 'pointer'
               }}
               title="Compact Table Rows"
@@ -695,7 +695,7 @@ export default function AdminProjects() {
             </div>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '12px 14px', borderRadius: '10px', background: '#F0FDF4', border: '1px solid #ECE7F5', marginBottom: '18px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '12px 14px', borderRadius: '10px', background: '#F0FDF4', border: '1px solid #E5E7EB', marginBottom: '18px' }}>
             <label style={{ display: 'flex', alignItems: 'center', gap: '8px', cursor: 'pointer', fontSize: '13px', fontWeight: 600, color: '#17152B' }}>
               <input
                 type="checkbox"

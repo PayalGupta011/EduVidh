@@ -51,7 +51,7 @@ export default function AdminDashboard({ onNavigate }) {
   // Service distribution for Donut Chart
   const categoryData = [
     { name: 'Web App', value: 42, color: '#059669' },
-    { name: 'Mobile App', value: 26, color: '#9333EA' },
+    { name: 'Mobile App', value: 26, color: '#10B981' },
     { name: 'Custom Software', value: 18, color: '#6EE7B7' },
     { name: 'UI/UX Design', value: 14, color: '#D1FAE5' }
   ]
@@ -111,7 +111,7 @@ export default function AdminDashboard({ onNavigate }) {
         <div className="admin-banner-content">
           <div className="admin-banner-tag">
             <Sparkles size={13} />
-            <span>SOFTONEXA Content Management Suite</span>
+            <span>EDUVIDH Content Management Suite</span>
           </div>
 
           <h2 className="admin-banner-title">
@@ -319,7 +319,7 @@ export default function AdminDashboard({ onNavigate }) {
             </button>
           </div>
 
-          <div style={{ overflowX: 'auto', border: '1px solid #ECE7F5', borderRadius: '12px' }}>
+          <div style={{ overflowX: 'auto', border: '1px solid #E5E7EB', borderRadius: '12px' }}>
             <table className="admin-table">
               <thead>
                 <tr>
