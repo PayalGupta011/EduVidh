@@ -129,11 +129,11 @@ export default function EngineeringProcessSection({ id = 'engineering-process' }
             >
               <defs>
                 <linearGradient id="pipelineStrokeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stopColor="#059669" stopOpacity="0.25" />
-                  <stop offset="25%" stopColor="#059669" stopOpacity="0.85" />
+                  <stop offset="0%" stopColor="#7600E8" stopOpacity="0.25" />
+                  <stop offset="25%" stopColor="#7600E8" stopOpacity="0.85" />
                   <stop offset="50%" stopColor="#A020F0" stopOpacity="1" />
-                  <stop offset="75%" stopColor="#059669" stopOpacity="0.85" />
-                  <stop offset="100%" stopColor="#059669" stopOpacity="0.25" />
+                  <stop offset="75%" stopColor="#7600E8" stopOpacity="0.85" />
+                  <stop offset="100%" stopColor="#7600E8" stopOpacity="0.25" />
                 </linearGradient>
                 <filter id="pipeGlow" x="-20%" y="-20%" width="140%" height="140%">
                   <feGaussianBlur stdDeviation="3" result="glow" />

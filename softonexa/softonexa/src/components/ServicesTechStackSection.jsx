@@ -210,7 +210,7 @@ const AiIntegrationsLogo = () => (
     <defs>
       <linearGradient id="aiGradIconSvc" x1="3.5" y1="2" x2="20.5" y2="19" gradientUnits="userSpaceOnUse">
         <stop stopColor="#8B00FF" />
-        <stop offset="1" stopColor="#6EE7B7" />
+        <stop offset="1" stopColor="#C084FC" />
       </linearGradient>
     </defs>
   </svg>

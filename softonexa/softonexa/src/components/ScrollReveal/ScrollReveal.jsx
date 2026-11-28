@@ -3,7 +3,7 @@ import { motion, useScroll, useSpring, useReducedMotion } from 'framer-motion'
 import './ScrollReveal.css'
 
 /**
- * EDUVIDH Premium Scroll Animation System
+ * SOFTONEXA Premium Scroll Animation System
  * 
  * Provides:
  * 1. ScrollReveal: Smooth view-based entrance animation with customizable direction, distance & blur.

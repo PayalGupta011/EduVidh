@@ -50,11 +50,11 @@ export function useLiveCollection(collectionName, fallback = null) {
       }
     }
 
-    window.addEventListener('eduvidh_db_changed', onStorageChange)
+    window.addEventListener('softonexa_db_changed', onStorageChange)
     window.addEventListener('storage', handleUpdate)
 
     return () => {
-      window.removeEventListener('eduvidh_db_changed', onStorageChange)
+      window.removeEventListener('softonexa_db_changed', onStorageChange)
       window.removeEventListener('storage', handleUpdate)
     }
   }, [collectionName])

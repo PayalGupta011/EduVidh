@@ -142,7 +142,7 @@ export function PortfolioHero({ onNavigate }) {
             {/* Floating Card 01 - Top Right */}
             <div className="portfolio-stat-pill pill-top-right">
               <div className="stat-pill-icon-box">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8500F5" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                   <polyline points="22 4 12 14.01 9 11.01" />
                 </svg>
@@ -202,8 +202,8 @@ export function PortfolioHero({ onNavigate }) {
                   <ellipse cx="27" cy="44" rx="15" ry="4" fill="#E2D4F7" stroke="#D8C3F5" strokeWidth="1.5" />
                   {/* Plant Leaves */}
                   <path d="M27 44 Q25 24 18 10 Q14 26 25 43" fill="#A875F5" opacity="0.85" />
-                  <path d="M27 44 Q31 20 38 6 Q39 24 29 43" fill="#059669" opacity="0.9" />
-                  <path d="M27 44 Q18 32 8 28 Q14 38 26 44" fill="#34D399" opacity="0.8" />
+                  <path d="M27 44 Q31 20 38 6 Q39 24 29 43" fill="#8500F5" opacity="0.9" />
+                  <path d="M27 44 Q18 32 8 28 Q14 38 26 44" fill="#B65CFF" opacity="0.8" />
                   <path d="M27 44 Q36 34 47 30 Q40 40 28 44" fill="#7500DA" opacity="0.85" />
                 </svg>
               </div>
@@ -212,7 +212,7 @@ export function PortfolioHero({ onNavigate }) {
             {/* Floating Card 02 - Bottom Left */}
             <div className="portfolio-stat-pill pill-bottom-left">
               <div className="stat-pill-icon-box">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8500F5" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
                   <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
                 </svg>
@@ -226,7 +226,7 @@ export function PortfolioHero({ onNavigate }) {
             {/* Floating Card 03 - Bottom Right */}
             <div className="portfolio-stat-pill pill-bottom-right">
               <div className="stat-pill-icon-box">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8500F5" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
                 </svg>
               </div>

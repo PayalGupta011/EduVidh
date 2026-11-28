@@ -1,5 +1,5 @@
 /**
- * EDUVIDH - Unified API Client
+ * SOFTONEXA - Unified API Client
  * Connects frontend React components to Express backend with
  * automatic JWT Bearer token injection, timeout handling,
  * and graceful fallback.
@@ -7,7 +7,7 @@
 
 import { ENV } from '../config/env'
 
-const AUTH_TOKEN_KEY = 'eduvidh_admin_jwt_token'
+const AUTH_TOKEN_KEY = 'softonexa_admin_jwt_token'
 
 export const apiClient = {
   /**

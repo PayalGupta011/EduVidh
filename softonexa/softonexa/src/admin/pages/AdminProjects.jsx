@@ -205,8 +205,8 @@ export default function AdminProjects() {
               height: '46px',
               borderRadius: '8px',
               overflow: 'hidden',
-              background: '#F0FDF4',
-              border: '1px solid #E5E7EB',
+              background: '#FAF7FF',
+              border: '1px solid #ECE7F5',
               flexShrink: 0
             }}
           >
@@ -226,7 +226,7 @@ export default function AdminProjects() {
             <div style={{ fontWeight: 800, color: '#17152B', fontSize: '14px', display: 'flex', alignItems: 'center', gap: '6px' }}>
               <span>{row.title}</span>
               {row.isFeatured && (
-                <span style={{ fontSize: '10px', fontWeight: 800, padding: '2px 6px', borderRadius: '4px', background: '#F0FDF4', color: '#059669', border: '1px solid #D1FAE5' }}>
+                <span style={{ fontSize: '10px', fontWeight: 800, padding: '2px 6px', borderRadius: '4px', background: '#FAF5FF', color: '#7600E8', border: '1px solid #E9D5FF' }}>
                   ★ Featured
                 </span>
               )}
@@ -241,7 +241,7 @@ export default function AdminProjects() {
     {
       header: 'Category',
       render: (row) => (
-        <span style={{ fontSize: '12px', fontWeight: 700, padding: '4px 10px', borderRadius: '8px', background: '#F0FDF4', color: '#059669', border: '1px solid #D1FAE5' }}>
+        <span style={{ fontSize: '12px', fontWeight: 700, padding: '4px 10px', borderRadius: '8px', background: '#FAF5FF', color: '#7600E8', border: '1px solid #E9D5FF' }}>
           {row.category}
         </span>
       )
@@ -289,13 +289,13 @@ export default function AdminProjects() {
           onClick={() => handleToggleFeatured(row.id)}
           className="admin-btn-icon"
           style={{
-            background: row.isFeatured ? '#F0FDF4' : '#FFFFFF',
-            borderColor: row.isFeatured ? '#A7F3D0' : '#E5E7EB',
-            color: row.isFeatured ? '#059669' : '#8C86A2'
+            background: row.isFeatured ? '#FAF5FF' : '#FFFFFF',
+            borderColor: row.isFeatured ? '#D8B4FE' : '#ECE7F5',
+            color: row.isFeatured ? '#7600E8' : '#8C86A2'
           }}
           title="Toggle featured showcase"
         >
-          <Star size={14} style={{ fill: row.isFeatured ? '#059669' : 'none' }} />
+          <Star size={14} style={{ fill: row.isFeatured ? '#7600E8' : 'none' }} />
         </button>
       )
     },
@@ -418,10 +418,10 @@ export default function AdminProjects() {
             style={{
               display: 'inline-flex',
               alignItems: 'center',
-              background: '#F0FDF4',
+              background: '#FAF7FF',
               padding: '3px',
               borderRadius: '9px',
-              border: '1px solid #E5E7EB'
+              border: '1px solid #ECE7F5'
             }}
           >
             <button
@@ -436,8 +436,8 @@ export default function AdminProjects() {
                 fontSize: '12px',
                 fontWeight: 700,
                 background: viewMode === 'grid' ? '#FFFFFF' : 'transparent',
-                color: viewMode === 'grid' ? '#059669' : '#8C86A2',
-                boxShadow: viewMode === 'grid' ? '0 1px 4px rgba(5, 150, 105,  0.12)' : 'none',
+                color: viewMode === 'grid' ? '#7600E8' : '#8C86A2',
+                boxShadow: viewMode === 'grid' ? '0 1px 4px rgba(118, 0, 232, 0.12)' : 'none',
                 cursor: 'pointer'
               }}
               title="Small Cards Grid (Inline)"
@@ -457,8 +457,8 @@ export default function AdminProjects() {
                 fontSize: '12px',
                 fontWeight: 700,
                 background: viewMode === 'table' ? '#FFFFFF' : 'transparent',
-                color: viewMode === 'table' ? '#059669' : '#8C86A2',
-                boxShadow: viewMode === 'table' ? '0 1px 4px rgba(5, 150, 105,  0.12)' : 'none',
+                color: viewMode === 'table' ? '#7600E8' : '#8C86A2',
+                boxShadow: viewMode === 'table' ? '0 1px 4px rgba(118, 0, 232, 0.12)' : 'none',
                 cursor: 'pointer'
               }}
               title="Compact Table Rows"
@@ -473,7 +473,7 @@ export default function AdminProjects() {
       {viewMode === 'grid' ? (
         filteredProjects.length === 0 ? (
           <div className="admin-card" style={{ textAlign: 'center', padding: '60px 20px' }}>
-            <div style={{ width: '48px', height: '48px', borderRadius: '14px', background: '#F0FDF4', color: '#059669', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 12px auto' }}>
+            <div style={{ width: '48px', height: '48px', borderRadius: '14px', background: '#FAF5FF', color: '#7600E8', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 12px auto' }}>
               <FolderGit2 size={24} />
             </div>
             <h3 style={{ fontSize: '15px', fontWeight: 800, color: '#17152B' }}>No Projects Found</h3>
@@ -514,8 +514,8 @@ export default function AdminProjects() {
                     <Star
                       size={14}
                       style={{
-                        color: project.isFeatured ? '#059669' : '#8C86A2',
-                        fill: project.isFeatured ? '#059669' : 'none'
+                        color: project.isFeatured ? '#7600E8' : '#8C86A2',
+                        fill: project.isFeatured ? '#7600E8' : 'none'
                       }}
                     />
                   </button>
@@ -695,13 +695,13 @@ export default function AdminProjects() {
             </div>
           </div>
 
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '12px 14px', borderRadius: '10px', background: '#F0FDF4', border: '1px solid #E5E7EB', marginBottom: '18px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '12px 14px', borderRadius: '10px', background: '#FAF7FF', border: '1px solid #ECE7F5', marginBottom: '18px' }}>
             <label style={{ display: 'flex', alignItems: 'center', gap: '8px', cursor: 'pointer', fontSize: '13px', fontWeight: 600, color: '#17152B' }}>
               <input
                 type="checkbox"
                 checked={formData.isFeatured}
                 onChange={(e) => setFormData({ ...formData, isFeatured: e.target.checked })}
-                style={{ accentColor: '#059669', width: '16px', height: '16px' }}
+                style={{ accentColor: '#7600E8', width: '16px', height: '16px' }}
               />
               <span>Highlight as Featured Project</span>
             </label>

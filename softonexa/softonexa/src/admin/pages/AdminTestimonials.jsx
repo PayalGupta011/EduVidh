@@ -421,7 +421,7 @@ export default function AdminTestimonials() {
               required
               rows={4}
               className="admin-form-textarea"
-              placeholder="What did the client say about Eduvidh's services and deliverables?..."
+              placeholder="What did the client say about Softonexa's services and deliverables?..."
               value={formData.content}
               onChange={(e) => setFormData({ ...formData, content: e.target.value })}
             />
@@ -433,7 +433,7 @@ export default function AdminTestimonials() {
               id="verifiedReview"
               checked={formData.verified}
               onChange={(e) => setFormData({ ...formData, verified: e.target.checked })}
-              style={{ accentColor: '#059669', width: '16px', height: '16px', cursor: 'pointer' }}
+              style={{ accentColor: '#7600E8', width: '16px', height: '16px', cursor: 'pointer' }}
             />
             <label htmlFor="verifiedReview" style={{ fontSize: '13px', color: '#17152B', cursor: 'pointer', fontWeight: 500 }}>
               Mark as Verified Client Review

@@ -22,14 +22,14 @@ export default function Laptop3D() {
   const targetCode = `import { createApp } from "eduvidh";
 
 const application = {
-  name: "Eduvidh IT Services",
-  architecture: "Microservices",
-  performance: "99.99%",
-  security: "Zero-Trust",
-  modules: [
-    "AI Engine",
-    "Cloud Sync",
-    "Realtime Analytics"
+  name: "Eduvidh Enterprise Suite",
+  architecture: "Cloud & Workforce",
+  performance: "High-Efficiency",
+  security: "Enterprise-Ready",
+  services: [
+    "IT Staffing",
+    "Payroll Support",
+    "Vendor Partnerships"
   ],
 };
 

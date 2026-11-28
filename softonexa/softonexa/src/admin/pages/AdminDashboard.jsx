@@ -50,10 +50,10 @@ export default function AdminDashboard({ onNavigate }) {
 
   // Service distribution for Donut Chart
   const categoryData = [
-    { name: 'Web App', value: 42, color: '#059669' },
-    { name: 'Mobile App', value: 26, color: '#10B981' },
-    { name: 'Custom Software', value: 18, color: '#6EE7B7' },
-    { name: 'UI/UX Design', value: 14, color: '#D1FAE5' }
+    { name: 'Web App', value: 42, color: '#7600E8' },
+    { name: 'Mobile App', value: 26, color: '#9333EA' },
+    { name: 'Custom Software', value: 18, color: '#C084FC' },
+    { name: 'UI/UX Design', value: 14, color: '#E9D5FF' }
   ]
 
   // Recent activity logs
@@ -63,8 +63,8 @@ export default function AdminDashboard({ onNavigate }) {
       title: 'New project "PlotBecho.in" published',
       time: '15 mins ago',
       icon: FolderGit2,
-      bgColor: '#F0FDF4',
-      iconColor: '#059669'
+      bgColor: '#FAF5FF',
+      iconColor: '#7600E8'
     },
     {
       id: 2,
@@ -111,7 +111,7 @@ export default function AdminDashboard({ onNavigate }) {
         <div className="admin-banner-content">
           <div className="admin-banner-tag">
             <Sparkles size={13} />
-            <span>EDUVIDH Content Management Suite</span>
+            <span>SOFTONEXA Content Management Suite</span>
           </div>
 
           <h2 className="admin-banner-title">
@@ -202,11 +202,11 @@ export default function AdminDashboard({ onNavigate }) {
                 gap: '4px',
                 padding: '4px 12px',
                 borderRadius: '9999px',
-                background: '#F0FDF4',
-                color: '#059669',
+                background: '#FAF5FF',
+                color: '#7600E8',
                 fontSize: '12px',
                 fontWeight: 700,
-                border: '1px solid #D1FAE5'
+                border: '1px solid #E9D5FF'
               }}
             >
               <TrendingUp size={13} /> +38% MoM
@@ -218,8 +218,8 @@ export default function AdminDashboard({ onNavigate }) {
               <AreaChart data={monthlyData} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
                 <defs>
                   <linearGradient id="colorInq" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="5%" stopColor="#059669" stopOpacity={0.35} />
-                    <stop offset="95%" stopColor="#059669" stopOpacity={0.0} />
+                    <stop offset="5%" stopColor="#7600E8" stopOpacity={0.35} />
+                    <stop offset="95%" stopColor="#7600E8" stopOpacity={0.0} />
                   </linearGradient>
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" stroke="#F1E8FB" vertical={false} />
@@ -237,7 +237,7 @@ export default function AdminDashboard({ onNavigate }) {
                 <Area
                   type="monotone"
                   dataKey="inquiries"
-                  stroke="#059669"
+                  stroke="#7600E8"
                   strokeWidth={2.5}
                   fillOpacity={1}
                   fill="url(#colorInq)"
@@ -308,7 +308,7 @@ export default function AdminDashboard({ onNavigate }) {
               style={{
                 fontSize: '12px',
                 fontWeight: 700,
-                color: '#059669',
+                color: '#7600E8',
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '4px',
@@ -319,7 +319,7 @@ export default function AdminDashboard({ onNavigate }) {
             </button>
           </div>
 
-          <div style={{ overflowX: 'auto', border: '1px solid #E5E7EB', borderRadius: '12px' }}>
+          <div style={{ overflowX: 'auto', border: '1px solid #ECE7F5', borderRadius: '12px' }}>
             <table className="admin-table">
               <thead>
                 <tr>
@@ -367,11 +367,11 @@ export default function AdminDashboard({ onNavigate }) {
                             style={{
                               fontSize: '11.5px',
                               fontWeight: 700,
-                              color: '#059669',
-                              background: '#F0FDF4',
+                              color: '#7600E8',
+                              background: '#FAF5FF',
                               padding: '4px 10px',
                               borderRadius: '6px',
-                              border: '1px solid #D1FAE5',
+                              border: '1px solid #E9D5FF',
                               cursor: 'pointer'
                             }}
                           >
@@ -438,10 +438,10 @@ export default function AdminDashboard({ onNavigate }) {
               style={{
                 padding: '10px 14px',
                 borderRadius: '10px',
-                background: '#F0FDF4',
-                border: '1px solid #D1FAE5',
+                background: '#FAF5FF',
+                border: '1px solid #E9D5FF',
                 fontSize: '12px',
-                color: '#059669',
+                color: '#7600E8',
                 display: 'flex',
                 alignItems: 'center',
                 gap: '8px'

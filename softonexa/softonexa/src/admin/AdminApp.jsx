@@ -119,7 +119,7 @@ export default function AdminApp() {
           alignItems: 'center',
           justifyContent: 'center',
           minHeight: '100vh',
-          background: '#F0FDF4'
+          background: '#FAF7FF'
         }}
       >
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '14px' }}>
@@ -127,13 +127,13 @@ export default function AdminApp() {
             style={{
               width: '40px',
               height: '40px',
-              border: '3.5px solid #D1FAE5',
-              borderTopColor: '#059669',
+              border: '3.5px solid #E9D5FF',
+              borderTopColor: '#7600E8',
               borderRadius: '50%',
               animation: 'adminLoginSpin 0.85s linear infinite'
             }}
           />
-          <span style={{ fontSize: '13px', fontWeight: 700, color: '#059669' }}>
+          <span style={{ fontSize: '13px', fontWeight: 700, color: '#7600E8' }}>
             Verifying Administrator Session...
           </span>
         </div>

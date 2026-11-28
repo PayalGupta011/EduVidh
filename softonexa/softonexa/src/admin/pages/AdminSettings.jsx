@@ -119,10 +119,10 @@ export default function AdminSettings() {
                 borderRadius: '8px 8px 0 0',
                 fontSize: '13px',
                 fontWeight: 600,
-                color: isActive ? '#059669' : '#66617A',
+                color: isActive ? '#7600E8' : '#66617A',
                 background: isActive ? '#FFFFFF' : 'transparent',
                 border: 'none',
-                borderBottom: isActive ? '2px solid #059669' : '2px solid transparent',
+                borderBottom: isActive ? '2px solid #7600E8' : '2px solid transparent',
                 cursor: 'pointer',
                 transition: 'all 0.15s ease'
               }}
@@ -385,7 +385,7 @@ export default function AdminSettings() {
                   Reset All Data to Factory Defaults
                 </div>
                 <div style={{ fontSize: '12px', color: '#B91C1C', marginTop: '4px' }}>
-                  This will purge custom edits and restore the initial verified Eduvidh demo dataset.
+                  This will purge custom edits and restore the initial verified Softonexa demo dataset.
                 </div>
               </div>
 

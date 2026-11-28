@@ -94,14 +94,14 @@ function WhatsAppIcon() {
 function CardCornerDots() {
   return (
     <svg className="team-ref-card-corner-dots" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-      <circle cx="16" cy="4" r="1.8" fill="#059669" opacity="0.95" />
-      <circle cx="24.5" cy="7.5" r="1.6" fill="#059669" opacity="0.8" />
-      <circle cx="28" cy="16" r="1.5" fill="#10B981" opacity="0.65" />
-      <circle cx="24.5" cy="24.5" r="1.4" fill="#10B981" opacity="0.5" />
-      <circle cx="16" cy="28" r="1.3" fill="#6EE7B7" opacity="0.35" />
-      <circle cx="7.5" cy="24.5" r="1.4" fill="#6EE7B7" opacity="0.45" />
-      <circle cx="4" cy="16" r="1.5" fill="#059669" opacity="0.6" />
-      <circle cx="7.5" cy="7.5" r="1.6" fill="#059669" opacity="0.75" />
+      <circle cx="16" cy="4" r="1.8" fill="#8000FF" opacity="0.95" />
+      <circle cx="24.5" cy="7.5" r="1.6" fill="#8000FF" opacity="0.8" />
+      <circle cx="28" cy="16" r="1.5" fill="#8000FF" opacity="0.65" />
+      <circle cx="24.5" cy="24.5" r="1.4" fill="#8000FF" opacity="0.5" />
+      <circle cx="16" cy="28" r="1.3" fill="#8000FF" opacity="0.35" />
+      <circle cx="7.5" cy="24.5" r="1.4" fill="#8000FF" opacity="0.45" />
+      <circle cx="4" cy="16" r="1.5" fill="#8000FF" opacity="0.6" />
+      <circle cx="7.5" cy="7.5" r="1.6" fill="#8000FF" opacity="0.75" />
     </svg>
   )
 }
@@ -250,7 +250,7 @@ export default function TeamSection() {
       image: saniyaImg,
       socials: {
         linkedin: 'https://linkedin.com/in/saniya-khan',
-        github: 'https://github.com/eduvidh',
+        github: 'https://github.com/softonexa',
         instagram: 'https://instagram.com/saniya_khan',
         whatsapp: 'https://wa.me/919999999999'
       }
@@ -302,7 +302,7 @@ export default function TeamSection() {
             <span>Our Team</span>
           </div>
 
-          {/* Heading: "Meet the People Behind Eduvidh" with Curved Underline */}
+          {/* Heading: "Meet the People Behind Softonexa" with Curved Underline */}
           <h2 className="team-ref-heading">
             Meet the People Behind{' '}
             <span className="team-ref-heading-brand-wrap">
@@ -315,15 +315,15 @@ export default function TeamSection() {
                 aria-hidden="true"
               >
                 <defs>
-                  <linearGradient id="greenCurvedGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stopColor="#064E3B" />
-                    <stop offset="65%" stopColor="#059669" />
-                    <stop offset="100%" stopColor="#6EE7B7" stopOpacity="0.8" />
+                  <linearGradient id="purpleCurvedGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stopColor="#8000FF" />
+                    <stop offset="65%" stopColor="#A855F7" />
+                    <stop offset="100%" stopColor="#C084FC" stopOpacity="0.8" />
                   </linearGradient>
                 </defs>
                 <path
                   d="M 4 10 C 60 16, 160 15, 216 4"
-                  stroke="url(#greenCurvedGrad)"
+                  stroke="url(#purpleCurvedGrad)"
                   strokeWidth="3.8"
                   strokeLinecap="round"
                 />

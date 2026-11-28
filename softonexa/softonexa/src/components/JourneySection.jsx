@@ -154,8 +154,8 @@ export default function JourneySection({ id = 'journey' }) {
 
             {/* Lead Description */}
             <p className="journey-lead-desc">
-              Eduvidh Web Solution Pvt. Ltd. was founded with a clear objective: to bridge the gap
-              between visionary ideas and production-grade enterprise software.
+              Eduvidh was founded with a clear objective: to bring recruitment, workforce support,
+              professional training, and IT project services together under one roof.
             </p>
 
             {/* Supporting Paragraph */}

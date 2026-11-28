@@ -95,7 +95,7 @@ export default function AdminHomeContent() {
           {/* Hero Headings Card */}
           <div className="admin-card" style={{ marginBottom: 0 }}>
             <h3 className="admin-card-title" style={{ marginBottom: '20px' }}>
-              <Sparkles size={17} style={{ color: '#059669' }} />
+              <Sparkles size={17} style={{ color: '#7600E8' }} />
               <span>Hero Headline & Badges</span>
             </h3>
 
@@ -129,7 +129,7 @@ export default function AdminHomeContent() {
                   value={form.headingHighlight || ''}
                   onChange={(e) => handleChange('headingHighlight', e.target.value)}
                   className="admin-input"
-                  style={{ color: '#059669', fontWeight: 750 }}
+                  style={{ color: '#7600E8', fontWeight: 750 }}
                   placeholder="Software"
                 />
               </div>
@@ -153,7 +153,7 @@ export default function AdminHomeContent() {
                 onChange={(e) => handleChange('subheading', e.target.value)}
                 className="admin-textarea"
                 rows={4}
-                placeholder="Description of Eduvidh's core value proposition..."
+                placeholder="Description of Softonexa's core value proposition..."
               />
             </div>
           </div>
@@ -236,15 +236,15 @@ export default function AdminHomeContent() {
                 padding: '4px 10px',
                 borderRadius: '9999px',
                 background: '#FFFFFF',
-                color: '#059669',
+                color: '#7600E8',
                 fontSize: '11px',
                 fontWeight: 700,
-                border: '1px solid #D1FAE5',
-                boxShadow: '0 1px 4px rgba(5, 150, 105,  0.08)',
+                border: '1px solid #E9D5FF',
+                boxShadow: '0 1px 4px rgba(118, 0, 232, 0.08)',
                 marginBottom: '12px'
               }}
             >
-              <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#059669' }} />
+              <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#7600E8' }} />
               <span>{form.badgeText || 'Badge'}</span>
             </div>
 

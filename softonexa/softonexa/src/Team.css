@@ -1,11 +1,11 @@
 /* ==========================================================================
-   EDUVIDH — Dedicated Our Team Page Styles
+   SOFTONEXA — Dedicated Our Team Page Styles
    Brand Palette:
-     - Primary Purple: #7900FF / #059669
-     - Accent Purple: #10B981 / #059669 / #6EE7B7
+     - Primary Purple: #7900FF / #7800E8
+     - Accent Purple: #A855F7 / #9333EA / #C084FC
      - Deep Navy / Text: #0F0D2E / #17152B
      - Secondary Text: #5B5575 / #6E688A
-     - Soft Background: #F0FDF4 / #F9F6FE
+     - Soft Background: #FAF7FF / #F9F6FE
      - Subtle Border: #EDE7F5 / #E5DCF2
    ========================================================================== */
 
@@ -98,7 +98,7 @@
 
 .team-hero-heading .highlight-text {
   color: #7900FF;
-  background: linear-gradient(135deg, #7900FF 0%, #10B981 50%, #059669 100%);
+  background: linear-gradient(135deg, #7900FF 0%, #A855F7 50%, #9333EA 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
@@ -147,7 +147,7 @@
   color: #7900FF;
   line-height: 1;
   margin-bottom: 8px;
-  background: linear-gradient(135deg, #7900FF 0%, #10B981 100%);
+  background: linear-gradient(135deg, #7900FF 0%, #A855F7 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -215,7 +215,7 @@
    2. TEAM INTRODUCTION SECTION (Culture & Principles)
    ========================================================================== */
 .team-intro-section {
-  background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 100%);
+  background: linear-gradient(180deg, #FAF7FF 0%, #FFFFFF 100%);
   border-top: 1px solid #EDE7F5;
   border-bottom: 1px solid #EDE7F5;
 }
@@ -247,7 +247,7 @@
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(121, 0, 255, 0.1) 0%, rgba(110, 231, 183, 0.16) 100%);
+  background: linear-gradient(135deg, rgba(121, 0, 255, 0.1) 0%, rgba(168, 85, 247, 0.16) 100%);
   border: 1px solid rgba(121, 0, 255, 0.2);
   display: flex;
   align-items: center;
@@ -318,7 +318,7 @@
   margin: 0 auto 20px auto;
   border-radius: 50%;
   padding: 4px;
-  background: linear-gradient(135deg, #7900FF 0%, #6EE7B7 50%, #059669 100%);
+  background: linear-gradient(135deg, #7900FF 0%, #C084FC 50%, #9333EA 100%);
   box-shadow: 0 8px 24px rgba(121, 0, 255, 0.22);
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
 }
@@ -334,7 +334,7 @@
   border-radius: 50%;
   object-fit: cover;
   display: block;
-  background: #F0FDF4;
+  background: #FAF7FF;
   border: 3px solid #ffffff;
 }
 
@@ -365,7 +365,7 @@
 .team-card-dept-badge {
   display: inline-block;
   padding: 3px 12px;
-  background: #F0FDF4;
+  background: #FAF7FF;
   border: 1px solid #EDE7F5;
   border-radius: 9999px;
   font-size: 11.5px;
@@ -405,7 +405,7 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: #F0FDF4;
+  background: #FAF7FF;
   border: 1px solid #EDE7F5;
   display: inline-flex;
   align-items: center;
@@ -511,7 +511,7 @@
   text-align: center;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 24px 60px rgba(23, 21, 43, 0.25), 0 0 0 1px rgba(110, 231, 183, 0.25);
+  box-shadow: 0 24px 60px rgba(23, 21, 43, 0.25), 0 0 0 1px rgba(168, 85, 247, 0.25);
 }
 
 /* Ambient glow accents */
@@ -533,7 +533,7 @@
   width: 500px;
   height: 500px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(110, 231, 183, 0.35) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.35) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -550,12 +550,12 @@
   gap: 7px;
   padding: 6px 16px;
   border-radius: 9999px;
-  background: rgba(110, 231, 183, 0.18);
-  border: 1px solid rgba(110, 231, 183, 0.35);
+  background: rgba(168, 85, 247, 0.18);
+  border: 1px solid rgba(168, 85, 247, 0.35);
   font-size: 12.5px;
   font-weight: 700;
   letter-spacing: 0.04em;
-  color: #D1FAE5;
+  color: #E9D5FF;
   margin-bottom: 20px;
   backdrop-filter: blur(8px);
 }
@@ -570,7 +570,7 @@
 }
 
 .team-cta-heading .cta-highlight {
-  background: linear-gradient(135deg, #6EE7B7 0%, #D1FAE5 100%);
+  background: linear-gradient(135deg, #C084FC 0%, #E9D5FF 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -599,7 +599,7 @@
   gap: 10px;
   padding: 15px 34px;
   border-radius: 14px;
-  background: linear-gradient(135deg, #7900FF 0%, #10B981 100%);
+  background: linear-gradient(135deg, #7900FF 0%, #A855F7 100%);
   color: #ffffff;
   font-size: 15.5px;
   font-weight: 700;

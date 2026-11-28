@@ -1,8 +1,8 @@
 /* ==========================================================================
-   EDUVIDH — Dedicated About Page Styles
+   SOFTONEXA — Dedicated About Page Styles
    Matches brand identity: White (#FFF), Deep Midnight (#17152B),
-   Primary Purple (#059669), Electric Purple (#059669 / #059669),
-   Light Lavender (#F7FAF7 / #ECFDF5), Border (#E5E7EB).
+   Primary Purple (#7200D9), Electric Purple (#A020F0 / #9B00FB),
+   Light Lavender (#FAF7FF / #F3E8FF), Border (#EDE7F5).
    ========================================================================== */
 
 /* Main About Page Wrapper */
@@ -55,8 +55,8 @@
 }
 
 .about-hero-heading .highlight-text {
-  color: #059669;
-  background: linear-gradient(135deg, #059669 0%, #059669 100%);
+  color: #7b05fa;
+  background: linear-gradient(135deg, #7b05fa 0%, #9810fa 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -94,7 +94,7 @@
   justify-content: center;
   flex-shrink: 0;
   margin-top: 2px;
-  color: #059669;
+  color: #7b05fa;
 }
 
 .pillar-icon {
@@ -156,7 +156,7 @@
   display: block;
   user-select: none;
   pointer-events: none;
-  filter: drop-shadow(0 15px 35px rgba(5, 150, 105, 0.08));
+  filter: drop-shadow(0 15px 35px rgba(114, 0, 217, 0.08));
   /* Static image, no zoom on hover per guidelines */
 }
 
@@ -173,7 +173,7 @@
 }
 
 .about-orbit-base-line {
-  filter: drop-shadow(0 0 8px rgba(5, 150, 105, 0.35));
+  filter: drop-shadow(0 0 8px rgba(120, 0, 232, 0.35));
 }
 
 .about-orbit-stream-line {
@@ -187,7 +187,7 @@
 }
 
 .about-satellite-orb {
-  filter: drop-shadow(0 4px 14px rgba(5, 150, 105, 0.45));
+  filter: drop-shadow(0 4px 14px rgba(120, 0, 232, 0.45));
 }
 
 /* ==========================================================================
@@ -230,7 +230,7 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   padding-top: 10px;
-  border-top: 1px solid #e5e7eb;
+  border-top: 1px solid #ede7f5;
 }
 
 .story-stat-card {
@@ -240,7 +240,7 @@
 .story-stat-number {
   font-size: 32px;
   font-weight: 800;
-  color: #059669;
+  color: #7200d9;
   letter-spacing: -0.02em;
   line-height: 1.1;
   margin-bottom: 4px;
@@ -255,11 +255,11 @@
 
 /* Story Timeline Card on the Right */
 .story-timeline-card {
-  background: #f7faf7;
-  border: 1px solid #e5e7eb;
+  background: #faf7ff;
+  border: 1px solid #ede7f5;
   border-radius: 24px;
   padding: 38px 34px;
-  box-shadow: 0 10px 30px rgba(5, 150, 105, 0.04);
+  box-shadow: 0 10px 30px rgba(114, 0, 217, 0.04);
   position: relative;
 }
 
@@ -269,7 +269,7 @@
   justify-content: space-between;
   margin-bottom: 28px;
   padding-bottom: 18px;
-  border-bottom: 1px solid #e5e7eb;
+  border-bottom: 1px solid #ede7f5;
 }
 
 .timeline-card-title {
@@ -285,8 +285,8 @@
   letter-spacing: 0.04em;
   padding: 4px 12px;
   border-radius: 9999px;
-  background: #ecfdf5;
-  color: #059669;
+  background: #f3e8ff;
+  color: #7200d9;
 }
 
 .milestones-list {
@@ -307,13 +307,13 @@
   min-width: 60px;
   font-size: 12px;
   font-weight: 700;
-  color: #059669;
+  color: #7200d9;
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   padding: 4px 10px;
   border-radius: 9999px;
   text-align: center;
-  box-shadow: 0 2px 6px rgba(5, 150, 105, 0.05);
+  box-shadow: 0 2px 6px rgba(114, 0, 217, 0.05);
 }
 
 .milestone-content h4 {
@@ -335,7 +335,7 @@
    ========================================================================== */
 .about-pillars-section {
   padding: 100px 0;
-  background: #f7faf7;
+  background: #faf7ff;
   position: relative;
 }
 
@@ -348,10 +348,10 @@
 
 .pillar-deep-card {
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   border-radius: 22px;
   padding: 38px 30px;
-  box-shadow: 0 4px 20px rgba(5, 150, 105, 0.03);
+  box-shadow: 0 4px 20px rgba(114, 0, 217, 0.03);
   display: flex;
   flex-direction: column;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
@@ -359,7 +359,7 @@
 
 .pillar-deep-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 16px 36px rgba(5, 150, 105, 0.08);
+  box-shadow: 0 16px 36px rgba(114, 0, 217, 0.08);
   border-color: #d8c5f5;
 }
 
@@ -367,18 +367,18 @@
   width: 54px;
   height: 54px;
   border-radius: 14px;
-  background: #ecfdf5;
+  background: #f3e8ff;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #059669;
+  color: #7200d9;
   margin-bottom: 24px;
   transition: transform 0.3s ease, background 0.3s ease;
 }
 
 .pillar-deep-card:hover .pillar-deep-icon-wrap {
   transform: scale(1.06);
-  background: #059669;
+  background: #7200d9;
   color: #ffffff;
 }
 
@@ -387,7 +387,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #059669;
+  color: #7200d9;
   margin-bottom: 6px;
 }
 
@@ -414,7 +414,7 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
-  border-top: 1px solid #e5e7eb;
+  border-top: 1px solid #ede7f5;
   padding-top: 18px;
 }
 
@@ -431,7 +431,7 @@
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #059669;
+  background: #7200d9;
   flex-shrink: 0;
 }
 
@@ -451,8 +451,8 @@
 }
 
 .culture-card {
-  background: #f7faf7;
-  border: 1px solid #e5e7eb;
+  background: #faf7ff;
+  border: 1px solid #ede7f5;
   border-radius: 18px;
   padding: 30px 24px;
   transition: all 0.3s ease;
@@ -461,8 +461,8 @@
 .culture-card:hover {
   background: #ffffff;
   transform: translateY(-4px);
-  border-color: #059669;
-  box-shadow: 0 12px 28px rgba(5, 150, 105, 0.07);
+  border-color: #7200d9;
+  box-shadow: 0 12px 28px rgba(114, 0, 217, 0.07);
 }
 
 .culture-icon-box {
@@ -470,13 +470,13 @@
   height: 44px;
   border-radius: 12px;
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #059669;
+  color: #7200d9;
   margin-bottom: 20px;
-  box-shadow: 0 2px 8px rgba(5, 150, 105, 0.05);
+  box-shadow: 0 2px 8px rgba(114, 0, 217, 0.05);
 }
 
 .culture-title {

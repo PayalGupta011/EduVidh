@@ -539,9 +539,9 @@ export function OrbitalEcosystem({ technologies, selectedTech, onSelectTech }) {
       >
         <defs>
           <linearGradient id="orbitBeamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#059669" stopOpacity="0.8" />
-            <stop offset="50%" stopColor="#10B981" stopOpacity="1" />
-            <stop offset="100%" stopColor="#6EE7B7" stopOpacity="0.9" />
+            <stop offset="0%" stopColor="#7800E8" stopOpacity="0.8" />
+            <stop offset="50%" stopColor="#A855F7" stopOpacity="1" />
+            <stop offset="100%" stopColor="#C084FC" stopOpacity="0.9" />
           </linearGradient>
 
           <filter id="orbitBeamGlow" x="-20%" y="-20%" width="140%" height="140%">
@@ -560,7 +560,7 @@ export function OrbitalEcosystem({ technologies, selectedTech, onSelectTech }) {
           rx="470"
           ry="310"
           fill="none"
-          stroke="rgba(5, 150, 105, 0.08)"
+          stroke="rgba(120, 0, 232, 0.08)"
           strokeWidth="1.2"
         />
 
@@ -571,7 +571,7 @@ export function OrbitalEcosystem({ technologies, selectedTech, onSelectTech }) {
           rx="420"
           ry="266"
           fill="none"
-          stroke="rgba(5, 150, 105, 0.22)"
+          stroke="rgba(120, 0, 232, 0.22)"
           strokeWidth="1.8"
           strokeDasharray="6 8"
           className="tech-orbit-svg-ring"
@@ -584,7 +584,7 @@ export function OrbitalEcosystem({ technologies, selectedTech, onSelectTech }) {
           rx="270"
           ry="165"
           fill="none"
-          stroke="rgba(5, 150, 105, 0.12)"
+          stroke="rgba(120, 0, 232, 0.12)"
           strokeWidth="1.4"
         />
 

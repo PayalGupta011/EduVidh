@@ -1,10 +1,10 @@
 /* ==========================================================================
-   EDUVIDH — Premium Intelligent Lead Capture Popup System
+   SOFTONEXA — Premium Intelligent Lead Capture Popup System
    Design specs:
-   - Primary Purple: #059669 / #064E3B / #10B981
+   - Primary Purple: #7900FF / #9333EA / #A855F7
    - Dark Navy: #17152B / #1E1B4B
-   - Borders: #E5E7EB / #D1FAE5
-   - Background: Pure White (#FFFFFF) & Soft Lavender (#F7FAF7)
+   - Borders: #EDE7F5 / #E9D5FF
+   - Background: Pure White (#FFFFFF) & Soft Lavender (#FAF8FE)
    - Glassmorphism backdrop with smooth blur & elevation
    ========================================================================== */
 
@@ -34,10 +34,10 @@
   max-height: min(92vh, 760px);
   background: #FFFFFF;
   border-radius: 24px;
-  border: 1px solid rgba(5, 150, 105, 0.16);
+  border: 1px solid rgba(121, 0, 255, 0.16);
   box-shadow:
-    0 24px 70px -12px rgba(5, 150, 105, 0.28),
-    0 0 0 1px rgba(5, 150, 105, 0.08),
+    0 24px 70px -12px rgba(121, 0, 255, 0.28),
+    0 0 0 1px rgba(121, 0, 255, 0.08),
     0 12px 30px -4px rgba(23, 21, 43, 0.08);
   display: flex;
   flex-direction: column;
@@ -53,7 +53,7 @@
   right: 0;
   width: 280px;
   height: 240px;
-  background: radial-gradient(circle at 100% 0%, rgba(5, 150, 105, 0.12) 0%, rgba(110, 231, 183, 0.04) 50%, transparent 75%);
+  background: radial-gradient(circle at 100% 0%, rgba(121, 0, 255, 0.12) 0%, rgba(168, 85, 247, 0.04) 50%, transparent 75%);
   pointer-events: none;
   z-index: 0;
 }
@@ -66,8 +66,8 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: #F7FAF7;
-  border: 1px solid #E5E7EB;
+  background: #FAF7FF;
+  border: 1px solid #EDE7F5;
   color: #64748B;
   display: flex;
   align-items: center;
@@ -80,11 +80,11 @@
 }
 
 .lead-popup-close-btn:hover {
-  background: #ECFDF5;
-  border-color: #A7F3D0;
-  color: #059669;
+  background: #F3E8FF;
+  border-color: #D8B4FE;
+  color: #7900FF;
   transform: rotate(90deg) scale(1.05);
-  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.15);
+  box-shadow: 0 4px 12px rgba(121, 0, 255, 0.15);
 }
 
 .lead-popup-close-btn:active {
@@ -106,15 +106,15 @@
   width: 6px;
 }
 .lead-popup-body::-webkit-scrollbar-track {
-  background: #F7FAF7;
+  background: #FAF8FE;
   border-radius: 8px;
 }
 .lead-popup-body::-webkit-scrollbar-thumb {
-  background: #A7F3D0;
+  background: #D8B4FE;
   border-radius: 8px;
 }
 .lead-popup-body::-webkit-scrollbar-thumb:hover {
-  background: #064E3B;
+  background: #9333EA;
 }
 
 /* 5. Header Area */
@@ -129,9 +129,9 @@
   gap: 6px;
   padding: 4px 12px;
   border-radius: 20px;
-  background: #ECFDF5;
-  border: 1px solid #D1FAE5;
-  color: #059669;
+  background: #FAF5FF;
+  border: 1px solid #E9D5FF;
+  color: #7900FF;
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -139,7 +139,7 @@
 }
 
 .lead-popup-pill svg {
-  color: #059669;
+  color: #7900FF;
 }
 
 .lead-popup-title {
@@ -182,7 +182,7 @@
 }
 
 .lead-form-label .required-dot {
-  color: #059669;
+  color: #7900FF;
   margin-left: 2px;
 }
 
@@ -211,8 +211,8 @@
   height: 46px;
   padding: 0 14px 0 40px;
   border-radius: 12px;
-  border: 1.5px solid #E5E7EB;
-  background: #F7FAF7;
+  border: 1.5px solid #EDE7F5;
+  background: #FAF8FE;
   font-size: 13.5px;
   font-weight: 500;
   color: #17152B;
@@ -228,19 +228,19 @@
 }
 
 .lead-input:hover:not(:focus):not(.has-error) {
-  border-color: #A7F3D0;
+  border-color: #D8B4FE;
   background: #FFFFFF;
 }
 
 .lead-input:focus {
-  border-color: #059669;
+  border-color: #7900FF;
   background: #FFFFFF;
-  box-shadow: 0 0 0 3.5px rgba(5, 150, 105, 0.12);
+  box-shadow: 0 0 0 3.5px rgba(121, 0, 255, 0.12);
 }
 
 .lead-input:focus ~ .lead-input-icon,
 .lead-input:focus + .lead-input-icon {
-  color: #059669;
+  color: #7900FF;
 }
 
 /* Select Dropdown */
@@ -255,8 +255,8 @@
   height: 46px;
   padding: 0 38px 0 40px;
   border-radius: 12px;
-  border: 1.5px solid #E5E7EB;
-  background: #F7FAF7;
+  border: 1.5px solid #EDE7F5;
+  background: #FAF8FE;
   font-size: 13.5px;
   font-weight: 500;
   color: #17152B;
@@ -270,14 +270,14 @@
 }
 
 .lead-select:hover:not(:focus):not(.has-error) {
-  border-color: #A7F3D0;
+  border-color: #D8B4FE;
   background: #FFFFFF;
 }
 
 .lead-select:focus {
-  border-color: #059669;
+  border-color: #7900FF;
   background: #FFFFFF;
-  box-shadow: 0 0 0 3.5px rgba(5, 150, 105, 0.12);
+  box-shadow: 0 0 0 3.5px rgba(121, 0, 255, 0.12);
 }
 
 .lead-select-chevron {
@@ -298,8 +298,8 @@
   max-height: 150px;
   padding: 12px 14px 12px 40px;
   border-radius: 12px;
-  border: 1.5px solid #E5E7EB;
-  background: #F7FAF7;
+  border: 1.5px solid #EDE7F5;
+  background: #FAF8FE;
   font-size: 13.5px;
   font-weight: 500;
   color: #17152B;
@@ -320,14 +320,14 @@
 }
 
 .lead-textarea:hover:not(:focus) {
-  border-color: #A7F3D0;
+  border-color: #D8B4FE;
   background: #FFFFFF;
 }
 
 .lead-textarea:focus {
-  border-color: #059669;
+  border-color: #7900FF;
   background: #FFFFFF;
-  box-shadow: 0 0 0 3.5px rgba(5, 150, 105, 0.12);
+  box-shadow: 0 0 0 3.5px rgba(121, 0, 255, 0.12);
 }
 
 /* Validation Errors */
@@ -370,7 +370,7 @@
   width: 100%;
   margin-top: 4px;
   border-radius: 12px;
-  background: linear-gradient(135deg, #059669 0%, #064E3B 50%, #10B981 100%);
+  background: linear-gradient(135deg, #7900FF 0%, #9333EA 50%, #A855F7 100%);
   color: #FFFFFF;
   border: none;
   font-size: 14.5px;
@@ -381,14 +381,14 @@
   justify-content: center;
   gap: 8px;
   cursor: pointer;
-  box-shadow: 0 6px 18px -2px rgba(5, 150, 105, 0.22);
+  box-shadow: 0 6px 18px -2px rgba(121, 0, 255, 0.22);
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   outline: none;
 }
 
 .lead-submit-btn:hover:not(:disabled) {
   transform: translateY(-1.5px);
-  box-shadow: 0 8px 22px -2px rgba(5, 150, 105, 0.26);
+  box-shadow: 0 8px 22px -2px rgba(121, 0, 255, 0.26);
   filter: brightness(1.03);
 }
 
@@ -437,14 +437,14 @@
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #ECFDF5 0%, #ECFDF5 100%);
-  border: 2px solid #A7F3D0;
+  background: linear-gradient(135deg, #FAF5FF 0%, #F3E8FF 100%);
+  border: 2px solid #D8B4FE;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #059669;
+  color: #7900FF;
   margin-bottom: 20px;
-  box-shadow: 0 10px 30px rgba(5, 150, 105, 0.22);
+  box-shadow: 0 10px 30px rgba(121, 0, 255, 0.22);
 }
 
 .lead-success-icon-wrap::before {
@@ -452,7 +452,7 @@
   position: absolute;
   inset: -6px;
   border-radius: 50%;
-  border: 1.5px dashed #10B981;
+  border: 1.5px dashed #A855F7;
   animation: leadPulse 4s linear infinite;
   opacity: 0.6;
 }
@@ -482,9 +482,9 @@
 .lead-success-btn {
   padding: 11px 28px;
   border-radius: 10px;
-  background: #ECFDF5;
-  border: 1.5px solid #A7F3D0;
-  color: #059669;
+  background: #FAF5FF;
+  border: 1.5px solid #D8B4FE;
+  color: #7900FF;
   font-size: 13.5px;
   font-weight: 700;
   cursor: pointer;
@@ -493,10 +493,10 @@
 }
 
 .lead-success-btn:hover {
-  background: #059669;
-  border-color: #059669;
+  background: #7900FF;
+  border-color: #7900FF;
   color: #FFFFFF;
-  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.3);
+  box-shadow: 0 6px 18px rgba(121, 0, 255, 0.3);
 }
 
 /* ==========================================================================

@@ -3,7 +3,7 @@ import { motion, useMotionValue, useSpring, AnimatePresence } from 'framer-motio
 import './CustomCursor.css'
 
 /**
- * Premium Animated Custom Cursor for EDUVIDH
+ * Premium Animated Custom Cursor for SOFTONEXA
  * 
  * Features:
  * 1. Glowing purple precision tip pointer (zero lag, 120fps hardware-accelerated).
@@ -17,11 +17,11 @@ import './CustomCursor.css'
  */
 
 const PALETTE = [
-  'rgba(6, 78, 59, 0.85)',
-  'rgba(5, 150, 105, 0.85)',
-  'rgba(16, 185, 129, 0.8)',
-  'rgba(110, 231, 183, 0.75)',
-  'rgba(4, 120, 87, 0.8)'
+  'rgba(121, 0, 245, 0.85)',
+  'rgba(168, 85, 247, 0.85)',
+  'rgba(192, 132, 252, 0.8)',
+  'rgba(233, 213, 255, 0.75)',
+  'rgba(76, 0, 184, 0.8)'
 ]
 
 export default function CustomCursor() {
@@ -93,9 +93,9 @@ export default function CustomCursor() {
       setIsTouchDevice(isTouch)
 
       if (!isTouch) {
-        document.documentElement.classList.add('eduvidh-custom-cursor-enabled')
+        document.documentElement.classList.add('softonexa-custom-cursor-enabled')
       } else {
-        document.documentElement.classList.remove('eduvidh-custom-cursor-enabled')
+        document.documentElement.classList.remove('softonexa-custom-cursor-enabled')
       }
     }
 
@@ -103,7 +103,7 @@ export default function CustomCursor() {
     window.addEventListener('resize', checkTouch, { passive: true })
     return () => {
       window.removeEventListener('resize', checkTouch)
-      document.documentElement.classList.remove('eduvidh-custom-cursor-enabled')
+      document.documentElement.classList.remove('softonexa-custom-cursor-enabled')
     }
   }, [])
 
@@ -169,7 +169,7 @@ export default function CustomCursor() {
       ctx.save()
       ctx.globalAlpha = Math.max(0, p.alpha)
       ctx.fillStyle = p.color
-      ctx.shadowColor = '#10B981'
+      ctx.shadowColor = '#a855f7'
       ctx.shadowBlur = 8
       ctx.beginPath()
       ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2)
@@ -331,13 +331,13 @@ export default function CustomCursor() {
 
   return (
     <div
-      className={`eduvidh-cursor-root ${isVisible ? 'is-visible' : ''}`}
+      className={`softonexa-cursor-root ${isVisible ? 'is-visible' : ''}`}
       aria-hidden="true"
     >
       {/* 1. Canvas Layer for Particle Stardust Trail */}
       <canvas
         ref={canvasRef}
-        className="eduvidh-cursor-canvas"
+        className="softonexa-cursor-canvas"
       />
 
       {/* 2. Soft Ambient Radial Purple Glow (Atmospheric trailing background light) */}

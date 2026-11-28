@@ -20,7 +20,7 @@ const testimonialsData = [
     verified: true,
     hasSteth: true,
     content:
-      'The level of engineering rigor and architectural insight the Eduvidh team brought to our telemedicine portal was extraordinary. They delivered 3 weeks ahead of schedule and passed all HIPAA security audits.'
+      'The level of engineering rigor and architectural insight the Eduvidh team brought to our enterprise portal was extraordinary. They delivered with exceptional quality and attention to detail.'
   },
   {
     id: 2,
@@ -32,7 +32,7 @@ const testimonialsData = [
     verified: true,
     hasSteth: false,
     content:
-      'Eduvidh helped us scale our platform to 100K+ daily users. Their performance and reliability were outstanding.'
+      'Eduvidh helped us scale our platform efficiently. Their team performance and reliability were outstanding.'
   },
   {
     id: 3,
@@ -201,8 +201,8 @@ export default function TestimonialsSection() {
           </h2>
 
           <p className="section-subtitle">
-            Hear from founders, directors, and technology leaders who rely on Eduvidh for
-            mission-critical software.
+            Hear from founders, directors, and business leaders who rely on Eduvidh for
+            talent and technology services.
           </p>
         </div>
 

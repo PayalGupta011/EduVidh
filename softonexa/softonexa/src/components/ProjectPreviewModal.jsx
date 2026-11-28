@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo } from 'react'
 
 /**
  * ProjectPreviewModal
- * Immersive, full-screen live interactive preview for Eduvidh software products.
+ * Immersive, full-screen live interactive preview for Softonexa software products.
  * Includes:
  * - Browser Chrome with traffic lights, URL, live clock, status badge
  * - Real-time KPI Metric cards with trend indicators
@@ -286,7 +286,7 @@ export default function ProjectPreviewModal({ project, onClose }) {
                             height: `${pct}%`,
                             background: isHovered
                               ? 'linear-gradient(180deg, #A020F0 0%, #7200D9 100%)'
-                              : 'linear-gradient(180deg, rgba(5, 150, 105, 0.85) 0%, rgba(5, 150, 105, 0.95) 100%)'
+                              : 'linear-gradient(180deg, rgba(160, 32, 240, 0.85) 0%, rgba(114, 0, 217, 0.95) 100%)'
                           }}
                         />
                       </div>

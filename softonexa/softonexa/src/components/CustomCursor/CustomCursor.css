@@ -1,29 +1,29 @@
 /* ===================================================================
-   EDUVIDH PREMIUM ANIMATED CUSTOM CURSOR SYSTEM
+   SOFTONEXA PREMIUM ANIMATED CUSTOM CURSOR SYSTEM
    High-performance GPU-accelerated cursor with fluid spring follower,
    interactive hover scaling, particle stardust trail & click ripples.
    =================================================================== */
 
 /* Hide native desktop cursor when custom cursor is active on fine-pointer desktop */
 @media (hover: hover) and (pointer: fine) {
-  html.eduvidh-custom-cursor-enabled,
-  html.eduvidh-custom-cursor-enabled body,
-  html.eduvidh-custom-cursor-enabled a,
-  html.eduvidh-custom-cursor-enabled button,
-  html.eduvidh-custom-cursor-enabled [role="button"],
-  html.eduvidh-custom-cursor-enabled input,
-  html.eduvidh-custom-cursor-enabled textarea,
-  html.eduvidh-custom-cursor-enabled select,
-  html.eduvidh-custom-cursor-enabled .btn,
-  html.eduvidh-custom-cursor-enabled .nav-link,
-  html.eduvidh-custom-cursor-enabled .card,
-  html.eduvidh-custom-cursor-enabled .interactive {
+  html.softonexa-custom-cursor-enabled,
+  html.softonexa-custom-cursor-enabled body,
+  html.softonexa-custom-cursor-enabled a,
+  html.softonexa-custom-cursor-enabled button,
+  html.softonexa-custom-cursor-enabled [role="button"],
+  html.softonexa-custom-cursor-enabled input,
+  html.softonexa-custom-cursor-enabled textarea,
+  html.softonexa-custom-cursor-enabled select,
+  html.softonexa-custom-cursor-enabled .btn,
+  html.softonexa-custom-cursor-enabled .nav-link,
+  html.softonexa-custom-cursor-enabled .card,
+  html.softonexa-custom-cursor-enabled .interactive {
     cursor: none !important;
   }
 }
 
 /* Master Root Container: Float on top of everything, pass all click/touch through */
-.eduvidh-cursor-root {
+.softonexa-cursor-root {
   position: fixed;
   inset: 0;
   width: 100vw;
@@ -35,12 +35,12 @@
   transition: opacity 0.28s ease;
 }
 
-.eduvidh-cursor-root.is-visible {
+.softonexa-cursor-root.is-visible {
   opacity: 1;
 }
 
 /* 1. Stardust Particle Trail Canvas */
-.eduvidh-cursor-canvas {
+.softonexa-cursor-canvas {
   position: fixed;
   inset: 0;
   width: 100vw;
@@ -61,8 +61,8 @@
   z-index: 0;
   background: radial-gradient(
     circle,
-    rgba(5, 150, 105, 0.04) 0%,
-    rgba(6, 78, 59, 0.015) 45%,
+    rgba(168, 85, 247, 0.04) 0%,
+    rgba(147, 51, 234, 0.015) 45%,
     transparent 70%
   );
   filter: blur(36px);
@@ -79,10 +79,10 @@
   border-radius: 50%;
   pointer-events: none !important;
   z-index: 8;
-  border: 1.5px solid rgba(5, 150, 105, 0.5);
+  border: 1.5px solid rgba(168, 85, 247, 0.5);
   box-shadow:
-    0 0 12px rgba(5, 150, 105, 0.25),
-    inset 0 0 8px rgba(5, 150, 105, 0.15);
+    0 0 12px rgba(168, 85, 247, 0.25),
+    inset 0 0 8px rgba(168, 85, 247, 0.15);
   will-change: transform, opacity;
 }
 
@@ -96,9 +96,9 @@
   border-radius: 50%;
   pointer-events: none !important;
   z-index: 5;
-  border: 1.5px solid rgba(5, 150, 105, 0.3);
-  background: rgba(5, 150, 105, 0.02);
-  box-shadow: 0 0 10px rgba(5, 150, 105, 0.08);
+  border: 1.5px solid rgba(168, 85, 247, 0.3);
+  background: rgba(168, 85, 247, 0.02);
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.08);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -116,20 +116,20 @@
 .cursor-secondary-orb.orb-hovered {
   width: 52px;
   height: 52px;
-  border-color: rgba(5, 150, 105, 0.5);
-  background: rgba(5, 150, 105, 0.04);
+  border-color: rgba(168, 85, 247, 0.5);
+  background: rgba(168, 85, 247, 0.04);
   box-shadow:
-    0 0 16px rgba(5, 150, 105, 0.18),
-    inset 0 0 10px rgba(5, 150, 105, 0.08);
+    0 0 16px rgba(168, 85, 247, 0.18),
+    inset 0 0 10px rgba(168, 85, 247, 0.08);
   backdrop-filter: blur(1.5px);
 }
 
 /* Pressed State: Snappy recoil spring */
 .cursor-secondary-orb.orb-pressed {
   transform: scale(0.85) !important;
-  border-color: rgba(6, 78, 59, 0.6);
-  background: rgba(5, 150, 105, 0.08);
-  box-shadow: 0 0 12px rgba(5, 150, 105, 0.2);
+  border-color: rgba(147, 51, 234, 0.6);
+  background: rgba(168, 85, 247, 0.08);
+  box-shadow: 0 0 12px rgba(168, 85, 247, 0.2);
 }
 
 /* Text Input Hover State: Subdued pill outline */
@@ -172,10 +172,10 @@
   height: 7px;
   border-radius: 50%;
   background: #ffffff;
-  border: 1.5px solid #059669;
+  border: 1.5px solid #8b5cf6;
   box-shadow:
-    0 0 6px rgba(5, 150, 105, 0.4),
-    0 0 12px rgba(5, 150, 105, 0.18);
+    0 0 6px rgba(168, 85, 247, 0.4),
+    0 0 12px rgba(168, 85, 247, 0.18);
   transition:
     transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
     background-color 0.2s ease,
@@ -192,7 +192,7 @@
   border-radius: 50%;
   background: radial-gradient(
     circle,
-    rgba(5, 150, 105, 0.18) 0%,
+    rgba(168, 85, 247, 0.18) 0%,
     transparent 70%
   );
   filter: blur(2px);
@@ -202,9 +202,9 @@
 /* Hover State on Core Pointer */
 .cursor-primary-pointer.pointer-hovered .pointer-core-dot {
   transform: scale(0.75);
-  background: #10B981;
+  background: #a855f7;
   border-color: #ffffff;
-  box-shadow: 0 0 6px rgba(5, 150, 105, 0.3);
+  box-shadow: 0 0 6px rgba(168, 85, 247, 0.3);
 }
 
 /* Pressed State on Core Pointer */
@@ -221,7 +221,7 @@
   border-radius: 2px;
   background: #7900f5;
   border: none;
-  box-shadow: 0 0 8px rgba(5, 150, 105, 0.85);
+  box-shadow: 0 0 8px rgba(121, 0, 245, 0.85);
 }
 
 .cursor-primary-pointer.pointer-text .pointer-halo-glow {
@@ -230,7 +230,7 @@
 
 /* Touch & Mobile Reset: Native Cursor Fully Restored */
 @media (hover: none) and (pointer: coarse) {
-  .eduvidh-cursor-root {
+  .softonexa-cursor-root {
     display: none !important;
   }
 }

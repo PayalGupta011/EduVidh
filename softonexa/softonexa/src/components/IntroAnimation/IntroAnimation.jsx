@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import logoImg from '../../assets/logo_transparent.webp'
+import logoImg from '../../assets/eduvidh_logo_original.webp'
 import './IntroAnimation.css'
 
 export default function IntroAnimation({ onComplete }) {
@@ -37,59 +37,12 @@ export default function IntroAnimation({ onComplete }) {
     }
   }, [])
 
-  // Web Audio API ambient futuristic drone synth toggle
+  // Toggle video sound directly
   const toggleSound = () => {
-    try {
-      if (!audioContextRef.current) {
-        const AudioCtx = window.AudioContext || window.webkitAudioContext
-        audioContextRef.current = new AudioCtx()
-
-        const osc1 = audioContextRef.current.createOscillator()
-        const osc2 = audioContextRef.current.createOscillator()
-        const gain = audioContextRef.current.createGain()
-        const filter = audioContextRef.current.createBiquadFilter()
-
-        osc1.type = 'sine'
-        osc1.frequency.setValueAtTime(110, audioContextRef.current.currentTime)
-        osc2.type = 'triangle'
-        osc2.frequency.setValueAtTime(164.81, audioContextRef.current.currentTime)
-
-        filter.type = 'lowpass'
-        filter.frequency.setValueAtTime(450, audioContextRef.current.currentTime)
-
-        gain.gain.setValueAtTime(0.001, audioContextRef.current.currentTime)
-        gain.gain.exponentialRampToValueAtTime(0.08, audioContextRef.current.currentTime + 1.2)
-
-        osc1.connect(filter)
-        osc2.connect(filter)
-        filter.connect(gain)
-        gain.connect(audioContextRef.current.destination)
-
-        osc1.start()
-        osc2.start()
-        synthGainRef.current = gain
-        setIsMuted(false)
-        return
-      }
-
-      if (isMuted) {
-        if (audioContextRef.current.state === 'suspended') {
-          audioContextRef.current.resume()
-        }
-        if (synthGainRef.current) {
-          synthGainRef.current.gain.cancelScheduledValues(audioContextRef.current.currentTime)
-          synthGainRef.current.gain.exponentialRampToValueAtTime(0.08, audioContextRef.current.currentTime + 0.5)
-        }
-        setIsMuted(false)
-      } else {
-        if (synthGainRef.current) {
-          synthGainRef.current.gain.cancelScheduledValues(audioContextRef.current.currentTime)
-          synthGainRef.current.gain.exponentialRampToValueAtTime(0.0001, audioContextRef.current.currentTime + 0.4)
-        }
-        setIsMuted(true)
-      }
-    } catch (e) {
-      setIsMuted(!isMuted)
+    if (videoRef.current) {
+      const nextMuted = !videoRef.current.muted
+      videoRef.current.muted = nextMuted
+      setIsMuted(nextMuted)
     }
   }
 
@@ -98,15 +51,9 @@ export default function IntroAnimation({ onComplete }) {
     if (isExiting) return
     setIsExiting(true)
 
-    if (audioContextRef.current && synthGainRef.current) {
-      try {
-        synthGainRef.current.gain.cancelScheduledValues(audioContextRef.current.currentTime)
-        synthGainRef.current.gain.exponentialRampToValueAtTime(0.0001, audioContextRef.current.currentTime + 0.4)
-      } catch (e) {}
-    }
-
     try {
       sessionStorage.setItem('eduvidh_intro_seen', 'true')
+      sessionStorage.setItem('softonexa_intro_seen', 'true')
     } catch (e) {}
 
     setTimeout(() => {
@@ -114,10 +61,12 @@ export default function IntroAnimation({ onComplete }) {
     }, 650)
   }
 
-  // Replay video
+  // Replay video with audio
   const handleWatchIntro = () => {
     if (videoRef.current) {
       videoRef.current.currentTime = 0
+      videoRef.current.muted = false
+      setIsMuted(false)
       videoRef.current.play().catch(() => {})
     }
   }
@@ -151,16 +100,16 @@ export default function IntroAnimation({ onComplete }) {
         <div className="intro-brand-box">
           <img
             src={logoImg}
-            alt="EDUVIDH"
+            alt="Eduvidh"
             className="intro-brand-logo"
             loading="eager"
           />
           <div className="intro-brand-text-col">
             <span className="intro-brand-name">EDUVIDH</span>
-            <span className="intro-brand-sub">Web Solution Pvt. Ltd.</span>
+            <span className="intro-brand-sub">Software & IT Services</span>
           </div>
           <div className="intro-brand-divider" aria-hidden="true" />
-          <span className="intro-brand-tagline">Engineering Digital Experiences.</span>
+          <span className="intro-brand-tagline">Connecting Talent. Building Skills. Supporting Business.</span>
         </div>
 
         <div className="intro-controls-box">

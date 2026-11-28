@@ -6,7 +6,7 @@ import React from 'react'
  * 
  * Features:
  * - Pure white background (#FFFFFF)
- * - Very subtle purple border (rgba(5, 150, 105, 0.16))
+ * - Very subtle purple border (rgba(120, 0, 232, 0.16))
  * - 18px rounded corners
  * - Soft shadow & backdrop blur
  * - High text readability

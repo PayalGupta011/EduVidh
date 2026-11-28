@@ -83,13 +83,13 @@ export default function AdminInquiries() {
               fontSize: '12px',
               fontWeight: 600,
               background: '#F0E7FF',
-              color: '#059669',
+              color: '#7600E8',
               display: 'inline-flex',
               alignItems: 'center',
               gap: '4px'
             }}
           >
-            <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#059669' }} />
+            <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#7600E8' }} />
             New
           </span>
         )
@@ -178,7 +178,7 @@ export default function AdminInquiries() {
             {inq.service || 'General Inquiry'}
           </div>
           {inq.budget && (
-            <div style={{ fontSize: '12px', color: '#059669', fontWeight: 500, marginTop: '2px' }}>
+            <div style={{ fontSize: '12px', color: '#7600E8', fontWeight: 500, marginTop: '2px' }}>
               Budget: {inq.budget}
             </div>
           )}
@@ -269,9 +269,9 @@ export default function AdminInquiries() {
           </div>
         </div>
 
-        <div className="admin-card" style={{ padding: '16px 20px', borderLeft: '4px solid #059669' }}>
-          <div style={{ fontSize: '12px', color: '#059669', fontWeight: 600 }}>New / Unread</div>
-          <div style={{ fontSize: '24px', fontWeight: 700, color: '#059669', marginTop: '4px' }}>
+        <div className="admin-card" style={{ padding: '16px 20px', borderLeft: '4px solid #7600E8' }}>
+          <div style={{ fontSize: '12px', color: '#7600E8', fontWeight: 600 }}>New / Unread</div>
+          <div style={{ fontSize: '24px', fontWeight: 700, color: '#7600E8', marginTop: '4px' }}>
             {stats.new || 0}
           </div>
         </div>
@@ -320,7 +320,7 @@ export default function AdminInquiries() {
                 borderRadius: '8px',
                 fontSize: '13px',
                 fontWeight: statusFilter === tab.id ? 600 : 500,
-                background: statusFilter === tab.id ? '#059669' : 'transparent',
+                background: statusFilter === tab.id ? '#7600E8' : 'transparent',
                 color: statusFilter === tab.id ? '#FFFFFF' : '#66617A',
                 border: 'none',
                 cursor: 'pointer',
@@ -373,7 +373,7 @@ export default function AdminInquiries() {
                   </div>
                   <a
                     href={`mailto:${selectedInquiry.email}`}
-                    style={{ color: '#059669', fontWeight: 500, fontSize: '14px', textDecoration: 'none' }}
+                    style={{ color: '#7600E8', fontWeight: 500, fontSize: '14px', textDecoration: 'none' }}
                   >
                     {selectedInquiry.email}
                   </a>
@@ -447,9 +447,9 @@ export default function AdminInquiries() {
                         borderRadius: '8px',
                         fontSize: '13px',
                         fontWeight: detailStatus === s.id ? 600 : 500,
-                        border: detailStatus === s.id ? '2px solid #059669' : '1px solid #EAE1F5',
+                        border: detailStatus === s.id ? '2px solid #7600E8' : '1px solid #EAE1F5',
                         background: detailStatus === s.id ? '#F0E7FF' : '#FFFFFF',
-                        color: detailStatus === s.id ? '#059669' : '#66617A',
+                        color: detailStatus === s.id ? '#7600E8' : '#66617A',
                         cursor: 'pointer'
                       }}
                     >
@@ -482,7 +482,7 @@ export default function AdminInquiries() {
               }}
             >
               <a
-                href={`mailto:${selectedInquiry.email}?subject=Regarding Your Eduvidh Project Inquiry`}
+                href={`mailto:${selectedInquiry.email}?subject=Regarding Your Softonexa Project Inquiry`}
                 className="admin-btn admin-btn-outline"
                 style={{ textDecoration: 'none' }}
               >

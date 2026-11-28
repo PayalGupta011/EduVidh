@@ -173,8 +173,8 @@ export default function AdminServices() {
               width: '46px',
               height: '46px',
               borderRadius: '12px',
-              background: '#F0FDF4',
-              border: '1px solid #E5E7EB',
+              background: '#FAF5FF',
+              border: '1px solid #ECE7F5',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -189,7 +189,7 @@ export default function AdminServices() {
                 style={{ width: '36px', height: '36px', objectFit: 'contain' }}
               />
             ) : (
-              <span style={{ fontSize: '11px', fontWeight: 800, color: '#059669' }}>3D</span>
+              <span style={{ fontSize: '11px', fontWeight: 800, color: '#7600E8' }}>3D</span>
             )}
           </div>
           <div>
@@ -202,9 +202,9 @@ export default function AdminServices() {
                     fontWeight: 800,
                     padding: '2px 6px',
                     borderRadius: '4px',
-                    background: '#F0FDF4',
-                    color: '#059669',
-                    border: '1px solid #D1FAE5'
+                    background: '#FAF5FF',
+                    color: '#7600E8',
+                    border: '1px solid #E9D5FF'
                   }}
                 >
                   ★ Featured
@@ -237,9 +237,9 @@ export default function AdminServices() {
             fontWeight: 700,
             padding: '4px 10px',
             borderRadius: '8px',
-            background: '#F0FDF4',
-            color: '#059669',
-            border: '1px solid #D1FAE5'
+            background: '#FAF5FF',
+            color: '#7600E8',
+            border: '1px solid #E9D5FF'
           }}
         >
           {row.category}
@@ -269,13 +269,13 @@ export default function AdminServices() {
           onClick={() => handleToggleFeatured(row.id)}
           className="admin-btn-icon"
           style={{
-            background: row.featured ? '#F0FDF4' : '#FFFFFF',
-            borderColor: row.featured ? '#A7F3D0' : '#E5E7EB',
-            color: row.featured ? '#059669' : '#8C86A2'
+            background: row.featured ? '#FAF5FF' : '#FFFFFF',
+            borderColor: row.featured ? '#D8B4FE' : '#ECE7F5',
+            color: row.featured ? '#7600E8' : '#8C86A2'
           }}
           title="Toggle featured showcase"
         >
-          <Star size={14} style={{ fill: row.featured ? '#059669' : 'none' }} />
+          <Star size={14} style={{ fill: row.featured ? '#7600E8' : 'none' }} />
         </button>
       )
     },
@@ -387,10 +387,10 @@ export default function AdminServices() {
             style={{
               display: 'inline-flex',
               alignItems: 'center',
-              background: '#F0FDF4',
+              background: '#FAF7FF',
               padding: '3px',
               borderRadius: '9px',
-              border: '1px solid #E5E7EB'
+              border: '1px solid #ECE7F5'
             }}
           >
             <button
@@ -405,8 +405,8 @@ export default function AdminServices() {
                 fontSize: '12px',
                 fontWeight: 700,
                 background: viewMode === 'grid' ? '#FFFFFF' : 'transparent',
-                color: viewMode === 'grid' ? '#059669' : '#8C86A2',
-                boxShadow: viewMode === 'grid' ? '0 1px 4px rgba(5, 150, 105,  0.12)' : 'none',
+                color: viewMode === 'grid' ? '#7600E8' : '#8C86A2',
+                boxShadow: viewMode === 'grid' ? '0 1px 4px rgba(118, 0, 232, 0.12)' : 'none',
                 cursor: 'pointer'
               }}
               title="Small Cards Grid (Inline)"
@@ -426,8 +426,8 @@ export default function AdminServices() {
                 fontSize: '12px',
                 fontWeight: 700,
                 background: viewMode === 'table' ? '#FFFFFF' : 'transparent',
-                color: viewMode === 'table' ? '#059669' : '#8C86A2',
-                boxShadow: viewMode === 'table' ? '0 1px 4px rgba(5, 150, 105,  0.12)' : 'none',
+                color: viewMode === 'table' ? '#7600E8' : '#8C86A2',
+                boxShadow: viewMode === 'table' ? '0 1px 4px rgba(118, 0, 232, 0.12)' : 'none',
                 cursor: 'pointer'
               }}
               title="Compact Table Rows"
@@ -442,7 +442,7 @@ export default function AdminServices() {
       {viewMode === 'grid' ? (
         filteredServices.length === 0 ? (
           <div className="admin-card" style={{ textAlign: 'center', padding: '60px 20px' }}>
-            <div style={{ width: '48px', height: '48px', borderRadius: '14px', background: '#F0FDF4', color: '#059669', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 12px auto' }}>
+            <div style={{ width: '48px', height: '48px', borderRadius: '14px', background: '#FAF5FF', color: '#7600E8', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 12px auto' }}>
               <Layers size={24} />
             </div>
             <h3 style={{ fontSize: '15px', fontWeight: 800, color: '#17152B' }}>No Services Found</h3>
@@ -486,8 +486,8 @@ export default function AdminServices() {
                     <Star
                       size={13}
                       style={{
-                        color: service.featured ? '#059669' : '#8C86A2',
-                        fill: service.featured ? '#059669' : 'none'
+                        color: service.featured ? '#7600E8' : '#8C86A2',
+                        fill: service.featured ? '#7600E8' : 'none'
                       }}
                     />
                   </button>
@@ -628,7 +628,7 @@ export default function AdminServices() {
                 type="checkbox"
                 checked={formData.featured}
                 onChange={(e) => setFormData({ ...formData, featured: e.target.checked })}
-                style={{ width: '16px', height: '16px', accentColor: '#059669' }}
+                style={{ width: '16px', height: '16px', accentColor: '#7600E8' }}
               />
               <span>Highlight as Featured Service card on public website</span>
             </label>
@@ -651,7 +651,7 @@ export default function AdminServices() {
               gap: '12px',
               marginTop: '12px',
               paddingTop: '16px',
-              borderTop: '1px solid #E5E7EB'
+              borderTop: '1px solid #ECE7F5'
             }}
           >
             <button

@@ -4,7 +4,7 @@ import './Methodology/Methodology.css'
 import strokeUnderline from '../assets/stroke_underline.webp'
 
 /**
- * 4 Trust Badges:
+ * 4 Trust Badges from the reference image:
  * ⚡ Agile & Flexible
  * 🛡️ Enterprise-Grade
  * 🥞 Transparent Process
@@ -60,11 +60,13 @@ const trustBadges = [
 
 /**
  * ProcessSection Component
- * Premium, image-first interactive 3D timeline experience for EDUVIDH Methodology.
+ * Premium, image-first interactive 3D timeline experience for SOFTONEXA Methodology.
+ * - Default State: Image-only view with 6 floating 3D illustrations along ascending purple curve
+ * - Hover / Click: Reveals high-readability floating card with exact stage title, number & description
  */
 export default function ProcessSection() {
   return (
-    <section className="section-process" id="process">
+    <section className="section-process" id="methodology">
       <div className="section-container">
         {/* Section Header */}
         <div className="section-header-center">
@@ -76,30 +78,53 @@ export default function ProcessSection() {
           <h2 className="section-heading">
             From Concept to{' '}
             <span className="method-heading-highlight">
-              Deployment
-              <img src={strokeUnderline} alt="" className="stroke-underline-img" />
+              <span className="text-gradient">Creation</span>
+              <img
+                src={strokeUnderline}
+                alt=""
+                className="heading-stroke-underline"
+                aria-hidden="true"
+              />
             </span>
+            .
           </h2>
+
           <p className="section-subtitle">
-            A structured, disciplined workflow ensuring transparency, speed, and uncompromising quality.
+            Our systematic, agile delivery framework guarantees transparency, momentum, and
+            enterprise-grade reliability at every stage.
           </p>
+
+          {/* Interactive Hint */}
+          <div className="method-interactive-hint" aria-hidden="true">
+            <span className="hint-pulse-dot"></span>
+            <span>Hover or tap any 3D milestone along the timeline to explore each phase</span>
+          </div>
         </div>
 
-        {/* 4 Trust Badges */}
-        <div className="methodology-badges-row">
-          {trustBadges.map((badge) => (
-            <div key={badge.id} className="method-badge-card">
-              <div className="method-badge-icon">{badge.icon}</div>
-              <div className="method-badge-info">
-                <div className="method-badge-title">{badge.title}</div>
-                <div className="method-badge-sub">{badge.subtitle}</div>
+        {/* =========================================================================
+            IMAGE-FIRST INTERACTIVE 3D TIMELINE EXPERIENCE
+            ========================================================================= */}
+        <MethodologyTimeline />
+
+        {/* =========================================================================
+            BOTTOM TRUST METRICS ROW (Agile, Enterprise, Transparent, Result Driven)
+            ========================================================================= */}
+        <div className="method-trust-row" role="region" aria-label="Methodology Guarantees">
+          {trustBadges.map((badge, idx) => (
+            <div key={badge.id} className="method-trust-item">
+              <div className="method-trust-icon-box" aria-hidden="true">
+                {badge.icon}
               </div>
+              <div className="method-trust-text">
+                <span className="method-trust-title">{badge.title}</span>
+                <span className="method-trust-sub">{badge.subtitle}</span>
+              </div>
+              {idx < trustBadges.length - 1 && (
+                <div className="method-trust-divider" aria-hidden="true" />
+              )}
             </div>
           ))}
         </div>
-
-        {/* 3D Interactive Timeline */}
-        <MethodologyTimeline />
       </div>
     </section>
   )

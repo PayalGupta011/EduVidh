@@ -87,7 +87,7 @@ export default function AdminAboutContent() {
           {/* Hero Section Copy */}
           <div className="admin-card" style={{ marginBottom: 0 }}>
             <h3 className="admin-card-title" style={{ marginBottom: '20px' }}>
-              <Info size={17} style={{ color: '#059669' }} />
+              <Info size={17} style={{ color: '#7600E8' }} />
               <span>About Hero Section</span>
             </h3>
 
@@ -131,7 +131,7 @@ export default function AdminAboutContent() {
 
             <div className="admin-form-group">
               <label className="admin-label" style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <Target size={14} style={{ color: '#059669' }} />
+                <Target size={14} style={{ color: '#7600E8' }} />
                 <span>Our Mission</span>
               </label>
               <textarea
@@ -144,7 +144,7 @@ export default function AdminAboutContent() {
 
             <div className="admin-form-group">
               <label className="admin-label" style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <Eye size={14} style={{ color: '#059669' }} />
+                <Eye size={14} style={{ color: '#7600E8' }} />
                 <span>Our Vision</span>
               </label>
               <textarea
@@ -157,7 +157,7 @@ export default function AdminAboutContent() {
 
             <div className="admin-form-group">
               <label className="admin-label" style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                <Diamond size={14} style={{ color: '#059669' }} />
+                <Diamond size={14} style={{ color: '#7600E8' }} />
                 <span>Our Core Values</span>
               </label>
               <input
@@ -172,8 +172,8 @@ export default function AdminAboutContent() {
           {/* Company Story & Evolution */}
           <div className="admin-card" style={{ marginBottom: 0 }}>
             <h3 className="admin-card-title" style={{ marginBottom: '20px' }}>
-              <BookOpen size={17} style={{ color: '#059669' }} />
-              <span>Eduvidh Evolution Story</span>
+              <BookOpen size={17} style={{ color: '#7600E8' }} />
+              <span>Softonexa Evolution Story</span>
             </h3>
 
             <div className="admin-form-group">
@@ -215,10 +215,10 @@ export default function AdminAboutContent() {
                 padding: '4px 10px',
                 borderRadius: '9999px',
                 background: '#FFFFFF',
-                color: '#059669',
+                color: '#7600E8',
                 fontSize: '11px',
                 fontWeight: 700,
-                border: '1px solid #D1FAE5',
+                border: '1px solid #E9D5FF',
                 marginBottom: '12px'
               }}
             >
@@ -234,18 +234,18 @@ export default function AdminAboutContent() {
             </p>
 
             <div style={{ marginTop: '16px', display: 'flex', flexDirection: 'column', gap: '8px', borderTop: '1px solid #E2D9F3', paddingTop: '14px' }}>
-              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #E5E7EB' }}>
-                <span style={{ fontSize: '11px', fontWeight: 800, color: '#059669', textTransform: 'uppercase' }}>Mission:</span>
+              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #ECE7F5' }}>
+                <span style={{ fontSize: '11px', fontWeight: 800, color: '#7600E8', textTransform: 'uppercase' }}>Mission:</span>
                 <p style={{ fontSize: '11.5px', color: '#5B5573', marginTop: '2px' }}>{form.mission}</p>
               </div>
 
-              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #E5E7EB' }}>
-                <span style={{ fontSize: '11px', fontWeight: 800, color: '#059669', textTransform: 'uppercase' }}>Vision:</span>
+              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #ECE7F5' }}>
+                <span style={{ fontSize: '11px', fontWeight: 800, color: '#7600E8', textTransform: 'uppercase' }}>Vision:</span>
                 <p style={{ fontSize: '11.5px', color: '#5B5573', marginTop: '2px' }}>{form.vision}</p>
               </div>
 
-              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #E5E7EB' }}>
-                <span style={{ fontSize: '11px', fontWeight: 800, color: '#059669', textTransform: 'uppercase' }}>Values:</span>
+              <div style={{ background: '#FFFFFF', padding: '10px 12px', borderRadius: '10px', border: '1px solid #ECE7F5' }}>
+                <span style={{ fontSize: '11px', fontWeight: 800, color: '#7600E8', textTransform: 'uppercase' }}>Values:</span>
                 <p style={{ fontSize: '11.5px', color: '#5B5573', marginTop: '2px' }}>{form.values}</p>
               </div>
             </div>

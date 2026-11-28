@@ -151,10 +151,10 @@ export default function MethodologyTimeline() {
         >
           <defs>
             <linearGradient id="curveGradientMethod" x1="0%" y1="100%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#064E3B" stopOpacity="0.4" />
-              <stop offset="35%" stopColor="#059669" stopOpacity="0.85" />
-              <stop offset="70%" stopColor="#10B981" stopOpacity="0.95" />
-              <stop offset="100%" stopColor="#6EE7B7" stopOpacity="1" />
+              <stop offset="0%" stopColor="#7800E8" stopOpacity="0.4" />
+              <stop offset="35%" stopColor="#8A2BE2" stopOpacity="0.85" />
+              <stop offset="70%" stopColor="#A855F7" stopOpacity="0.95" />
+              <stop offset="100%" stopColor="#C084FC" stopOpacity="1" />
             </linearGradient>
 
             <filter id="curveGlowMethod" x="-20%" y="-20%" width="140%" height="140%">
@@ -174,7 +174,7 @@ export default function MethodologyTimeline() {
               markerHeight="8"
               orient="auto-start-reverse"
             >
-              <path d="M 0 1 L 10 6 L 0 11 z" fill="#059669" />
+              <path d="M 0 1 L 10 6 L 0 11 z" fill="#B066FF" />
             </marker>
           </defs>
 
@@ -206,7 +206,7 @@ export default function MethodologyTimeline() {
                   y1={stage.nodeY}
                   x2={stage.nodeX}
                   y2={stage.nodeY - 55}
-                  stroke={isActive ? '#059669' : 'rgba(5, 150, 105, 0.25)'}
+                  stroke={isActive ? '#7800E8' : 'rgba(120, 0, 232, 0.25)'}
                   strokeWidth={isActive ? '2' : '1.5'}
                   strokeDasharray={isActive ? 'none' : '3 3'}
                   className="method-node-connector"
@@ -219,8 +219,8 @@ export default function MethodologyTimeline() {
                     cy={stage.nodeY}
                     r="16"
                     className="method-node-pulse-ring"
-                    fill="rgba(5, 150, 105, 0.18)"
-                    stroke="rgba(5, 150, 105, 0.5)"
+                    fill="rgba(120, 0, 232, 0.18)"
+                    stroke="rgba(120, 0, 232, 0.5)"
                     strokeWidth="1.5"
                   />
                 )}
@@ -230,8 +230,8 @@ export default function MethodologyTimeline() {
                   cx={stage.nodeX}
                   cy={stage.nodeY}
                   r={isActive ? '8.5' : '6'}
-                  fill={isActive ? '#059669' : '#FFFFFF'}
-                  stroke="#059669"
+                  fill={isActive ? '#7800E8' : '#FFFFFF'}
+                  stroke="#7800E8"
                   strokeWidth="3"
                   className="method-node-core"
                 />

@@ -1,9 +1,9 @@
 import React from 'react'
-import logoImg from '../assets/eduvidh-logo.png'
+import { useAdminSettings } from '../hooks/useAdminData'
+import logoImg from '../assets/eduvidh_logo_dark_footer.webp'
 
 export default function Footer({ onNavigate }) {
-  const currentYear = new Date().getFullYear()
-
+  const settings = useAdminSettings()
   return (
     <footer className="site-footer">
       <div className="section-container">
@@ -13,28 +13,17 @@ export default function Footer({ onNavigate }) {
             <div className="footer-logo-wrap">
               <img 
                 src={logoImg} 
-                alt="Eduvidh Software & IT Services" 
+                alt="Eduvidh" 
                 className="footer-logo-img" 
-                style={{ height: '46px', width: 'auto', background: '#FFFFFF', padding: '6px 14px', borderRadius: '8px' }}
+                style={{ height: '56px', width: 'auto', objectFit: 'contain' }}
               />
             </div>
             <p className="footer-bio">
-              Eduvidh Software & IT Services connects businesses with IT talent and helps professionals build industry-ready skills. From staffing and payroll support to vendor partnerships and project delivery.
+              Eduvidh - Connecting Talent. Building Skills. Supporting Business.
+              We provide comprehensive IT staffing, payroll support, vendor partnerships, professional training, and IT project services.
             </p>
-            <div className="footer-social-links">
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="social-icon-btn">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                  <rect x="2" y="9" width="4" height="12"></rect>
-                  <circle cx="4" cy="4" r="2"></circle>
-                </svg>
-              </a>
-              <a href="mailto:contact@eduvidh.com" aria-label="Email" className="social-icon-btn">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                  <polyline points="22,6 12,13 2,6" />
-                </svg>
-              </a>
+            <div className="footer-services-summary" style={{ fontSize: '13px', color: '#6B7280', marginTop: '12px', lineHeight: '1.6' }}>
+              IT Staffing • Payroll Support • Vendor Partnerships • Training • Placement Assistance • IT Projects
             </div>
           </div>
 
@@ -83,15 +72,41 @@ export default function Footer({ onNavigate }) {
               </li>
               <li>
                 <a 
-                  href="#portfolio"
+                  href="#companies"
                   onClick={(e) => {
                     if (onNavigate) {
                       e.preventDefault()
-                      onNavigate('portfolio')
+                      onNavigate('companies')
                     }
                   }}
                 >
-                  Portfolio
+                  For Companies
+                </a>
+              </li>
+              <li>
+                <a 
+                  href="#careers"
+                  onClick={(e) => {
+                    if (onNavigate) {
+                      e.preventDefault()
+                      onNavigate('careers')
+                    }
+                  }}
+                >
+                  Training & Careers
+                </a>
+              </li>
+              <li>
+                <a 
+                  href="#process"
+                  onClick={(e) => {
+                    if (onNavigate) {
+                      e.preventDefault()
+                      onNavigate('process')
+                    }
+                  }}
+                >
+                  How We Work
                 </a>
               </li>
               <li>
@@ -110,121 +125,62 @@ export default function Footer({ onNavigate }) {
             </ul>
           </div>
 
-          {/* Column 3: Services */}
+          {/* Column 3: Our Services */}
           <div className="footer-col">
             <h4 className="footer-heading">Our Services</h4>
             <ul className="footer-nav-list">
-              <li>
-                <a 
-                  href="#services"
-                  onClick={(e) => {
-                    if (onNavigate) {
-                      e.preventDefault()
-                      onNavigate('services')
-                    }
-                  }}
-                >
-                  IT Staffing & Recruitment
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#services"
-                  onClick={(e) => {
-                    if (onNavigate) {
-                      e.preventDefault()
-                      onNavigate('services')
-                    }
-                  }}
-                >
-                  Payroll & Workforce Support
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#services"
-                  onClick={(e) => {
-                    if (onNavigate) {
-                      e.preventDefault()
-                      onNavigate('services')
-                    }
-                  }}
-                >
-                  Vendor Partnerships
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#services"
-                  onClick={(e) => {
-                    if (onNavigate) {
-                      e.preventDefault()
-                      onNavigate('services')
-                    }
-                  }}
-                >
-                  IT Training & Upskilling
-                </a>
-              </li>
-              <li>
-                <a 
-                  href="#services"
-                  onClick={(e) => {
-                    if (onNavigate) {
-                      e.preventDefault()
-                      onNavigate('services')
-                    }
-                  }}
-                >
-                  IT Projects & Development
-                </a>
-              </li>
+              <li><a href="#services" onClick={(e) => { e.preventDefault(); onNavigate && onNavigate('contact', 'IT Staffing and Recruitment') }}>IT Staffing & Recruitment</a></li>
+              <li><a href="#services" onClick={(e) => { e.preventDefault(); onNavigate && onNavigate('contact', 'Payroll and Workforce Support') }}>Payroll & Workforce Support</a></li>
+              <li><a href="#services" onClick={(e) => { e.preventDefault(); onNavigate && onNavigate('contact', 'Vendor Partnerships') }}>Vendor Partnerships</a></li>
+              <li><a href="#services" onClick={(e) => { e.preventDefault(); onNavigate && onNavigate('contact', 'IT Training and Upskilling') }}>IT Training & Upskilling</a></li>
+              <li><a href="#services" onClick={(e) => { e.preventDefault(); onNavigate && onNavigate('contact', 'Placement and Career Support') }}>Placement & Career Support</a></li>
+              <li><a href="#services" onClick={(e) => { e.preventDefault(); onNavigate && onNavigate('contact', 'IT Projects and Development') }}>IT Projects & Development</a></li>
             </ul>
           </div>
 
           {/* Column 4: Contact Info */}
-          <div className="footer-col">
+          <div className="footer-col col-contact">
             <h4 className="footer-heading">Get in Touch</h4>
+            <p style={{ fontSize: '14px', color: '#6B7280', marginBottom: '14px', lineHeight: '1.6' }}>
+              Have requirements or inquiries? Connect with our team today.
+            </p>
             <ul className="footer-contact-list">
               <li className="contact-item">
-                <div className="contact-icon">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <span className="contact-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7200D9" strokeWidth="2.2">
                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                     <polyline points="22,6 12,13 2,6"></polyline>
                   </svg>
-                </div>
-                <div>
-                  <div style={{ fontSize: '11px', textTransform: 'uppercase', color: '#928DA6', fontWeight: 600 }}>Enquiries</div>
-                  <a href="mailto:contact@eduvidh.com">contact@eduvidh.com</a>
-                </div>
-              </li>
-              <li className="contact-item">
-                <div className="contact-icon">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-                  </svg>
-                </div>
-                <div>
-                  <div style={{ fontSize: '11px', textTransform: 'uppercase', color: '#928DA6', fontWeight: 600 }}>Careers</div>
-                  <a href="mailto:careers@eduvidh.com?subject=Career%20enquiry%20-%20Eduvidh">careers@eduvidh.com</a>
-                </div>
+                </span>
+                <a href={`mailto:${settings?.inquiryEmail || 'info@eduvidh.com'}`}>
+                  {settings?.inquiryEmail || 'info@eduvidh.com'}
+                </a>
               </li>
             </ul>
+            <div style={{ marginTop: '16px' }}>
+              <button
+                type="button"
+                className="btn-brand"
+                style={{ padding: '8px 18px', fontSize: '13px' }}
+                onClick={() => onNavigate && onNavigate('contact')}
+              >
+                <span>Send Enquiry</span>
+              </button>
+            </div>
           </div>
         </div>
 
-        {/* Bottom Legal Bar */}
+        {/* Footer Bottom Bar */}
         <div className="footer-bottom-row">
-          <div>
-            © {currentYear} Eduvidh Software & IT Services. All rights reserved.
+          <div className="copyright-txt">
+            © {new Date().getFullYear()} {settings?.companyName || 'Eduvidh'}. All rights reserved.
           </div>
           <div className="footer-legal-links">
-            <span style={{ color: '#059669', fontWeight: 500 }}>
-              Connecting Talent. Building Skills. Supporting Business.
-            </span>
+            <span>IT Staffing • Payroll Support • Vendor Partnerships • Training • Placement Assistance • IT Projects</span>
           </div>
         </div>
       </div>
     </footer>
   )
 }
+

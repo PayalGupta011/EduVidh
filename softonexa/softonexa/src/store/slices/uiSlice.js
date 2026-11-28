@@ -2,7 +2,7 @@ import { createSlice } from '@reduxjs/toolkit'
 
 const initialSidebar = (() => {
   try {
-    return localStorage.getItem('eduvidh_admin_sidebar_collapsed') === 'true'
+    return localStorage.getItem('softonexa_admin_sidebar_collapsed') === 'true'
   } catch (e) {
     return false
   }
@@ -20,7 +20,7 @@ const uiSlice = createSlice({
       state.sidebarCollapsed = !state.sidebarCollapsed
       try {
         localStorage.setItem(
-          'eduvidh_admin_sidebar_collapsed',
+          'softonexa_admin_sidebar_collapsed',
           state.sidebarCollapsed ? 'true' : 'false'
         )
       } catch (e) {}

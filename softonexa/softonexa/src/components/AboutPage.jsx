@@ -20,10 +20,10 @@ import {
  * AboutHero Component
  * Matches the user reference image (media_1793788336060_cbc696f1.jpg) 100%:
  * - Pill badge: "● About Us"
- * - Heading: "Get to Know Eduvidh"
+ * - Heading: "Get to Know Softonexa"
  * - Paragraph: "A technology-driven company..."
  * - Three pillars row: Mission (Bullseye), Vision (Eye), Values (Diamond) with dividers
- * - Right visual: 3D podium with frosted glass card, Eduvidh logo, plant, code card, orbital ring
+ * - Right visual: 3D podium with frosted glass card, Softonexa logo, plant, code card, orbital ring
  */
 export function AboutHero() {
   return (
@@ -137,14 +137,14 @@ export function AboutHeroOrbitalMotion() {
     >
       <defs>
         <linearGradient id="aboutOrbitLineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#059669" stopOpacity="0.45" />
-          <stop offset="50%" stopColor="#10B981" stopOpacity="0.85" />
-          <stop offset="100%" stopColor="#6EE7B7" stopOpacity="0.4" />
+          <stop offset="0%" stopColor="#7800E8" stopOpacity="0.45" />
+          <stop offset="50%" stopColor="#A855F7" stopOpacity="0.85" />
+          <stop offset="100%" stopColor="#C084FC" stopOpacity="0.4" />
         </linearGradient>
 
         <linearGradient id="aboutOrbGlowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#10B981" />
-          <stop offset="100%" stopColor="#059669" />
+          <stop offset="0%" stopColor="#A855F7" />
+          <stop offset="100%" stopColor="#7800E8" />
         </linearGradient>
 
         <filter id="aboutOrbGlowFilter" x="-60%" y="-60%" width="220%" height="220%">
@@ -170,7 +170,7 @@ export function AboutHeroOrbitalMotion() {
       <path
         d="M 903.1 283.9 C 925.3 331.5, 870.2 404.1, 780.1 446.1 C 690.1 488.1, 599.0 483.6, 576.9 436.1 C 554.7 388.5, 609.8 315.9, 699.9 273.9 C 789.9 231.9, 881.0 236.4, 903.1 283.9 Z"
         fill="none"
-        stroke="#10B981"
+        stroke="#A855F7"
         strokeWidth="2.2"
         strokeDasharray="24 38"
         className="about-orbit-stream-line"
@@ -181,7 +181,7 @@ export function AboutHeroOrbitalMotion() {
         <animateMotion dur="7.5s" repeatCount="indefinite" begin="-0.75s">
           <mpath href="#aboutHeroOrbitPath" />
         </animateMotion>
-        <circle r="2.2" fill="#D1FAE5" opacity="0.6" filter="url(#aboutParticleGlow)" />
+        <circle r="2.2" fill="#E9D5FF" opacity="0.6" filter="url(#aboutParticleGlow)" />
       </g>
 
       {/* Trailing Energy Spark 1 */}
@@ -189,7 +189,7 @@ export function AboutHeroOrbitalMotion() {
         <animateMotion dur="7.5s" repeatCount="indefinite" begin="-0.35s">
           <mpath href="#aboutHeroOrbitPath" />
         </animateMotion>
-        <circle r="3.2" fill="#6EE7B7" opacity="0.8" filter="url(#aboutParticleGlow)" />
+        <circle r="3.2" fill="#C084FC" opacity="0.8" filter="url(#aboutParticleGlow)" />
       </g>
 
       {/* Revolving Purple Satellite Orb (matching cursor position in reference) */}
@@ -198,9 +198,9 @@ export function AboutHeroOrbitalMotion() {
           <mpath href="#aboutHeroOrbitPath" />
         </animateMotion>
         {/* Soft Radial Ambient Glow */}
-        <circle r="20" fill="rgba(5, 150, 105, 0.28)" filter="url(#aboutOrbGlowFilter)" />
+        <circle r="20" fill="rgba(120, 0, 232, 0.28)" filter="url(#aboutOrbGlowFilter)" />
         {/* Outer Glossy Ring */}
-        <circle r="11" fill="rgba(255, 255, 255, 0.9)" stroke="#059669" strokeWidth="2.2" />
+        <circle r="11" fill="rgba(255, 255, 255, 0.9)" stroke="#7800E8" strokeWidth="2.2" />
         {/* Inner Glowing Purple Core */}
         <circle r="4.8" fill="url(#aboutOrbGlowGrad)" />
         {/* Bright Specular Highlight */}

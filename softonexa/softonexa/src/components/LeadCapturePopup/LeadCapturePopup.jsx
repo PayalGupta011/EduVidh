@@ -104,7 +104,7 @@ export default function LeadCapturePopup({ isOpen, onClose }) {
   const handleDismiss = () => {
     // Record in sessionStorage so it doesn't show again this session
     try {
-      sessionStorage.setItem('eduvidh_lead_popup_seen', 'true')
+      sessionStorage.setItem('softonexa_lead_popup_seen', 'true')
     } catch (e) {}
 
     onClose()
@@ -204,7 +204,7 @@ export default function LeadCapturePopup({ isOpen, onClose }) {
         setIsSuccess(true)
         // Mark session so popup never reopens automatically
         try {
-          sessionStorage.setItem('eduvidh_lead_popup_seen', 'true')
+          sessionStorage.setItem('softonexa_lead_popup_seen', 'true')
         } catch (e) {}
 
         // Reset fields
@@ -302,15 +302,15 @@ export default function LeadCapturePopup({ isOpen, onClose }) {
                   <div className="lead-popup-header">
                     <div className="lead-popup-pill">
                       <Sparkles size={12} />
-                      <span>Eduvidh Services</span>
+                      <span>Start Your Journey</span>
                     </div>
 
                     <h2 id="lead-popup-title" className="lead-popup-title">
-                      Connect with Eduvidh
+                      Let’s Build Something Amazing!
                     </h2>
 
                     <p className="lead-popup-subtitle">
-                      Tell us what your business or career needs. We'll respond with tailored solutions.
+                      Tell us about your project. Our team will get in touch with you shortly.
                     </p>
                   </div>
 

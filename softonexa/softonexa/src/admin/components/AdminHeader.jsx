@@ -60,7 +60,7 @@ export default function AdminHeader({ activeTab, onNavigate }) {
             {titles[activeTab] || 'Administration'}
           </h1>
           <div className="admin-header-breadcrumb">
-            EDUVIDH / <strong>{activeTab}</strong>
+            SOFTONEXA / <strong>{activeTab}</strong>
           </div>
         </div>
       </div>
@@ -122,7 +122,7 @@ export default function AdminHeader({ activeTab, onNavigate }) {
             <div className="admin-header-dropdown">
               <div className="admin-dropdown-header">
                 <div className="admin-dropdown-name">{user?.name || 'Administrator'}</div>
-                <div className="admin-dropdown-email">{user?.email || 'contact@eduvidh.com'}</div>
+                <div className="admin-dropdown-email">{user?.email || 'admin@softonexa.com'}</div>
               </div>
 
               <button
@@ -133,7 +133,7 @@ export default function AdminHeader({ activeTab, onNavigate }) {
                 }}
                 className="admin-dropdown-item"
               >
-                <SlidersHorizontal size={14} style={{ color: '#059669' }} />
+                <SlidersHorizontal size={14} style={{ color: '#7600E8' }} />
                 <span>System Settings</span>
               </button>
 
@@ -145,7 +145,7 @@ export default function AdminHeader({ activeTab, onNavigate }) {
                 }}
                 className="admin-dropdown-item"
               >
-                <ExternalLink size={14} style={{ color: '#059669' }} />
+                <ExternalLink size={14} style={{ color: '#7600E8' }} />
                 <span>Visit Public Site</span>
               </button>
 

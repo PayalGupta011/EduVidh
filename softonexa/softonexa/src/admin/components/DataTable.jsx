@@ -153,7 +153,7 @@ export default function DataTable({
               <tr>
                 <td colSpan={columns.length} style={{ textAlign: 'center', padding: '48px 0', color: '#8C86A2' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', fontSize: '13px' }}>
-                    <div style={{ width: '18px', height: '18px', border: '2px solid #059669', borderTopColor: 'transparent', borderRadius: '50%', animation: 'spin 1s linear infinite' }} />
+                    <div style={{ width: '18px', height: '18px', border: '2px solid #7600E8', borderTopColor: 'transparent', borderRadius: '50%', animation: 'spin 1s linear infinite' }} />
                     Loading records...
                   </div>
                 </td>
@@ -162,7 +162,7 @@ export default function DataTable({
               <tr>
                 <td colSpan={columns.length} style={{ textAlign: 'center', padding: '60px 20px' }}>
                   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' }}>
-                    <div style={{ width: '48px', height: '48px', borderRadius: '14px', background: '#F0FDF4', color: '#059669', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '10px' }}>
+                    <div style={{ width: '48px', height: '48px', borderRadius: '14px', background: '#FAF5FF', color: '#7600E8', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '10px' }}>
                       <AlertCircle size={22} />
                     </div>
                     <span style={{ fontSize: '14px', fontWeight: 600, color: '#17152B' }}>{emptyMessage}</span>

@@ -2,11 +2,11 @@ import React, { useEffect } from 'react'
 
 /**
  * ProjectCaseStudyModal
- * In-depth technical and business case study for Eduvidh software projects.
+ * In-depth technical and business case study for Softonexa software projects.
  * Contains:
  * - Executive Overview & Client Stats
  * - Problem & Engineering Challenges
- * - Eduvidh Solution & Architecture
+ * - Softonexa Solution & Architecture
  * - Key Capabilities & Deep Dive Features
  * - Full Tech Stack & Rationale
  * - Measurable Business Results
@@ -36,7 +36,7 @@ export default function ProjectCaseStudyModal({ project, onClose, onNavigate }) 
         problem:
           'The client’s legacy monolithic e-commerce infrastructure struggled during flash-sale spikes and international peak seasons. Concurrency bottlenecks caused cart abandonment rates to surge above 42%, while manual currency conversions and un-synced inventory led to overselling across multi-regional distribution centers.',
         solution:
-          'Eduvidh re-architected the entire digital commerce pipeline into a decoupled headless commerce engine. By separating the high-speed React storefront from the distributed Node.js microservices backend, we deployed automated edge caching, transactional Redis queue telemetry, and fault-tolerant Stripe payment orchestration.',
+          'Softonexa re-architected the entire digital commerce pipeline into a decoupled headless commerce engine. By separating the high-speed React storefront from the distributed Node.js microservices backend, we deployed automated edge caching, transactional Redis queue telemetry, and fault-tolerant Stripe payment orchestration.',
         features: [
           {
             title: 'Sub-Second Edge Rendering',
@@ -81,7 +81,7 @@ export default function ProjectCaseStudyModal({ project, onClose, onNavigate }) 
         problem:
           'Healthcare organizations faced severe bottlenecks with fragmented appointment scheduling, unsecured video communication tools, and disconnected electronic medical record (EMR) systems. Clinicians were overburdened with administrative overhead, and patient wait times for remote specialist consultations averaged over 28 minutes.',
         solution:
-          'Eduvidh engineered an enterprise-grade, HIPAA-compliant Telemedicine & Clinical Diagnostics Suite. Built with Next.js, TypeScript, and WebRTC encrypted peer-to-peer pipelines, the platform delivers automated triage scheduling, real-time vital sign telemetry, and seamless integration with existing hospital EMR databases.',
+          'Softonexa engineered an enterprise-grade, HIPAA-compliant Telemedicine & Clinical Diagnostics Suite. Built with Next.js, TypeScript, and WebRTC encrypted peer-to-peer pipelines, the platform delivers automated triage scheduling, real-time vital sign telemetry, and seamless integration with existing hospital EMR databases.',
         features: [
           {
             title: 'End-to-End Encrypted Video Consultations',

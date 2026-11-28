@@ -1,9 +1,9 @@
 /* ==========================================================================
-   EDUVIDH — Dedicated Contact Page Styles
+   SOFTONEXA — Dedicated Contact Page Styles
    Matches reference image (media_1793889369683_8a448f55.jpg) 100%:
    - Background: hero-bg.png (exact wavy purple backdrop)
    - Pill: "● Contact Us"
-   - Heading: "Get in Touch with Eduvidh" with purple brush underline under "Eduvidh"
+   - Heading: "Get in Touch with Softonexa" with purple brush underline under "Softonexa"
    - Subtitle: "Have a project in mind? Let's discuss and build something great together."
    - Two-Column Grid:
      * Left Column: Office photo mockup + 3 contact items + "Follow Us" social row
@@ -64,8 +64,8 @@
 }
 
 .contact-brand-highlight {
-  color: #059669;
-  background: linear-gradient(135deg, #059669 0%, #059669 100%);
+  color: #7200d9;
+  background: linear-gradient(135deg, #7200d9 0%, #9810fa 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -73,13 +73,7 @@
 }
 
 .contact-underline-img {
-  position: absolute;
-  left: 0;
-  bottom: -11px;
-  width: 100%;
-  height: auto;
-  pointer-events: none;
-  user-select: none;
+  display: none !important;
 }
 
 .contact-subtitle {
@@ -108,17 +102,17 @@
    ========================================================================== */
 .contact-info-card {
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   border-radius: 24px;
   padding: 22px;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 10px 30px rgba(5, 150, 105, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
+  box-shadow: 0 10px 30px rgba(114, 0, 217, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .contact-info-card:hover {
-  box-shadow: 0 16px 36px rgba(5, 150, 105, 0.08);
+  box-shadow: 0 16px 36px rgba(114, 0, 217, 0.08);
 }
 
 /* Office Mockup Photo */
@@ -170,19 +164,19 @@
   height: 44px;
   min-width: 44px;
   border-radius: 12px;
-  background: #f7faf7;
-  border: 1px solid #e5e7eb;
+  background: #faf7ff;
+  border: 1px solid #ede7f5;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #059669;
+  color: #7200d9;
   transition: all 0.25s ease;
 }
 
 .contact-item:hover .contact-item-icon {
-  background: #059669;
+  background: #7200d9;
   color: #ffffff;
-  border-color: #059669;
+  border-color: #7200d9;
   transform: scale(1.05);
 }
 
@@ -208,7 +202,7 @@
 }
 
 a.contact-item-val:hover {
-  color: #059669;
+  color: #7200d9;
 }
 
 /* Follow Us Row */
@@ -237,8 +231,8 @@ a.contact-item-val:hover {
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: #f7faf7;
-  border: 1px solid #e5e7eb;
+  background: #faf7ff;
+  border: 1px solid #ede7f5;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -248,11 +242,11 @@ a.contact-item-val:hover {
 }
 
 .contact-social-btn:hover {
-  background: #059669;
+  background: #7200d9;
   color: #ffffff;
-  border-color: #059669;
+  border-color: #7200d9;
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
+  box-shadow: 0 4px 12px rgba(114, 0, 217, 0.25);
 }
 
 /* ==========================================================================
@@ -260,10 +254,10 @@ a.contact-item-val:hover {
    ========================================================================== */
 .contact-form-card {
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   border-radius: 24px;
   padding: 34px 38px;
-  box-shadow: 0 10px 30px rgba(5, 150, 105, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
+  box-shadow: 0 10px 30px rgba(114, 0, 217, 0.04), 0 2px 8px rgba(0, 0, 0, 0.02);
   display: flex;
   flex-direction: column;
 }
@@ -281,11 +275,11 @@ a.contact-item-val:hover {
   min-width: 48px;
   border-radius: 14px;
   background: #f4ecff;
-  border: 1px solid #D1FAE5;
+  border: 1px solid #e9d5ff;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #059669;
+  color: #7200d9;
 }
 
 .contact-form-titles {
@@ -337,7 +331,7 @@ a.contact-item-val:hover {
 }
 
 .contact-field-label .required-star {
-  color: #059669;
+  color: #7200d9;
 }
 
 .contact-input-wrapper {
@@ -371,7 +365,7 @@ a.contact-item-val:hover {
   font-family: inherit;
   color: #17152b;
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   border-radius: 12px;
   outline: none;
   transition: all 0.2s ease;
@@ -402,7 +396,7 @@ a.contact-item-val:hover {
   font-family: inherit;
   color: #17152b;
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   border-radius: 12px;
   outline: none;
   resize: vertical;
@@ -418,15 +412,15 @@ a.contact-item-val:hover {
 .contact-input-wrapper input:focus,
 .contact-input-wrapper select:focus,
 .contact-input-wrapper textarea:focus {
-  border-color: #059669;
+  border-color: #7200d9;
   background: #ffffff;
-  box-shadow: 0 0 0 3.5px rgba(5, 150, 105, 0.1);
+  box-shadow: 0 0 0 3.5px rgba(114, 0, 217, 0.1);
 }
 
 .contact-input-wrapper input:focus + .contact-input-icon,
 .contact-input-wrapper select:focus ~ .contact-input-icon,
 .contact-input-wrapper textarea:focus + .contact-input-icon {
-  color: #059669;
+  color: #7200d9;
 }
 
 /* Submit Action Button */
@@ -443,7 +437,7 @@ a.contact-item-val:hover {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  background: linear-gradient(135deg, #059669 0%, #064E3B 100%);
+  background: linear-gradient(135deg, #7200d9 0%, #8a2be2 100%);
   color: #ffffff;
   font-size: 15px;
   font-weight: 600;
@@ -451,13 +445,13 @@ a.contact-item-val:hover {
   border-radius: 9999px;
   border: none;
   cursor: pointer;
-  box-shadow: 0 8px 24px rgba(5, 150, 105, 0.35);
+  box-shadow: 0 8px 24px rgba(114, 0, 217, 0.35);
   transition: all 0.25s ease;
 }
 
 .contact-btn-submit:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(5, 150, 105, 0.45);
+  box-shadow: 0 12px 30px rgba(114, 0, 217, 0.45);
   filter: brightness(1.05);
 }
 
@@ -494,9 +488,9 @@ a.contact-item-val:hover {
    ========================================================================== */
 .contact-guarantee-section {
   width: 100%;
-  background: #f7faf7;
-  border-top: 1px solid #e5e7eb;
-  border-bottom: 1px solid #e5e7eb;
+  background: #faf7ff;
+  border-top: 1px solid #ede7f5;
+  border-bottom: 1px solid #ede7f5;
   padding: 60px 0;
 }
 
@@ -514,7 +508,7 @@ a.contact-item-val:hover {
 
 .contact-guarantee-card {
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   border-radius: 18px;
   padding: 24px 22px;
   display: flex;
@@ -525,8 +519,8 @@ a.contact-item-val:hover {
 
 .contact-guarantee-card:hover {
   transform: translateY(-4px);
-  border-color: #A7F3D0;
-  box-shadow: 0 12px 28px rgba(5, 150, 105, 0.08);
+  border-color: #d8b4fe;
+  box-shadow: 0 12px 28px rgba(114, 0, 217, 0.08);
 }
 
 .contact-guarantee-icon-wrap {
@@ -534,11 +528,11 @@ a.contact-item-val:hover {
   height: 44px;
   border-radius: 12px;
   background: #f4ecff;
-  border: 1px solid #D1FAE5;
+  border: 1px solid #e9d5ff;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #059669;
+  color: #7200d9;
 }
 
 .contact-guarantee-title {
@@ -585,11 +579,11 @@ a.contact-item-val:hover {
   gap: 8px;
   padding: 6px 14px;
   border-radius: 9999px;
-  background: #f7faf7;
-  border: 1px solid #e5e7eb;
+  background: #faf7ff;
+  border: 1px solid #ede7f5;
   font-size: 13px;
   font-weight: 600;
-  color: #059669;
+  color: #7200d9;
   margin-bottom: 14px;
 }
 
@@ -617,19 +611,19 @@ a.contact-item-val:hover {
 
 .contact-faq-item {
   background: #ffffff;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #ede7f5;
   border-radius: 16px;
   overflow: hidden;
   transition: all 0.22s ease;
 }
 
 .contact-faq-item:hover {
-  border-color: #A7F3D0;
+  border-color: #d8b4fe;
 }
 
 .contact-faq-item.active {
-  border-color: #059669;
-  box-shadow: 0 8px 24px rgba(5, 150, 105, 0.06);
+  border-color: #7200d9;
+  box-shadow: 0 8px 24px rgba(114, 0, 217, 0.06);
 }
 
 .contact-faq-question {
@@ -650,7 +644,7 @@ a.contact-item-val:hover {
 }
 
 .contact-faq-question:hover {
-  color: #059669;
+  color: #7200d9;
 }
 
 .contact-faq-chevron {
@@ -658,17 +652,17 @@ a.contact-item-val:hover {
   height: 28px;
   min-width: 28px;
   border-radius: 50%;
-  background: #f7faf7;
+  background: #faf7ff;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #059669;
+  color: #7200d9;
   transition: transform 0.25s ease, background 0.2s ease;
 }
 
 .contact-faq-item.active .contact-faq-chevron {
   transform: rotate(180deg);
-  background: #059669;
+  background: #7200d9;
   color: #ffffff;
 }
 

@@ -20,23 +20,32 @@ import {
  * ContactHero Component
  * Matches the reference image (media_1793889369683_8a448f55.jpg) 100%:
  * - Pill badge: "● Contact Us"
- * - Heading: "Get in Touch with Eduvidh" with purple brush stroke underline
+ * - Heading: "Get in Touch with Softonexa" with purple brush stroke underline
  * - Subtitle: "Have a project in mind? Let's discuss and build something great together."
  * - Left Card: Office wall mockup photo + 3 contact details + Follow Us socials
  * - Right Card: "Send Us a Message" interactive form with validation & submit feedback
  */
-export function ContactHero({ onNavigate }) {
+export function ContactHero({ onNavigate, initialEnquiryType = 'Hiring & Staffing' }) {
   const settings = useAdminSettings()
 
   const [formData, setFormData] = useState({
     name: '',
     email: '',
     phone: '',
-    projectType: '',
+    company: '',
+    projectType: initialEnquiryType || 'Hiring & Staffing',
     message: ''
   })
   const [submitted, setSubmitted] = useState(false)
+  const [submitError, setSubmitError] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
+
+  // Listen to external pre-select events
+  React.useEffect(() => {
+    if (initialEnquiryType) {
+      setFormData((prev) => ({ ...prev, projectType: initialEnquiryType }))
+    }
+  }, [initialEnquiryType])
 
   const handleChange = (e) => {
     const { name, value } = e.target
@@ -46,33 +55,37 @@ export function ContactHero({ onNavigate }) {
   const handleSubmit = async (e) => {
     e.preventDefault()
     setIsSubmitting(true)
+    setSubmitError(false)
     try {
       await inquiriesService.create({
         fullName: formData.name,
         email: formData.email,
         phone: formData.phone,
-        service: formData.projectType || 'General Inquiry',
+        company: formData.company,
+        service: formData.projectType || 'Hiring & Staffing',
         message: formData.message,
         budget: ''
       })
-    } catch (err) {
-      console.error('Failed to submit inquiry:', err)
-    } finally {
-      setIsSubmitting(false)
       setSubmitted(true)
       setFormData({
         name: '',
         email: '',
         phone: '',
-        projectType: '',
+        company: '',
+        projectType: 'Hiring & Staffing',
         message: ''
       })
-      setTimeout(() => setSubmitted(false), 6000)
+      setTimeout(() => setSubmitted(false), 7000)
+    } catch (err) {
+      console.error('Failed to submit inquiry:', err)
+      setSubmitError(true)
+    } finally {
+      setIsSubmitting(false)
     }
   }
 
   return (
-    <main className="contact-hero-section">
+    <section id="contact" className="contact-hero-section">
       <div className="contact-hero-container">
         {/* Header Center: Pill + Heading with Underline + Subtitle */}
         <div className="contact-header-center">
@@ -82,45 +95,36 @@ export function ContactHero({ onNavigate }) {
           </AnimatedBadge>
 
           <AnimatedHeading as="h1" className="contact-heading" delay={0.12} stagger={0.05}>
-            <AnimatedWord>Get</AnimatedWord>
-            <AnimatedWord>in</AnimatedWord>
-            <AnimatedWord>Touch</AnimatedWord>
-            <AnimatedWord>with</AnimatedWord>{' '}
+            <AnimatedWord>Let's</AnimatedWord>
+            <AnimatedWord>Build</AnimatedWord>
+            <AnimatedWord>Your</AnimatedWord>{' '}
             <span className="contact-brand-wrapper">
-              <AnimatedGradientWord className="contact-brand-highlight" space={false}>Eduvidh</AnimatedGradientWord>
-              <AnimatedUnderline
-                src={strokeUnderline}
-                className="contact-underline-img"
-                delay={0.48}
-              />
+              <AnimatedGradientWord className="contact-brand-highlight" space={false}>Next Opportunity</AnimatedGradientWord>
             </span>
           </AnimatedHeading>
 
           <AnimatedParagraph className="contact-subtitle" delay={0.36} stagger={0.018}>
-            Have a project in mind? Let's discuss and build something great together.
+            Connect with Eduvidh for IT staffing, payroll support, vendor partnerships, training, placement assistance, or project enquiries.
           </AnimatedParagraph>
         </div>
 
         {/* Two-Column Grid: Contact Information Card & Send Message Card */}
         <div className="contact-grid">
           {/* =============================================================
-              LEFT CARD: OFFICE PHOTO & CONTACT CHANNELS
+              LEFT CARD: CONTACT INFO
               ============================================================= */}
           <div className="contact-info-card">
-            {/* 3D Office Mockup Visual */}
             <div className="contact-office-wrap">
               <img
                 src={contactOfficeImg}
-                alt="Eduvidh Software & IT Services Office"
+                alt="Eduvidh Office"
                 className="contact-office-img"
                 loading="lazy"
                 decoding="async"
               />
             </div>
 
-            {/* Contact Channels List */}
             <div className="contact-items-list">
-              {/* Item 1: Email */}
               <div className="contact-item">
                 <div className="contact-item-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -130,117 +134,37 @@ export function ContactHero({ onNavigate }) {
                 </div>
                 <div className="contact-item-text">
                   <span className="contact-item-label">Email Us</span>
-                  <a href={`mailto:${settings?.inquiryEmail || 'contact@eduvidh.com'}`} className="contact-item-val">
-                    {settings?.inquiryEmail || 'contact@eduvidh.com'}
+                  <a href={`mailto:${settings?.inquiryEmail || 'info@eduvidh.com'}`} className="contact-item-val">
+                    {settings?.inquiryEmail || 'info@eduvidh.com'}
                   </a>
                 </div>
               </div>
 
-              {/* Item 2: Phone */}
               <div className="contact-item">
                 <div className="contact-item-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
                   </svg>
                 </div>
                 <div className="contact-item-text">
-                  <span className="contact-item-label">Call Us</span>
-                  <a href={`tel:${settings?.phone || '+91 79998 69436'}`} className="contact-item-val">
-                    {settings?.phone || '+91 79998 69436'}
-                  </a>
-                </div>
-              </div>
-
-              {/* Item 3: Office */}
-              <div className="contact-item">
-                <div className="contact-item-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                </div>
-                <div className="contact-item-text">
-                  <span className="contact-item-label">Our Office</span>
-                  <span className="contact-item-val">
-                    {settings?.officeAddress || 'Balaghat, Madhya Pradesh, India'}
-                  </span>
+                  <span className="contact-item-label">Business Hours</span>
+                  <span className="contact-item-val">Monday - Saturday: 9:30 AM - 6:30 PM IST</span>
                 </div>
               </div>
             </div>
 
-            {/* Follow Us Row */}
-            <div className="contact-follow-row">
-              <span className="contact-follow-label">Follow Us</span>
-              <div className="contact-social-icons">
-                {/* Instagram */}
-                <a
-                  href="https://instagram.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="contact-social-btn"
-                  aria-label="Instagram"
-                  title="Follow us on Instagram"
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-                  </svg>
-                </a>
-
-                {/* LinkedIn */}
-                <a
-                  href="https://linkedin.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="contact-social-btn"
-                  aria-label="LinkedIn"
-                  title="Follow us on LinkedIn"
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                    <rect x="2" y="9" width="4" height="12" />
-                    <circle cx="4" cy="4" r="2" />
-                  </svg>
-                </a>
-
-                {/* YouTube */}
-                <a
-                  href="https://youtube.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="contact-social-btn"
-                  aria-label="YouTube"
-                  title="Subscribe on YouTube"
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" />
-                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
-                  </svg>
-                </a>
-
-                {/* GitHub */}
-                <a
-                  href="https://github.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="contact-social-btn"
-                  aria-label="GitHub"
-                  title="View Eduvidh on GitHub"
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                  </svg>
-                </a>
-              </div>
+            <div className="contact-follow-row" style={{ marginTop: '24px' }}>
+              <p style={{ fontSize: '13px', color: '#6B7280', lineHeight: '1.6' }}>
+                We respond promptly to company workforce requests, partnership proposals, and professional enquiries.
+              </p>
             </div>
           </div>
 
           {/* =============================================================
-              RIGHT CARD: "SEND US A MESSAGE" FORM
+              RIGHT CARD: ENQUIRY FORM
               ============================================================= */}
           <div className="contact-form-card">
-            {/* Header: Squircle Paper Plane + Titles */}
             <div className="contact-form-header">
               <div className="contact-form-icon-squircle">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -249,21 +173,19 @@ export function ContactHero({ onNavigate }) {
                 </svg>
               </div>
               <div className="contact-form-titles">
-                <h3 className="contact-form-title">Send Us a Message</h3>
+                <h3 className="contact-form-title">Send Us an Enquiry</h3>
                 <p className="contact-form-desc">
                   Fill out the form below and our team will get back to you shortly.
                 </p>
               </div>
             </div>
 
-            {/* Form */}
             <form onSubmit={handleSubmit} className="contact-form-body">
-              {/* Row 1: Your Name & Your Email */}
+              {/* Row 1: Full Name & Email */}
               <div className="contact-form-row">
-                {/* Your Name */}
                 <div className="contact-field-group">
                   <label htmlFor="name" className="contact-field-label">
-                    Your Name <span className="required-star">*</span>
+                    Full Name <span className="required-star">*</span>
                   </label>
                   <div className="contact-input-wrapper">
                     <span className="contact-input-icon">
@@ -276,7 +198,7 @@ export function ContactHero({ onNavigate }) {
                       type="text"
                       id="name"
                       name="name"
-                      placeholder="Enter your name"
+                      placeholder="Enter your full name"
                       value={formData.name}
                       onChange={handleChange}
                       required
@@ -284,10 +206,9 @@ export function ContactHero({ onNavigate }) {
                   </div>
                 </div>
 
-                {/* Your Email */}
                 <div className="contact-field-group">
                   <label htmlFor="email" className="contact-field-label">
-                    Your Email <span className="required-star">*</span>
+                    Email Address <span className="required-star">*</span>
                   </label>
                   <div className="contact-input-wrapper">
                     <span className="contact-input-icon">
@@ -309,12 +230,11 @@ export function ContactHero({ onNavigate }) {
                 </div>
               </div>
 
-              {/* Row 2: Phone Number & Project Type */}
+              {/* Row 2: Phone Number & Company Name */}
               <div className="contact-form-row">
-                {/* Phone Number */}
                 <div className="contact-field-group">
                   <label htmlFor="phone" className="contact-field-label">
-                    Phone Number
+                    Phone Number (Optional)
                   </label>
                   <div className="contact-input-wrapper">
                     <span className="contact-input-icon">
@@ -326,52 +246,78 @@ export function ContactHero({ onNavigate }) {
                       type="tel"
                       id="phone"
                       name="phone"
-                      placeholder="Enter your phone number"
+                      placeholder="Enter phone number"
                       value={formData.phone}
                       onChange={handleChange}
                     />
                   </div>
                 </div>
 
-                {/* Project Type */}
                 <div className="contact-field-group">
-                  <label htmlFor="projectType" className="contact-field-label">
-                    Project Type <span className="required-star">*</span>
+                  <label htmlFor="company" className="contact-field-label">
+                    Company Name (Optional)
                   </label>
                   <div className="contact-input-wrapper">
                     <span className="contact-input-icon">
                       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                        <polygon points="12 2 2 7 12 12 22 7 12 2" />
-                        <polyline points="2 17 12 22 22 17" />
-                        <polyline points="2 12 12 17 22 12" />
+                        <path d="M3 21h18" />
+                        <path d="M9 8h1" />
+                        <path d="M9 12h1" />
+                        <path d="M9 16h1" />
+                        <path d="M14 8h1" />
+                        <path d="M14 12h1" />
+                        <path d="M14 16h1" />
+                        <path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16" />
                       </svg>
                     </span>
-                    <select
-                      id="projectType"
-                      name="projectType"
-                      value={formData.projectType}
+                    <input
+                      type="text"
+                      id="company"
+                      name="company"
+                      placeholder="Enter company name"
+                      value={formData.company}
                       onChange={handleChange}
-                      required
-                    >
-                      <option value="" disabled>Select project type</option>
-                      <option value="Website Development">Website Development</option>
-                      <option value="Web Application Development">Web Application Development</option>
-                      <option value="Mobile App Development">Mobile App Development</option>
-                      <option value="UI/UX Design">UI/UX Design</option>
-                      <option value="Custom Software Development">Custom Software Development</option>
-                      <option value="AI & Automation">AI & Automation</option>
-                      <option value="Other Consultation">Other Consultation</option>
-                    </select>
-                    <span className="contact-select-chevron">
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                        <polyline points="6 9 12 15 18 9" />
-                      </svg>
-                    </span>
+                    />
                   </div>
                 </div>
               </div>
 
-              {/* Row 3: Your Message */}
+              {/* Row 3: Enquiry Type */}
+              <div className="contact-field-group">
+                <label htmlFor="projectType" className="contact-field-label">
+                  Enquiry Type <span className="required-star">*</span>
+                </label>
+                <div className="contact-input-wrapper">
+                  <span className="contact-input-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                      <polyline points="2 17 12 22 22 17" />
+                      <polyline points="2 12 12 17 22 12" />
+                    </svg>
+                  </span>
+                  <select
+                    id="projectType"
+                    name="projectType"
+                    value={formData.projectType}
+                    onChange={handleChange}
+                    required
+                  >
+                    <option value="Hiring & Staffing">Hiring & Staffing</option>
+                    <option value="Payroll Support">Payroll Support</option>
+                    <option value="Vendor Partnership">Vendor Partnership</option>
+                    <option value="Training">Training</option>
+                    <option value="Career Opportunities">Career Opportunities</option>
+                    <option value="IT Projects">IT Projects</option>
+                  </select>
+                  <span className="contact-select-chevron">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+
+              {/* Row 4: Your Message */}
               <div className="contact-field-group">
                 <label htmlFor="message" className="contact-field-label">
                   Your Message <span className="required-star">*</span>
@@ -386,7 +332,7 @@ export function ContactHero({ onNavigate }) {
                     id="message"
                     name="message"
                     rows="4"
-                    placeholder="Tell us about your project, requirements or idea..."
+                    placeholder="Tell us about your requirements, hiring needs, or career inquiry..."
                     value={formData.message}
                     onChange={handleChange}
                     required
@@ -394,14 +340,19 @@ export function ContactHero({ onNavigate }) {
                 </div>
               </div>
 
-              {/* Row 4: Submit Button & Feedback */}
+              {/* Row 5: Notice */}
+              <p className="contact-form-notice" style={{ fontSize: '13px', color: '#6B7280', margin: '4px 0 16px 0', lineHeight: '1.5' }}>
+                We will use the details you provide to respond to your enquiry.
+              </p>
+
+              {/* Row 6: Submit Button & Feedback */}
               <div className="contact-submit-row">
                 <button
                   type="submit"
                   className="contact-btn-submit"
                   disabled={isSubmitting}
                 >
-                  <span>{isSubmitting ? 'Sending...' : 'Send Message'}</span>
+                  <span>{isSubmitting ? 'Sending...' : 'Send Enquiry'}</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <line x1="22" y1="2" x2="11" y2="13" />
                     <polygon points="22 2 15 22 11 13 2 9 22 2" />
@@ -413,7 +364,13 @@ export function ContactHero({ onNavigate }) {
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
-                    <span>Thank you! Your message has been sent successfully.</span>
+                    <span>Thank you. Your enquiry has been sent.</span>
+                  </div>
+                )}
+
+                {submitError && (
+                  <div className="contact-submit-error" style={{ color: '#EF4444', fontSize: '14px', marginTop: '10px' }}>
+                    We could not send your enquiry. Please try again or email us directly at {settings?.inquiryEmail || 'info@eduvidh.com'}.
                   </div>
                 )}
               </div>
@@ -421,7 +378,7 @@ export function ContactHero({ onNavigate }) {
           </div>
         </div>
       </div>
-    </main>
+    </section>
   )
 }
 

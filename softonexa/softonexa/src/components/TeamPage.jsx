@@ -423,7 +423,7 @@ export function JoinTeamCtaSection({ onNavigate }) {
 export function TeamSections({ onNavigate }) {
   return (
     <>
-      {/* FEATURED: MEET THE PEOPLE BEHIND EDUVIDH (Exact Reference Design) */}
+      {/* FEATURED: MEET THE PEOPLE BEHIND SOFTONEXA (Exact Reference Design) */}
       <TeamSection />
 
       {/* SECTION 2: TEAM INTRODUCTION (Culture & Values) */}

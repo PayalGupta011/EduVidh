@@ -57,7 +57,7 @@ export default function AdminLogin({ onLoginSuccess }) {
           </div>
 
           <h1 className="admin-login-title">
-            EDUVIDH Admin
+            SOFTONEXA Admin
           </h1>
           <p className="admin-login-subtitle">
             Enter authorized administrator credentials to manage your digital ecosystem.
@@ -85,7 +85,7 @@ export default function AdminLogin({ onLoginSuccess }) {
               </span>
               <input
                 type="email"
-                placeholder="contact@eduvidh.com"
+                placeholder="admin@softonexa.com"
                 value={email}
                 onChange={(e) => {
                   setEmail(e.target.value)
@@ -158,9 +158,9 @@ export default function AdminLogin({ onLoginSuccess }) {
               fontWeight: 800,
               letterSpacing: '0.01em',
               color: '#FFFFFF',
-              backgroundColor: '#059669',
-              background: 'linear-gradient(135deg, #059669 0%, #059669 50%, #10B981 100%)',
-              boxShadow: '0 10px 28px -4px rgba(5, 150, 105, 0.45)',
+              backgroundColor: '#7600E8',
+              background: 'linear-gradient(135deg, #7600E8 0%, #9333EA 50%, #A855F7 100%)',
+              boxShadow: '0 10px 28px -4px rgba(118, 0, 232, 0.45)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',

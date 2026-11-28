@@ -8,51 +8,72 @@ import strokeUnderline from '../assets/stroke_underline.webp'
  */
 const disciplineStages = [
   {
-    id: 'architecture',
+    id: 'requirements',
     number: '01',
-    stageLabel: 'STAGE 01',
-    title: 'Architectural Rigor',
+    stageLabel: 'STEP 01',
+    title: 'Understand your requirements',
     description:
-      'We engineer scalable, clean architectures designed to handle exponential data and user growth without rewrites.',
+      'We discuss your goals, priorities, skills, and timelines to establish complete clarity.',
     isHighlighted: false,
-    tag: 'System Architecture'
+    tag: 'Discovery & Goals'
   },
   {
-    id: 'design',
+    id: 'engagement',
     number: '02',
-    stageLabel: 'STAGE 02',
-    title: 'Obsessive Design',
+    stageLabel: 'STEP 02',
+    title: 'Define the engagement',
     description:
-      'From micro-interactions to information architecture, every screen is crafted for frictionless delight.',
+      'We agree on the service scope, responsibilities, and next steps for seamless execution.',
     isHighlighted: false,
-    tag: 'UI/UX Prototypes'
+    tag: 'Scope & Alignment'
   },
   {
-    id: 'agile',
+    id: 'delivery',
     number: '03',
-    stageLabel: 'STAGE 03',
-    title: 'Agile Transparency',
+    stageLabel: 'STEP 03',
+    title: 'Coordinate delivery',
     description:
-      'Live staging links, weekly sprint reviews, and direct developer communication with no bureaucratic layers.',
+      'We manage the agreed recruitment, training, workforce, or project activities with rigor.',
     isHighlighted: true,
-    tag: 'Sprint Delivery'
+    tag: 'Active Coordination'
   },
   {
-    id: 'security',
+    id: 'connected',
     number: '04',
-    stageLabel: 'STAGE 04',
-    title: 'Security by Default',
+    stageLabel: 'STEP 04',
+    title: 'Stay connected',
     description:
-      'Enterprise security hardening, zero-trust protocols, and proactive vulnerability scanning baked into every build.',
+      'We maintain communication and review progress throughout the engagement for long-term success.',
     isHighlighted: false,
-    tag: 'Enterprise SLA'
+    tag: 'Ongoing Support'
   }
 ]
 
 function StageIcon({ id, isHighlighted }) {
-  const strokeColor = isHighlighted ? '#FFFFFF' : '#059669'
+  const strokeColor = isHighlighted ? '#FFFFFF' : '#7600E8'
 
-  if (id === 'architecture') {
+  if (id === 'requirements') {
+    return (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={strokeColor} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="11" cy="11" r="8" />
+        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+      </svg>
+    )
+  }
+
+  if (id === 'engagement') {
+    return (
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={strokeColor} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+        <polyline points="14 2 14 8 20 8" />
+        <line x1="16" y1="13" x2="8" y2="13" />
+        <line x1="16" y1="17" x2="8" y2="17" />
+        <polyline points="10 9 9 9 8 9" />
+      </svg>
+    )
+  }
+
+  if (id === 'delivery') {
     return (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={strokeColor} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
         <polygon points="12 2 2 7 12 12 22 7 12 2" />
@@ -62,44 +83,23 @@ function StageIcon({ id, isHighlighted }) {
     )
   }
 
-  if (id === 'design') {
-    return (
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={strokeColor} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-        <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
-        <line x1="8" y1="21" x2="16" y2="21" />
-        <line x1="12" y1="17" x2="12" y2="21" />
-        <circle cx="7" cy="7" r="1" fill={strokeColor} />
-        <circle cx="10" cy="7" r="1" fill={strokeColor} />
-      </svg>
-    )
-  }
-
-  if (id === 'agile') {
-    return (
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={strokeColor} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-        <polyline points="16 18 22 12 16 6" />
-        <polyline points="8 6 2 12 8 18" />
-        <line x1="14" y1="4" x2="10" y2="20" />
-      </svg>
-    )
-  }
-
-  // Security
+  // Connected
   return (
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={strokeColor} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-      <circle cx="12" cy="11" r="2" />
-      <path d="M12 13v3" />
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
     </svg>
   )
 }
 
 export default function EngineeringDisciplineSection({
-  id = 'engineering-discipline',
+  id = 'process',
   badgeText = 'HOW WE WORK',
-  headingLead = 'Built on Modern',
-  headingAccent = 'Engineering Discipline.',
-  subtitle = 'The collaborative principles that define how Eduvidh transforms ambitious requirements into finished products.'
+  headingLead = 'A Structured Approach to',
+  headingAccent = 'Seamless Collaboration.',
+  subtitle = 'The collaborative principles that define how Eduvidh coordinates recruitment, training, workforce management, and project activities.'
 }) {
   const [hoveredCard, setHoveredCard] = useState(null)
 
@@ -164,10 +164,10 @@ export default function EngineeringDisciplineSection({
             >
               <defs>
                 <linearGradient id="pipelineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stopColor="#059669" stopOpacity="0.2" />
-                  <stop offset="35%" stopColor="#059669" stopOpacity="0.75" />
+                  <stop offset="0%" stopColor="#7600E8" stopOpacity="0.2" />
+                  <stop offset="35%" stopColor="#7600E8" stopOpacity="0.75" />
                   <stop offset="65%" stopColor="#A020F0" stopOpacity="0.9" />
-                  <stop offset="100%" stopColor="#059669" stopOpacity="0.2" />
+                  <stop offset="100%" stopColor="#7600E8" stopOpacity="0.2" />
                 </linearGradient>
               </defs>
               <path

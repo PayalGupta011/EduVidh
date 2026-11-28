@@ -42,10 +42,10 @@ export default function ImageUpload({
       {value ? (
         <div
           style={{
-            border: '1px solid #E5E7EB',
+            border: '1px solid #ECE7F5',
             borderRadius: '14px',
             overflow: 'hidden',
-            background: '#F0FDF4',
+            background: '#FAF7FF',
             padding: '12px'
           }}
         >
@@ -91,7 +91,7 @@ export default function ImageUpload({
       ) : (
         <div
           className="admin-image-upload-zone"
-          style={{ borderColor: isDragging ? '#059669' : '#A7F3D0', background: isDragging ? '#ECFDF5' : '#F0FDF4' }}
+          style={{ borderColor: isDragging ? '#7600E8' : '#D8B4FE', background: isDragging ? '#F3E8FF' : '#FAF7FF' }}
           onDragOver={(e) => {
             e.preventDefault()
             setIsDragging(true)
@@ -105,9 +105,9 @@ export default function ImageUpload({
               width: '46px',
               height: '46px',
               borderRadius: '14px',
-              background: '#F0FDF4',
-              color: '#059669',
-              border: '1px solid #D1FAE5',
+              background: '#FAF5FF',
+              color: '#7600E8',
+              border: '1px solid #E9D5FF',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',

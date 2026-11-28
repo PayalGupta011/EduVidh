@@ -1,5 +1,5 @@
 /* ===================================================================
-   EDUVIDH — Scroll Animation System Styles
+   SOFTONEXA — Scroll Animation System Styles
    GPU-accelerated, lightweight view transitions & progress indicator
    =================================================================== */
 
@@ -15,7 +15,7 @@
   width: 100%;
 }
 
-/* Top-Edge Glowing Emerald Scroll Progress Bar */
+/* Top-Edge Glowing Purple Scroll Progress Bar */
 .scroll-progress-bar-indicator {
   position: fixed;
   top: 0;
@@ -24,14 +24,14 @@
   height: 3px;
   background: linear-gradient(
     90deg,
-    #064E3B 0%,
-    #059669 35%,
-    #10B981 70%,
-    #6EE7B7 100%
+    #7900F5 0%,
+    #9333EA 35%,
+    #A855F7 70%,
+    #C084FC 100%
   );
   box-shadow:
-    0 0 10px rgba(5, 150, 105, 0.75),
-    0 0 20px rgba(110, 231, 183, 0.45);
+    0 0 10px rgba(121, 0, 245, 0.75),
+    0 0 20px rgba(168, 85, 247, 0.45);
   transform-origin: 0% 50%;
   pointer-events: none !important;
   z-index: 999998;
@@ -43,3 +43,4 @@
     display: none !important;
   }
 }
+

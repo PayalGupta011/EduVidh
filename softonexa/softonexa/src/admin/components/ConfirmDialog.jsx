@@ -67,7 +67,7 @@ export default function ConfirmDialog({
             type="button"
             className="admin-btn"
             style={{
-              background: confirmVariant === 'danger' ? '#EF4444' : '#059669',
+              background: confirmVariant === 'danger' ? '#EF4444' : '#7600E8',
               color: '#FFFFFF'
             }}
             onClick={onConfirm}

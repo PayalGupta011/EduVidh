@@ -177,7 +177,7 @@ export default function AdminTeam() {
             fontSize: '12px',
             fontWeight: 500,
             background: '#F0E7FF',
-            color: '#059669'
+            color: '#7600E8'
           }}
         >
           {m.department}
@@ -467,7 +467,7 @@ export default function AdminTeam() {
               <input
                 type="email"
                 className="admin-form-input"
-                placeholder="user@eduvidh.com"
+                placeholder="user@softonexa.com"
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
               />
