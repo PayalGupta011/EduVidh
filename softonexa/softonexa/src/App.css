@@ -8,6 +8,7 @@
   background-size: cover;
   background-position: center top;
   background-repeat: no-repeat;
+  background-color: #fcfbfe;
   display: flex;
   flex-direction: column;
   overflow-x: hidden;
@@ -15,7 +16,7 @@
   box-sizing: border-box;
 }
 
-/* Subtle glow layer */
+/* Subtle glow layer - softened for a lighter, cleaner background */
 .bg-glow {
   position: absolute;
   top: 0;
@@ -23,7 +24,7 @@
   right: 0;
   bottom: 0;
   pointer-events: none;
-  background: radial-gradient(circle at 80% 20%, rgba(220, 185, 255, 0.15) 0%, transparent 60%);
+  background: radial-gradient(circle at 80% 20%, rgba(220, 185, 255, 0.04) 0%, transparent 60%);
   z-index: 0;
 }
 

@@ -152,6 +152,41 @@ export function ContactHero({ onNavigate, initialEnquiryType = 'Hiring & Staffin
                   <span className="contact-item-val">Monday - Saturday: 9:30 AM - 6:30 PM IST</span>
                 </div>
               </div>
+
+              <div className="contact-item">
+                <div className="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div className="contact-item-text">
+                  <span className="contact-item-label">Address & Global Presence</span>
+                  <span className="contact-item-val" style={{ fontWeight: 600, color: '#17152B' }}>
+                    Bangalore, Karnataka
+                  </span>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', marginTop: '6px' }}>
+                    {['Dubai', 'Singapore', 'Australia', 'USA', 'UK'].map((loc) => (
+                      <span
+                        key={loc}
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          fontSize: '11.5px',
+                          fontWeight: 600,
+                          padding: '2px 9px',
+                          borderRadius: '12px',
+                          backgroundColor: '#F3E8FF',
+                          color: '#6B21A8',
+                          border: '1px solid #E9D5FF'
+                        }}
+                      >
+                        {loc}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
             </div>
 
             <div className="contact-follow-row" style={{ marginTop: '24px' }}>

@@ -292,7 +292,8 @@ export const INITIAL_SETTINGS = {
   inquiryEmail: 'info@eduvidh.com',
   phone: '',
   whatsapp: '',
-  officeAddress: '',
+  officeAddress: 'Bangalore, Karnataka',
+  locations: ['Bangalore, Karnataka', 'Dubai', 'Singapore', 'Australia', 'USA', 'UK'],
   businessHours: 'Monday - Saturday: 9:30 AM - 6:30 PM IST',
   socials: {
     linkedin: '',

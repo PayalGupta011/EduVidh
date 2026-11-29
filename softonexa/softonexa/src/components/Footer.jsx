@@ -156,6 +156,37 @@ export default function Footer({ onNavigate }) {
                   {settings?.inquiryEmail || 'info@eduvidh.com'}
                 </a>
               </li>
+              <li className="contact-item" style={{ alignItems: 'flex-start', marginTop: '10px' }}>
+                <span className="contact-icon" style={{ marginTop: '2px' }}>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7200D9" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '3px' }}>
+                  <span style={{ fontSize: '13.5px', color: '#FFFFFF', fontWeight: 600 }}>
+                    Bangalore, Karnataka
+                  </span>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '5px', marginTop: '4px' }}>
+                    {['Dubai', 'Singapore', 'Australia', 'USA', 'UK'].map((loc) => (
+                      <span
+                        key={loc}
+                        style={{
+                          fontSize: '11px',
+                          color: '#C084FC',
+                          background: 'rgba(192, 132, 252, 0.12)',
+                          padding: '2px 8px',
+                          borderRadius: '10px',
+                          fontWeight: 500,
+                          border: '1px solid rgba(192, 132, 252, 0.25)'
+                        }}
+                      >
+                        {loc}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </li>
             </ul>
             <div style={{ marginTop: '16px' }}>
               <button
@@ -175,8 +206,13 @@ export default function Footer({ onNavigate }) {
           <div className="copyright-txt">
             © {new Date().getFullYear()} {settings?.companyName || 'Eduvidh'}. All rights reserved.
           </div>
-          <div className="footer-legal-links">
-            <span>IT Staffing • Payroll Support • Vendor Partnerships • Training • Placement Assistance • IT Projects</span>
+          <div className="footer-legal-links" style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: '4px' }}>
+            <span style={{ color: '#E9D5FF', fontWeight: 500, fontSize: '13px' }}>
+              Locations: Bangalore, Karnataka • Dubai • Singapore • Australia • USA • UK
+            </span>
+            <span style={{ fontSize: '12px', opacity: 0.8 }}>
+              IT Staffing • Payroll Support • Vendor Partnerships • Training • Placement Assistance • IT Projects
+            </span>
           </div>
         </div>
       </div>
